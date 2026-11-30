@@ -1,0 +1,11 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS ShopScrollDeferredTest 38 capture-delay checks
+PASS ShopScrollCoreStateTest 157 checks: off-candidate same-x ticket+key
+PASS ShopScrollHostTest 1230 assertions; production PopoService + original APK Controller

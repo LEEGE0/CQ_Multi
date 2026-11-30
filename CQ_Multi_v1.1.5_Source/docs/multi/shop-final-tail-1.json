@@ -1,0 +1,18 @@
+[
+  {
+    "script": "test_multi_shop_viewport.py",
+    "exit_code": 0
+  },
+  {
+    "script": "test_multi_town.py",
+    "exit_code": 0
+  },
+  {
+    "script": "test_multi_visible_packages.py",
+    "exit_code": 0
+  },
+  {
+    "script": "test_multi_window_capture.py",
+    "exit_code": 0
+  }
+]

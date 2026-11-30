@@ -1,0 +1,2 @@
+package com.cq.popo;import android.graphics.Path;
+public final class PopoService {public final int slot;long generation=1;boolean allowed=true,safe=true;PaneGeometry geometry;public PopoService(PaneGeometry g){this(g,0);}public PopoService(PaneGeometry g,int slot){geometry=g;this.slot=slot;}public long generation(){return generation;}public boolean physicalAllowed(){return allowed;}public PaneGeometry geometry(){return geometry;}public boolean isSafePath(Path p){return safe;}}

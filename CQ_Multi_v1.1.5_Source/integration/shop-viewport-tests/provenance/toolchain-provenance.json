@@ -1,0 +1,7 @@
+{
+  "enjarify_repo": "https://github.com/google/enjarify",
+  "enjarify_commit": "f2db0563aa83885ce6e6acd5b7dc9a8a1a1e1987",
+  "apk": "/workspace/scratch/d451c16d4194/output/CQ_Multi_v1.0.5.apk",
+  "apk_sha256": "9f85a2b1ab70ad0f23b258dae5eba058b70d3d1f12a6272a052a9f299e052b4b",
+  "original_core_jar_sha256": "4825417b920666c2908019a44318b54ff4f6253fdcaa495888ddf3793a7c69a7"
+}

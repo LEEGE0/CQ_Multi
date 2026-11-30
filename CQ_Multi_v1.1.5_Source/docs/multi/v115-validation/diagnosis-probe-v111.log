@@ -1,0 +1,22 @@
+raw=RECOVERY close=com.cq.popo.core.Observation$Point@44e81672
+close xy=670.0,20.0
+id=4 refined=RECOVERY route=false stage1=false prep=null
+id=5 refined=RECOVERY route=false stage1=false prep=null
+id=6 refined=RECOVERY route=false stage1=false prep=null
+title best fixed score=0.81719625 foreground=0.84636873 background=0.7734375 xy=86,12 fgcount=358 bgcount=384
+margin=0
+east_stage_title: null
+east_stage1_name: x=158 y=106 w=50 h=17 score=0.8362036 
+east_stage2_name: x=158 y=154 w=50 h=17 score=0.85019195 
+east_stage3_name: x=158 y=203 w=50 h=17 score=0.9304215 
+east_region_card: null
+prepare_on: x=604 y=292 w=43 h=18 score=0.9753711 
+prepare: null
+margin=69
+east_stage_title: null
+east_stage1_name: null
+east_stage2_name: null
+east_stage3_name: null
+east_region_card: null
+prepare_on: x=655 y=292 w=43 h=18 score=0.91201127 
+prepare: null

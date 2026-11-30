@@ -1,0 +1,14 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+changed_real_roi pane1 full_pipeline_ms=[720.347772, 546.999242, 538.710098] median=546.999242; every frame differs, host replay only
+changed_real_roi pane2 full_pipeline_ms=[276.727252, 276.190962, 275.362981] median=276.190962; every frame differs, host replay only
+real pane1 cold_ms=623.475 best_fresh_same_roi_ms=51.641 (host replay, not device deadline proof)
+real pane2 cold_ms=833.776 best_fresh_same_roi_ms=51.813 (host replay, not device deadline proof)
+single_roi_pixel_mutation_recompute_ms=762.191; exact pixels, scene and size invalidations checked
+PASS ShopCacheTest 75 checks; real retained inputs plus explicit synthetic cache mutations

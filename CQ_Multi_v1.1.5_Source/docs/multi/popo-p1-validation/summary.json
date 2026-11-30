@@ -1,0 +1,270 @@
+{
+  "build_id": "20261111-P1",
+  "version": "1.1.1",
+  "results": [
+    {
+      "test": "test_multi_adapters.py",
+      "exit_code": 0,
+      "seconds": 77.02,
+      "log": "test_multi_adapters.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "a2a4a3e3a6b8416e3db4624e255bafe80e6462a7ce71d5cc29dd8f15c650454e"
+    },
+    {
+      "test": "test_multi_capture_dispatch.py",
+      "exit_code": 0,
+      "seconds": 3.22,
+      "log": "test_multi_capture_dispatch.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "bbcb34f617b673adceed72c56cb168bd7a4194b8532e47b457bb608a3df6dbf6"
+    },
+    {
+      "test": "test_multi_challenge_stages.py",
+      "exit_code": 0,
+      "seconds": 10.4,
+      "log": "test_multi_challenge_stages.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "ef6959186d421a648d78fcfec2fb52f1fd5c40f8f8bae902beb7c7684ad3a4e7"
+    },
+    {
+      "test": "test_multi_core.py",
+      "exit_code": 0,
+      "seconds": 26.39,
+      "log": "test_multi_core.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "e86e469a0bed3c2a9c3b54f1cd9d6b2ce183652e5ad98d6f56d1f340202dd4a9"
+    },
+    {
+      "test": "test_multi_delegate_count.py",
+      "exit_code": 0,
+      "seconds": 2.97,
+      "log": "test_multi_delegate_count.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "652f089487d9e1c38709b78d8e8dc27e14e3f800bb98e672c729328dc02bbb4e"
+    },
+    {
+      "test": "test_multi_diagnostics.py",
+      "exit_code": 0,
+      "seconds": 3.01,
+      "log": "test_multi_diagnostics.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "04c9fc5238e7908a25cf1a0c490b7d6ab09ae4c476b3765922e53a1c34c48340"
+    },
+    {
+      "test": "test_multi_duel_farm_flow.py",
+      "exit_code": 0,
+      "seconds": 4.09,
+      "log": "test_multi_duel_farm_flow.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "76fb5b0f5d38e3d24d148c17499530591c9199b90f50f2f8c03ec608752f5901"
+    },
+    {
+      "test": "test_multi_duel_menu_protection.py",
+      "exit_code": 0,
+      "seconds": 3.63,
+      "log": "test_multi_duel_menu_protection.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "105528e18818502ed57365fef4779a507492fa2388fdacbb20a8fc34db68228c"
+    },
+    {
+      "test": "test_multi_duel_tickets.py",
+      "exit_code": 0,
+      "seconds": 13.36,
+      "log": "test_multi_duel_tickets.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "76ff4edac1c4173270c1af89e1768babbc7c052a9999db4e44b2ff6e04631f48"
+    },
+    {
+      "test": "test_multi_export.py",
+      "exit_code": 0,
+      "seconds": 1.7,
+      "log": "test_multi_export.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "be851c228c90bfda836940148454e2d5c6e58bdd9a4bb48c9c86ec1d4a3e027f"
+    },
+    {
+      "test": "test_multi_farm_battle.py",
+      "exit_code": 0,
+      "seconds": 8.34,
+      "log": "test_multi_farm_battle.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "f912b3ff6a1e547d7acc941e10272969d5e4422d5ecc4069bb44a6f927015bef"
+    },
+    {
+      "test": "test_multi_farm_host.py",
+      "exit_code": 0,
+      "seconds": 0.0,
+      "log": "test_multi_farm_host.log",
+      "reused_prior_fresh_run": true,
+      "launcher_sha256": "06b74e9557099f6a48275154625e6d5241fb95294b7eac7d951deb5992f75956"
+    },
+    {
+      "test": "test_multi_frame_workers.py",
+      "exit_code": 0,
+      "seconds": 1.92,
+      "log": "test_multi_frame_workers.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "d264fbddeb3930131675185b12ebc73ba41bb03f2de3e3f16002834d598d5607"
+    },
+    {
+      "test": "test_multi_geometry_broker.py",
+      "exit_code": 0,
+      "seconds": 3.73,
+      "log": "test_multi_geometry_broker.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "2a11c1eadd775314004ad298b5c1720413f12d4779dbc8f128606e890c6211ac"
+    },
+    {
+      "test": "test_multi_host.py",
+      "exit_code": 0,
+      "seconds": 1.46,
+      "log": "test_multi_host.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "e54d8d2782fd4b3c95754f3252e2944ec338c4940db46b33e8a6aa15fbcefcc3"
+    },
+    {
+      "test": "test_multi_identity.py",
+      "exit_code": 0,
+      "seconds": 1.17,
+      "log": "test_multi_identity.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "3b819d566602e690b3cc9bc209a646d6267cd020f12af24dc75317e154d2ee58"
+    },
+    {
+      "test": "test_multi_left_diagnostic.py",
+      "exit_code": 0,
+      "seconds": 4.21,
+      "log": "test_multi_left_diagnostic.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "bf19d0e479a8aa6e0e5c68164c0f9b4c6ca7b513ffecb497e631bae798f025e6"
+    },
+    {
+      "test": "test_multi_mask_host.py",
+      "exit_code": 0,
+      "seconds": 2.24,
+      "log": "test_multi_mask_host.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "078c1e5685096a2fc13d1638c9a612b9ac25b4daa9661c12d77b40448d6f7f91"
+    },
+    {
+      "test": "test_multi_metadata.py",
+      "exit_code": 0,
+      "seconds": 1.32,
+      "log": "test_multi_metadata.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "5c887fc325331fbb80ae0822ef3fdad8097ad2bb27d12a8414d084b084e79a47"
+    },
+    {
+      "test": "test_multi_occlusion.py",
+      "exit_code": 0,
+      "seconds": 1.55,
+      "log": "test_multi_occlusion.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "3c2e11b816d143295c54ee9201400a3128e9ace6f7bd644cff4044c71502b1dc"
+    },
+    {
+      "test": "test_multi_panel.py",
+      "exit_code": 0,
+      "seconds": 1.4,
+      "log": "test_multi_panel.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "5803343a1694de3dcf45138be40a5a9a5ebeaf7d5b0bae0eac52d436710c70e2"
+    },
+    {
+      "test": "test_multi_panel_controls.py",
+      "exit_code": 0,
+      "seconds": 1.65,
+      "log": "test_multi_panel_controls.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "6b8b65901d5c50a5f6693f158e63fc1b871e50712caa166f2be64972fba89543"
+    },
+    {
+      "test": "test_multi_regions.py",
+      "exit_code": 0,
+      "seconds": 1.25,
+      "log": "test_multi_regions.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "fcec34602a61b1a944112c2e6dd4c79ef1ee636cb07061fcd0009813a867aa20"
+    },
+    {
+      "test": "test_multi_screen_crop.py",
+      "exit_code": 0,
+      "seconds": 5.19,
+      "log": "test_multi_screen_crop.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "f3111bef3c43c8101923fc24db8b5c585e5433741118ae74cfd251b37c7f980d"
+    },
+    {
+      "test": "test_multi_shop_cache.py",
+      "exit_code": 1,
+      "seconds": 10.88,
+      "log": "test_multi_shop_cache.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "b0e0b55420e3e739a4ae2c223e9dc565189543be930f98b3336029aaa2159d1f"
+    },
+    {
+      "test": "test_multi_shop_item_integration.py",
+      "exit_code": 0,
+      "seconds": 34.22,
+      "log": "test_multi_shop_item_integration.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "69c711cb72277611b2d116f25a45c72609c7440b2d73d8b8afc125165d69135b"
+    },
+    {
+      "test": "test_multi_shop_matching.py",
+      "exit_code": 0,
+      "seconds": 30.99,
+      "log": "test_multi_shop_matching.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "f71c340fb07608b7a3c83ecd0803dd547409b7edc2cac0ba6730c8d94d68a12f"
+    },
+    {
+      "test": "test_multi_shop_viewport.py",
+      "exit_code": 0,
+      "seconds": 26.91,
+      "log": "test_multi_shop_viewport.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "aca3f13883c3e3978ad4069d2d71a2adcf8583354c513008486c6d4053e89378"
+    },
+    {
+      "test": "test_multi_stage_settings.py",
+      "exit_code": 0,
+      "seconds": 5.31,
+      "log": "test_multi_stage_settings.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "e64d46d7bac3c61ae0ba23ec8896ed8df1b650b5808bb52d0937cc1e425a87ce"
+    },
+    {
+      "test": "test_multi_town.py",
+      "exit_code": 0,
+      "seconds": 2.62,
+      "log": "test_multi_town.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "7c83ae487ee515093155734e162aa409f2b4c4ec5d19f22ff600da7f2a5a291f"
+    },
+    {
+      "test": "test_multi_town_merchant.py",
+      "exit_code": 0,
+      "seconds": 9.92,
+      "log": "test_multi_town_merchant.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "0e71d126a9f10b7a395a04df950d32dcec35a275739f2069654d09e931b27389"
+    },
+    {
+      "test": "test_multi_visible_packages.py",
+      "exit_code": 0,
+      "seconds": 1.36,
+      "log": "test_multi_visible_packages.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "84aeeba5e63c0d37f1b48d7e1b9ed95188769a3579dec831ddff1309e3037eaa"
+    },
+    {
+      "test": "test_multi_window_capture.py",
+      "exit_code": 0,
+      "seconds": 2.23,
+      "log": "test_multi_window_capture.log",
+      "reused_prior_fresh_run": false,
+      "launcher_sha256": "54ede0984a9f8c2949010911b54cc789aef484626b1621f80a48ca4f459ee155"
+    }
+  ]
+}

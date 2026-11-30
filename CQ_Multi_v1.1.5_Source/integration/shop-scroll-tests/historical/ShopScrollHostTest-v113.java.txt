@@ -1,0 +1,173 @@
+package com.cq.popo;
+
+import android.graphics.Bitmap;
+import android.os.SystemClock;
+import com.cq.popo.core.*;
+import java.awt.image.BufferedImage;
+import java.io.File;
+import java.util.*;
+import javax.imageio.ImageIO;
+
+/** Real production host/core; only Android transport is a test boundary. */
+public final class ShopScrollHostTest {
+    static int assertions;
+    static void check(boolean ok,String message){assertions++;if(!ok)throw new AssertionError(message);}
+    static Object pending(PopoService p)throws Exception{return MultiFarmHostTest.pending.get(p);}
+    static Action action(Object p)throws Exception{return MultiFarmHostTest.action(p);}
+    static Controller core(PopoService p)throws Exception{return (Controller)MultiFarmHostTest.field(PopoService.class,"controller").get(p);}
+    static Bitmap merchant()throws Exception{return new Bitmap(ImageIO.read(new File(MultiFarmHostTest.root,"integration/duel-protection-tests/fixtures/merchant-v105.png")));}
+    static Action frame(PopoService p,Bitmap image)throws Exception{
+        SystemClock.now=Math.max(SystemClock.now,p.dueAt());
+        PopoService.FrameRequest r=p.frameRequest();Observation o=p.inspect(r,image,image,SystemClock.now);
+        check(o.screen==Observation.Screen.SHOP,"actual fixture remains SHOP through production inspect");
+        p.frameReady(r,o);Object queued=pending(p);check(queued!=null,"SHOP remains automatically actionable");return action(queued);
+    }
+    static void deliver(PopoService p)throws Exception{
+        Object queued=pending(p);int index=p.host.broker.queued.size();MultiFarmHostTest.run(queued);
+        check(p.host.broker.deliver(index),"fresh actual PendingFarm completes its Android callback");
+    }
+    // Synthetic horizontal transport of the real card rail, never claimed as a recorded device scroll.
+    static Bitmap translatedRail(Bitmap ignored,int dx)throws Exception{
+        BufferedImage im=ImageIO.read(new File(MultiFarmHostTest.root,"integration/duel-protection-tests/fixtures/merchant-v105.png"));
+        int left=528,right=1040,top=114,bottom=335;int[] src=im.getRGB(left,top,right-left,bottom-top,null,0,right-left);
+        for(int y=top;y<bottom;y++)for(int x=left;x<right;x++){
+            int from=x-left+dx;if(from>=0&&from<right-left)im.setRGB(x,y,src[(y-top)*(right-left)+from]);
+        }
+        return new Bitmap(im);
+    }
+    static void unchangedCallbacksNeverFinishEitherPane()throws Exception{
+        MultiFarmHostTest.reset();MultiService host=new MultiService();PopoService left=MultiFarmHostTest.pane(host,1),right=MultiFarmHostTest.pane(host,2);Bitmap shop=merchant();
+        Set<String> paths=new HashSet<>();
+        for(int i=0;i<14;i++)for(PopoService p:new PopoService[]{left,right}){
+            Action a=frame(p,shop);check(!a.target.equals("close"),"unchanged accepted drag must not falsely finish pane "+p.slot+" at attempt "+i);
+            check(a.kind==Action.Kind.SWIPE,"ambiguous unchanged catalog keeps retrying automatically");deliver(p);
+            android.graphics.Path path=host.broker.queued.get(host.broker.queued.size()-1).gesture.getStroke(0).getPath();
+            if(p.slot==2&&i>=2)paths.add(Math.round(path.points.get(0)[0])+":"+Math.round(path.points.get(0)[1])+":"+Math.round(path.points.get(1)[0])+":"+host.broker.queued.get(host.broker.queued.size()-1).gesture.getStroke(0).getDuration());
+            check(!core(p).waitingForTimer(),"unverified scan must never latch merchant timer waiting");
+            check(p.running(),"ambiguous single-page/empty catalog needs no manual resume");
+            check(p.tickets()==0&&p.keys()==0,"scroll verification cannot change purchase counts");
+        }
+        check(paths.size()>=3,"missed forward drags recover with distinct safe lanes/lengths/durations");
+        check(right.statusText().contains("자동 재시도"),"retry status explains automatic recovery");
+    }
+    static void missedInitialResetCannotSkipLeftCatalog()throws Exception{
+        MultiFarmHostTest.reset();MultiService host=new MultiService();PopoService p=MultiFarmHostTest.pane(host,2);Bitmap middle=merchant();
+        for(int i=0;i<7;i++){frame(p,middle);deliver(p);check(MultiFarmHostTest.field(Controller.class,"resetting").getBoolean(core(p)),"unchanged reset attempts must not assume the initial mid-rail view is the left boundary");}
+    }
+    static void reachFirstForward(PopoService p,Bitmap left,Bitmap advanced)throws Exception{
+        Bitmap[] frames={left,left,advanced,left,left,left,left};
+        for(int i=0;i<frames.length;i++){
+            Action a=frame(p,frames[i]);
+            if(i<6)check(MultiFarmHostTest.field(Controller.class,"resetting").getBoolean(core(p)),"left reset requires active away/return/confirm proof");
+            else check(a.x2<a.x&&!MultiFarmHostTest.field(Controller.class,"resetting").getBoolean(core(p)),"verified left endpoint releases the normal forward scan");
+            deliver(p);
+        }
+    }
+    static void observedTranslationCanReachRealEnd()throws Exception{
+        MultiFarmHostTest.reset();MultiService host=new MultiService();PopoService p=MultiFarmHostTest.pane(host,2);Bitmap a=merchant(),b=translatedRail(a,64);
+        reachFirstForward(p,a,b);
+        Action moved=frame(p,b);check(moved.kind==Action.Kind.SWIPE&&!moved.target.equals("close"),"coherent real-card translation keeps scanning");deliver(p);
+        boolean closed=false;
+        Bitmap nextFrame=b;
+        for(int i=0;i<10&&!closed;i++){Action next=frame(p,nextFrame);closed=next.target.equals("close");deliver(p);nextFrame=next.x2>next.x?a:b;}
+        check(closed&&core(p).waitingForTimer(),"previously moving catalog still closes its genuinely stable end");
+    }
+    static void laterMissedDragsNeedActiveEdgeProof()throws Exception{
+        MultiFarmHostTest.reset();MultiService host=new MultiService();PopoService p=MultiFarmHostTest.pane(host,2);Bitmap a=merchant(),b=translatedRail(a,64);
+        reachFirstForward(p,a,b);
+        frame(p,b);deliver(p);
+        for(int i=0;i<10;i++){Action next=frame(p,b);check(!next.target.equals("close")&&!core(p).waitingForTimer(),"motion in the past cannot prove a later missed drag reached the end");deliver(p);}
+    }
+    static RgbImage shiftedFarm(RgbImage image,int dx){
+        int[] pixels=image.pixels.clone();int left=346,right=684,top=75,bottom=222;
+        for(int y=top;y<bottom;y++)for(int x=left;x<right;x++)if(x+dx>=left&&x+dx<right)pixels[y*image.width+x]=image.pixels[y*image.width+x+dx];
+        return new RgbImage(image.width,image.height,pixels);
+    }
+    static void imageEvidenceNeedsCoherentTranslation()throws Exception{
+        RgbImage image=MultiFarmHostTest.rgb(new File(MultiFarmHostTest.root,"integration/shop-viewport-tests/fixtures/merchant-bilinear.png"));
+        ShopScrollGuard.Sample base=ShopScrollGuard.capture(image,69);
+        for(int dx:new int[]{12,68,204}){
+            ShopScrollGuard.Sample moved=ShopScrollGuard.capture(shiftedFarm(image,dx),69);
+            check(base.translated(moved,true),"coherent actual-card displacement with partial overlap must be observed: "+dx);
+            check(!base.translated(moved,false),"opposite-direction motion must not verify the issued swipe");
+        }
+        int[] noise=image.pixels.clone();for(int y=75;y<110;y++)for(int x=346;x<684;x++)noise[y*image.width+x]^=0x00ffffff;
+        check(!base.translated(ShopScrollGuard.capture(new RgbImage(image.width,image.height,noise),69),true),"one animated/title band cannot fabricate whole-card motion");
+        check(!base.translated(ShopScrollGuard.capture(image,0),true)&&!base.stable(ShopScrollGuard.capture(image,0)),"an offset change invalidates old evidence");
+    }
+    static void probesCannotReuseUnmatchedReturnOrRevokedOwnership()throws Exception{
+        for(String interruption:new String[]{"past-candidate","failed-return","cancelled-return","quiz","duel","stop"}){
+            MultiFarmHostTest.reset();MultiService host=new MultiService();PopoService p=MultiFarmHostTest.pane(host,2);Bitmap a=merchant(),b=translatedRail(a,64),past=translatedRail(a,128);
+            reachFirstForward(p,a,b);frame(p,b);deliver(p); // observed forward movement, next forward is pending.
+            frame(p,b);deliver(p); // candidate right stop -> reverse probe.
+            frame(p,a); // observed reverse movement -> forward return is pending.
+            if(interruption.equals("cancelled-return")){
+                Object item=pending(p);int index=host.broker.queued.size();MultiFarmHostTest.run(item);host.broker.queued.get(index).callback.onCancelled(host.broker.queued.get(index).gesture);
+            }else if(interruption.equals("stale")){
+                deliver(p);PopoService.FrameRequest stale=p.frameRequest();Observation o=p.inspect(stale,b,b,SystemClock.now);SystemClock.now+=1800;p.frameReady(stale,o);
+            }else if(interruption.equals("quiz")||interruption.equals("duel")){
+                host.quizOwns=interruption.equals("quiz");host.duelOwns=!host.quizOwns;p.frameReady(MultiFarmHostTest.request(p,69),new Observation(Observation.Screen.SHOP));
+                check(pending(p)==null,"new owner revokes the pending endpoint proof");host.quizOwns=false;host.duelOwns=false;
+            }else if(interruption.equals("stop")){
+                Object old=pending(p);p.stopRun();MultiFarmHostTest.run(old);check(!p.running(),"stop revokes pending endpoint probes");continue;
+            }else deliver(p);
+            Bitmap after=interruption.equals("past-candidate")?past:interruption.equals("failed-return")?a:b;
+            for(int i=0;i<4;i++){Action next=frame(p,after);check(!next.target.equals("close")&&!core(p).waitingForTimer(),interruption+" cannot complete an unproved endpoint");deliver(p);}
+        }
+    }
+    static void guardedRailKeepsTicketAndKeyPurchasePolicy()throws Exception{
+        for(String type:new String[]{"ticket","key"}){
+            MultiFarmHostTest.reset();MultiService host=new MultiService();PopoService p=MultiFarmHostTest.pane(host,2);Bitmap a=merchant(),b=translatedRail(a,64);
+            reachFirstForward(p,a,b);SystemClock.now=Math.max(SystemClock.now,p.dueAt());
+            PopoService.FrameRequest request=p.frameRequest();Observation shop=p.inspect(request,b,b,SystemClock.now);
+            // Trusted synthetic product isolates unchanged purchase policy from icon OCR;
+            // the pending real rail still comes from the actual production capture path.
+            shop.products.add(new Observation.Product(type,500,150));p.frameReady(request,shop);
+            check(action(pending(p)).target.equals(type),"verified rail movement leaves original "+type+" selection in control");deliver(p);
+            Observation buy=new Observation(Observation.Screen.BUY).at("close",669,47).at("price",550,300).item(type);buy.width=768;buy.height=355;
+            SystemClock.now=p.dueAt();MultiFarmHostTest.transact(p,buy,0,"TAP","price",false);MultiFarmHostTest.transact(p,buy,0,"TAP","price",true);MultiFarmHostTest.transact(p,buy,0,"TAP","close",true);
+            check(p.tickets()==0&&p.keys()==0,"guarded BUY keeps original deferred accounting");frame(p,b);deliver(p);
+            check(p.tickets()==(type.equals("ticket")?1:0)&&p.keys()==(type.equals("key")?1:0),"guarded SHOP return commits exactly the selected "+type);
+            frame(p,b);deliver(p);frame(p,a);deliver(p); // active endpoint reverse, then forward return.
+            Bitmap past=translatedRail(a,128);SystemClock.now=p.dueAt();request=p.frameRequest();shop=p.inspect(request,past,past,SystemClock.now);
+            shop.products.add(new Observation.Product(type,500,150));p.frameReady(request,shop);
+            check(action(pending(p)).target.equals(type),"overshooting endpoint return must clear the original ignored product slot before selecting a new "+type+" at the same x");
+        }
+    }
+    static void interruptedAwayProbeKeepsOriginalProductInvalidation()throws Exception{
+        for(String interruption:new String[]{"BUY","cancelled","unknown","unavailable","quiz","duel","geometry","restart"})for(String type:new String[]{"ticket","key"}){
+            MultiFarmHostTest.reset();MultiService host=new MultiService();PopoService p=MultiFarmHostTest.pane(host,2);Bitmap a=merchant(),b=translatedRail(a,64);
+            PopoService.FrameRequest r=p.frameRequest();Observation shop=p.inspect(r,b,b,SystemClock.now);shop.products.add(new Observation.Product(type,500,150));Controller c=core(p);
+            // Natural unchanged public core purchase transitions seed a genuinely
+            // ignored slot; actual sampled host delivery starts at SHOP return.
+            c.next(SystemClock.now,shop);c.next(SystemClock.now,shop);check(c.next(SystemClock.now,shop).target.equals(type),"original core selects seeded "+type);
+            Observation buy=new Observation(Observation.Screen.BUY).item(type).at("close",669,47).at("price",550,300);buy.width=768;buy.height=355;
+            c.next(SystemClock.now,buy);c.next(SystemClock.now,buy);shop.products.clear();p.frameReady(r,shop);deliver(p);
+            frame(p,b);deliver(p);frame(p,a); // reverse moved to a; forward return is pending.
+            if(interruption.equals("BUY")){
+                // Cancel helper transport, then observe an independently opened BUY.
+                Object item=pending(p);int index=host.broker.queued.size();MultiFarmHostTest.run(item);host.broker.queued.get(index).callback.onCancelled(host.broker.queued.get(index).gesture);
+                SystemClock.now=p.dueAt();p.frameReady(MultiFarmHostTest.request(p,0),buy);deliver(p);
+            }else if(interruption.equals("cancelled")){
+                Object item=pending(p);int index=host.broker.queued.size();MultiFarmHostTest.run(item);host.broker.queued.get(index).callback.onCancelled(host.broker.queued.get(index).gesture);
+            }else if(interruption.equals("unknown"))p.frameReady(MultiFarmHostTest.request(p,0),new Observation(Observation.Screen.UNKNOWN));
+            else if(interruption.equals("unavailable")){p.unavailable("test capture unavailable",350);deliver(p);}
+            else if(interruption.equals("quiz")||interruption.equals("duel")){
+                host.quizOwns=interruption.equals("quiz");host.duelOwns=!host.quizOwns;p.frameReady(MultiFarmHostTest.request(p,69),shop);host.quizOwns=false;host.duelOwns=false;
+            }else if(interruption.equals("geometry"))p.updateWindow(new GameWindowPolicy.Candidate(GameWindowPolicy.CQ_PACKAGE,2,1100,0,2050,540,1),true);
+            else {p.stopRun();p.startRun();}
+            SystemClock.now=Math.max(SystemClock.now,p.dueAt());r=p.frameRequest();shop=p.inspect(r,a,a,SystemClock.now);shop.products.add(new Observation.Product(type,500,150));p.frameReady(r,shop);
+            if(interruption.equals("restart"))check(MultiFarmHostTest.field(Controller.class,"resetting").getBoolean(c)&&action(pending(p)).kind==Action.Kind.SWIPE,"new run clears old pending rail evidence and starts a new reset");
+            else check(action(pending(p)).target.equals(type),interruption+" after away probe cannot retain a stale ignored "+type+" at the same x");
+            check(p.tickets()==(type.equals("ticket")?1:0)&&p.keys()==(type.equals("key")?1:0),"interruption does not duplicate seeded purchase counters");
+        }
+    }
+    public static void main(String[] args)throws Exception{
+        MultiFarmHostTest.root=new File(args[0]);File dir=new File(MultiFarmHostTest.root,"app/assets/templates");
+        for(String name:java.nio.file.Files.readAllLines(new File(dir,"catalog.txt").toPath())){name=name.trim();if(!name.isEmpty()&&!name.startsWith("#"))MultiFarmHostTest.templates.put(name,MultiFarmHostTest.rgb(new File(dir,name+".png")));}
+        check(Controller.class.getProtectionDomain().getCodeSource().getLocation().toString().endsWith("/v105-core-original.jar"),"actual original APK Controller is executed");
+        ShopScrollDeferredTest.run();ShopScrollCoreStateTest.main(new String[0]);interruptedAwayProbeKeepsOriginalProductInvalidation();imageEvidenceNeedsCoherentTranslation();missedInitialResetCannotSkipLeftCatalog();unchangedCallbacksNeverFinishEitherPane();observedTranslationCanReachRealEnd();laterMissedDragsNeedActiveEdgeProof();probesCannotReuseUnmatchedReturnOrRevokedOwnership();guardedRailKeepsTicketAndKeyPurchasePolicy();
+        MultiFarmHostTest.originalPurchaseFlow();MultiFarmHostTest.staleMerchantFrameCannotForgetSelectedProduct();MultiFarmHostTest.acceptedFarmStillObeysOwnershipAndPhysicalGuards();MultiFarmHostTest.fences();
+        System.out.println("PASS ShopScrollHostTest "+assertions+" assertions; production PopoService + original APK Controller");
+    }
+}

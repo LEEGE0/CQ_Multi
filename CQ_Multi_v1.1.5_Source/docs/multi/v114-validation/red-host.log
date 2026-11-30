@@ -1,0 +1,18 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+Exception in thread "main" java.lang.AssertionError: merchant gesture retains original Controller duration
+	at com.cq.popo.MultiFarmHostTest.check(MultiFarmHostTest.java:23)
+	at com.cq.popo.MultiFarmHostTest.actualShop(MultiFarmHostTest.java:111)
+	at com.cq.popo.MultiFarmHostTest.main(MultiFarmHostTest.java:388)
+Traceback (most recent call last):
+  File "/workspace/scratch/d2cabf69db98/v114-work/CQ_Multi_v1.1.4_Source/tools/test_multi_farm_host.py", line 29, in <module>
+    subprocess.run([str(java),'-Xverify:all','-Djava.awt.headless=true','-cp',str(jar)+os.pathsep+str(out),'com.cq.popo.MultiFarmHostTest',str(root)],cwd=root,check=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/workspace/scratch/d2cabf69db98/deps-20261111/jdk/bin/java', '-Xverify:all', '-Djava.awt.headless=true', '-cp', '/workspace/scratch/d2cabf69db98/v114-work/CQ_Multi_v1.1.4_Source/integration/shop-viewport-tests/provenance/v105-core-original.jar:/workspace/scratch/d2cabf69db98/v114-work/CQ_Multi_v1.1.4_Source/build/multi-farm-host-tests', 'com.cq.popo.MultiFarmHostTest', '/workspace/scratch/d2cabf69db98/v114-work/CQ_Multi_v1.1.4_Source']' returned non-zero exit status 1.

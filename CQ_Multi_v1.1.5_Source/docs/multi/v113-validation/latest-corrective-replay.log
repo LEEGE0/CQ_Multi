@@ -1,0 +1,7 @@
+actual-with-synthetic-rail-shift-0-frame0 screen=SHOP products=ticket@588.0,138.5; action=TAP/ticket stable=0 ignored=[] count=3,5
+actual-with-synthetic-rail-shift-0-frame1 screen=SHOP products=ticket@588.0,138.5; action=SWIPE/ stable=0 ignored=[ticket:33] count=3,5
+actual-with-synthetic-rail-shift-0-frame2 screen=SHOP products=ticket@588.0,138.5; action=SWIPE/ stable=0 ignored=[ticket:33] count=3,5
+actual-with-synthetic-rail-shift--64-frame3 screen=SHOP products=ticket@630.0,138.5; action=SWIPE/ stable=0 ignored=[ticket:33] count=3,5
+actual-with-synthetic-rail-shift--5-frame4 screen=SHOP products=ticket@592.0,138.5; action=SWIPE/ stable=0 ignored=[ticket:33] count=3,5
+actual-with-synthetic-rail-shift-0-frame5 screen=SHOP products=ticket@588.0,138.5; action=SWIPE/ stable=0 ignored=[ticket:33] count=3,5
+actual-with-synthetic-rail-shift-0-frame6 screen=SHOP products=ticket@588.0,138.5; action=SWIPE/ stable=0 ignored=[ticket:33] count=3,5

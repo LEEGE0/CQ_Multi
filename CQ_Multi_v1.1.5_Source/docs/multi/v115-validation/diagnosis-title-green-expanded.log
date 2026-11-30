@@ -1,0 +1,10 @@
+Exception in thread "main" java.lang.AssertionError: actual 1.1.4 right diagnostic nearest route 4 must remain legitimate STAGE instead of closing its X
+	at com.cq.popo.ChallengeStageTest.check(ChallengeStageTest.java:12)
+	at com.cq.popo.ChallengeStageTest.latestStageDiagnostic(ChallengeStageTest.java:36)
+	at com.cq.popo.ChallengeStageTest.main(ChallengeStageTest.java:171)
+Traceback (most recent call last):
+  File "/workspace/scratch/d2cabf69db98/v115-work/CQ_Multi_v1.1.5_Source/tools/test_multi_challenge_stages.py", line 52, in <module>
+    subprocess.run([java,'-Xverify:all','-Djava.awt.headless=true','-cp',str(jar)+os.pathsep+str(OUT),'com.cq.popo.ChallengeStageTest',str(ROOT),str(OUT)],check=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/workspace/scratch/d2cabf69db98/deps-20261111/jdk/bin/java', '-Xverify:all', '-Djava.awt.headless=true', '-cp', '/workspace/scratch/d2cabf69db98/v115-work/CQ_Multi_v1.1.5_Source/integration/shop-viewport-tests/provenance/v105-core-original.jar:/workspace/scratch/d2cabf69db98/v115-work/CQ_Multi_v1.1.5_Source/build/challenge-stage-tests', 'com.cq.popo.ChallengeStageTest', '/workspace/scratch/d2cabf69db98/v115-work/CQ_Multi_v1.1.5_Source', '/workspace/scratch/d2cabf69db98/v115-work/CQ_Multi_v1.1.5_Source/build/challenge-stage-tests']' returned non-zero exit status 1.

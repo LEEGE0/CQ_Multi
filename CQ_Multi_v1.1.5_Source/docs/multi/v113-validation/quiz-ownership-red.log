@@ -1,0 +1,15 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+Exception in thread "main" java.lang.AssertionError: stale absent quiz frame cannot claim quiz ownership or interrupt shop proof
+	at com.cq.popo.QuizQueueFreshnessTest.check(QuizQueueFreshnessTest.java:5)
+	at com.cq.popo.QuizQueueFreshnessTest.absentFreshnessDoesNotOwnInput(QuizQueueFreshnessTest.java:14)
+	at com.cq.popo.QuizQueueFreshnessTest.main(QuizQueueFreshnessTest.java:25)
+Traceback (most recent call last):
+  File "/workspace/scratch/d2cabf69db98/run_v113_quiz_target.py", line 11, in <module>
+    exec('quiz_host_sources='+block)
+  File "<string>", line 11, in <module>
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/workspace/scratch/d2cabf69db98/deps-20261111/jdk/bin/java', '-cp', '/workspace/scratch/d2cabf69db98/v113-work/CQ_Multi_v1.1.3_Source/build/quiz-ownership-target/quiz:/workspace/scratch/d2cabf69db98/v113-work/CQ_Multi_v1.1.3_Source/quiz-module/dist/cq-quiz-core-2.0.2.jar', 'com.cq.popo.QuizQueueFreshnessTest']' returned non-zero exit status 1.

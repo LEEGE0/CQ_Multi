@@ -1,0 +1,31 @@
+{
+  "base_source_sha256": "96dee8d55f2a7b94a714f41eef620f5854e999895f4bcead0c244d02ce9ca6a6",
+  "version": "1.1.1",
+  "version_code": 10101,
+  "build_id": "20261111-P1",
+  "base_file_count": 1223,
+  "changed_existing_files": [
+    "README_KO.md",
+    "app/smali/com/cq/popo/MultiActivity.smali",
+    "app/smali/com/cq/popo/MultiDiagnostics.smali",
+    "app/smali/com/cq/popo/PopoService$FrameRequest.smali",
+    "app/smali/com/cq/popo/PopoService$PendingFarm$1.smali",
+    "app/smali/com/cq/popo/PopoService$PendingFarm.smali",
+    "app/smali/com/cq/popo/PopoService.smali",
+    "docs/multi/generated-sources.json",
+    "integration/java/com/cq/popo/MultiDiagnostics.java",
+    "integration/java/com/cq/popo/PopoService.java",
+    "integration/multi-export-tests/com/cq/popo/MultiExportTest.java.template",
+    "integration/multi-farm-host-tests/com/cq/popo/MultiFarmHostTest.java",
+    "tools/test_multi_farm_host.py"
+  ],
+  "unchanged_existing_files": 1210,
+  "deleted_existing_files": [],
+  "apk_sha256": "08ea8b39babc4a8a22146f22ebcfde79dd643eec2dddd4d8808295d90f4b8f92",
+  "canonical_launchers": 33,
+  "passed_launchers": 32,
+  "failed_launchers": [
+    "test_multi_shop_cache.py"
+  ],
+  "generated_source_fingerprint_matches": true
+}

@@ -1,0 +1,2 @@
+PASS FarmBattleTest 96 checks; actual battle/menu inputs and original farm core; popup/mask mutations explicitly synthetic
+PASS MultiFarmHostTest 461 assertions; production PopoService + PendingFarm, original APK core + real arena Vision

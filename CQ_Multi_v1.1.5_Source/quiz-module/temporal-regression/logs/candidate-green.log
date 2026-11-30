@@ -1,0 +1,10 @@
+Note: /workspace/scratch/e8478b897470/quiz-runtime-update/app/quiz-module/quiz-core/src/main/java/kr/cq/common/quiz/QuizVision.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+PASS QuizEvidence ambiguity, animation identity and thresholds
+PASS FishingQuizAdapter freshness and replay liveness
+PASS QuizIntegration600ms input guard and replay liveness
+PASS QuizEvidence cadence independence
+PASS QuizEvidence retains the80ms qualifying anchor
+PASS FishingQuizAdapter real33ms medium stream
+PASS QuizIntegration real33ms medium stream
+QuizTemporalRegression: 65 checks, 0 failures

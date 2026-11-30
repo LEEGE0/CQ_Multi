@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "non_signature_payload_entries_identical": 51,
+  "clean_apk_sha256": "7a34c0bf1365a613f161c67fad20af49a5da822cd2198ac54a7011c1111127bb",
+  "release_apk_sha256": "a1e8e787e92c218bfa80fb9d430446914ab8d0cc06e4bde56354c7ff7cc7d723",
+  "sdk_required_for_clean_package_rebuild": false
+}

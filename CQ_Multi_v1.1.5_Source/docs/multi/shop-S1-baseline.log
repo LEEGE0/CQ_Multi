@@ -1,0 +1,20 @@
+Original recognizer loaded from file:/workspace/scratch/d2cabf69db98/left-debug-current/CQ_Multi_v1.0.8_Source/integration/shop-viewport-tests/provenance/v105-core-original.jar
+pane1 warmup_ms=950.332
+pane2 warmup_ms=645.487
+pane1 iter0 raw=RECOVERY raw_ms=57.349 shifted=SHOP shifted_ms=10.103 original_products=ticket@575.0,138.5; adapted=SHOP products=ticket@575.0,138.5; adapter_ms=1484.642 offset=69 detections=0
+pane1 iter1 raw=RECOVERY raw_ms=47.131 shifted=SHOP shifted_ms=5.689 original_products=ticket@575.0,138.5; adapted=SHOP products=ticket@575.0,138.5; adapter_ms=1477.284 offset=69 detections=0
+pane1 iter2 raw=RECOVERY raw_ms=47.066 shifted=SHOP shifted_ms=5.481 original_products=ticket@575.0,138.5; adapted=SHOP products=ticket@575.0,138.5; adapter_ms=1406.446 offset=69 detections=0
+pane1 iter3 raw=RECOVERY raw_ms=39.867 shifted=SHOP shifted_ms=7.062 original_products=ticket@575.0,138.5; adapted=SHOP products=ticket@575.0,138.5; adapter_ms=1439.470 offset=69 detections=0
+pane1 pattern=ticket_word variants=1708 candidate_positions=5593700 find_ms=273.887 hits=0
+pane1 pattern=key_word variants=616 candidate_positions=2429350 find_ms=119.867 hits=0
+pane1 pattern=ticket_icon variants=648 candidate_positions=5639168 find_ms=990.110 hits=0
+pane1 pattern=key_icon variants=578 candidate_positions=5756300 find_ms=78.532 hits=0
+pane2 iter0 raw=RECOVERY raw_ms=56.374 shifted=SHOP shifted_ms=5.942 original_products=ticket@691.0,138.5; adapted=SHOP products=ticket@691.0,138.5; adapter_ms=2099.317 offset=69 detections=1
+pane2 iter1 raw=RECOVERY raw_ms=43.195 shifted=SHOP shifted_ms=6.069 original_products=ticket@691.0,138.5; adapted=SHOP products=ticket@691.0,138.5; adapter_ms=2127.878 offset=69 detections=1
+pane2 iter2 raw=RECOVERY raw_ms=45.545 shifted=SHOP shifted_ms=6.334 original_products=ticket@691.0,138.5; adapted=SHOP products=ticket@691.0,138.5; adapter_ms=2118.169 offset=69 detections=1
+pane2 iter3 raw=RECOVERY raw_ms=42.439 shifted=SHOP shifted_ms=6.074 original_products=ticket@691.0,138.5; adapted=SHOP products=ticket@691.0,138.5; adapter_ms=2237.983 offset=69 detections=1
+detection ticket_word ticket @654,85 74x13 score=0.8335 mae=14.108 corr=0.7426
+pane2 pattern=ticket_word variants=1708 candidate_positions=5593700 find_ms=383.724 hits=1
+pane2 pattern=key_word variants=616 candidate_positions=2429350 find_ms=246.580 hits=0
+pane2 pattern=ticket_icon variants=648 candidate_positions=5639168 find_ms=1589.338 hits=0
+pane2 pattern=key_icon variants=578 candidate_positions=5756300 find_ms=68.055 hits=0

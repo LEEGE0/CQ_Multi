@@ -1,0 +1,1 @@
+package com.cq.popo.core;public final class Controller {public boolean waiting=true;public int unavailable;public boolean waitingForTimer(){return waiting;}public void onUnavailable(){unavailable++;} }

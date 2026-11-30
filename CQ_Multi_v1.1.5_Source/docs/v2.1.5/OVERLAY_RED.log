@@ -1,0 +1,10 @@
+Exception in thread "main" java.lang.AssertionError: queued retry must be invalidated by observed START target obstruction, and must need new proof after it clears
+	at com.cq.popo.DuelBridgeRuntimeTest.check(DuelBridgeRuntimeTest.java:19)
+	at com.cq.popo.DuelBridgeRuntimeTest.overlayProof(DuelBridgeRuntimeTest.java:638)
+	at com.cq.popo.DuelBridgeRuntimeTest.main(DuelBridgeRuntimeTest.java:642)
+Traceback (most recent call last):
+  File "/workspace/scratch/d451c16d4194/review_v215_final/run.py", line 11, in <module>
+    subprocess.run([str(java),'-cp',str(classes),'com.cq.popo.DuelBridgeRuntimeTest','overlay-proof'],cwd=r,env=env,check=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/workspace/scratch/d451c16d4194/toolchain/jdk/jdk-17/bin/java', '-cp', '/workspace/scratch/d451c16d4194/review_v215_final/classes', 'com.cq.popo.DuelBridgeRuntimeTest', 'overlay-proof']' returned non-zero exit status 1.

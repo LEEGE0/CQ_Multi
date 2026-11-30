@@ -1,0 +1,20 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+changed_real_roi pane1 full_pipeline_ms=[928.54342, 1302.566829, 847.1938] median=928.54342; every frame differs, host replay only
+changed_real_roi pane2 full_pipeline_ms=[416.620932, 475.010447, 440.08431] median=440.08431; every frame differs, host replay only
+Exception in thread "main" java.lang.AssertionError: changing actual item ROI must avoid prior exhaustive multi-second cost: median full-pipeline host budget 650ms per pane
+	at com.cq.popo.ShopCacheTest.check(ShopCacheTest.java:17)
+	at com.cq.popo.ShopCacheTest.changedRealFrames(ShopCacheTest.java:39)
+	at com.cq.popo.ShopCacheTest.main(ShopCacheTest.java:133)
+Traceback (most recent call last):
+  File "/workspace/scratch/d2cabf69db98/v111-popo-work/CQ_Multi_v1.1.1_Source/tools/test_multi_shop_cache.py", line 43, in <module>
+    subprocess.run(command+['com.cq.popo.ShopCacheTest',str(root)],check=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/workspace/scratch/d2cabf69db98/deps-20261111/jdk/bin/java', '-Xverify:all', '-Djava.awt.headless=true', '-cp', '/workspace/scratch/d2cabf69db98/v111-popo-work/CQ_Multi_v1.1.1_Source/integration/shop-viewport-tests/provenance/v105-core-original.jar:/workspace/scratch/d2cabf69db98/v111-popo-work/CQ_Multi_v1.1.1_Source/build/shop-cache-tests/classes', 'com.cq.popo.ShopCacheTest', '/workspace/scratch/d2cabf69db98/v111-popo-work/CQ_Multi_v1.1.1_Source']' returned non-zero exit status 1.

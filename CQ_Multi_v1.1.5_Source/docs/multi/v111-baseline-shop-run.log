@@ -1,0 +1,6 @@
+changed_real_roi pane1 full_pipeline_ms=[992.461762, 784.144633, 805.910189] median=805.910189; every frame differs, host replay only
+changed_real_roi pane2 full_pipeline_ms=[452.932889, 513.967004, 469.048935] median=469.048935; every frame differs, host replay only
+Exception in thread "main" java.lang.AssertionError: changing actual item ROI must avoid prior exhaustive multi-second cost: median full-pipeline host budget 650ms per pane
+	at com.cq.popo.ShopCacheTest.check(ShopCacheTest.java:17)
+	at com.cq.popo.ShopCacheTest.changedRealFrames(ShopCacheTest.java:39)
+	at com.cq.popo.ShopCacheTest.main(ShopCacheTest.java:133)

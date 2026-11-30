@@ -1,0 +1,10 @@
+<resources>
+ <string name="app_name">크퀘 결투장</string>
+ <string name="service_description">선택한 게임의 화면을 기기 안에서 확인하고 결투장 입장과 지정한 두 지점 터치를 진행합니다. 퀴즈와 티켓 0개 분기는 별도 소스 연결 전까지 입력을 보류합니다. 화면이나 터치 정보를 외부로 전송하지 않습니다.</string>
+ <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+  <item name="android:fontFamily">sans</item><item name="android:colorAccent">#A42F38</item>
+  <item name="android:windowLightStatusBar">false</item><item name="android:statusBarColor">#221C25</item>
+  <item name="android:navigationBarColor">#221C25</item><item name="android:windowActionModeOverlay">true</item>
+  <item name="android:windowLightNavigationBar">false</item>
+ </style>
+</resources>

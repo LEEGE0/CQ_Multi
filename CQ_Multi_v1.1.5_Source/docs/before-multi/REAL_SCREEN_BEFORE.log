@@ -1,0 +1,21 @@
+original: present=true rank=0 result=false confirm=false scores=[] centers=[] reason=위 용사 4명 분리 중 ms=58.04077
+FAIL: original four portraits
+FAIL: original expected rank 4
+FAIL: original needs complete scores
+upper mirrored: present=true rank=0 result=false confirm=false scores=[] centers=[] reason=위 용사 4명 분리 중 ms=38.50504
+FAIL: upper mirrored four portraits
+FAIL: upper mirrored expected rank 1
+FAIL: upper mirrored needs complete scores
+brightness 0.75: present=true rank=0 result=false confirm=false scores=[0.6492232700931296, 0.5680291711041805, 0.65468434587121, 0.6096539415408972] centers=[297.0, 327.0, 362.0, 408.0] reason=용사 비교 중 ms=79.808617
+FAIL: brightness 0.75 expected rank 4
+FAIL: brightness 0.75 existing confidence threshold
+brightness 1.15: present=true rank=0 result=false confirm=false scores=[0.7148652809554581, 0.5277884860804614, 0.6883913568920732, 0.5969284862209328] centers=[296.0, 328.0, 362.0, 411.0] reason=용사 비교 중 ms=52.396989
+FAIL: brightness 1.15 expected rank 4
+FAIL: brightness 1.15 existing confidence threshold
+outside scenery: present=true rank=0 result=false confirm=false scores=[] centers=[] reason=위 용사 4명 분리 중 ms=5.530371
+FAIL: outside scenery four portraits
+FAIL: outside scenery expected rank 4
+FAIL: outside scenery needs complete scores
+QuizRealScreenTest: 22 checks; failures=13 (1 real screenshot + derived variants)
+Exception in thread "main" java.lang.AssertionError: 13 real-screen regression failures
+	at kr.cq.common.quiz.QuizRealScreenTest.main(QuizRealScreenTest.java:40)

@@ -1,0 +1,12 @@
+RED initial real4896 TEAM START-UP unexpectedly injects A/B (v215 behavior).
+GREEN v216 own START+positive loading handshake; strict timestamp >acceptedAt.
+RED equal-ms loading cannot prove post-dispatch capture, fixed strict comparison.
+RED queued/refused START retry overwrote actually accepted START and lost later loading/UP; fixed pendingStart assignment only onAccepted.
+GREEN focused loading-start:70 assertions. GREEN full bridge before capture cadence correction:601 assertions.
+Final capture cadence LOADING_POLL_MS350 to exceed AOSP screenshot333ms minimum; A/B clock remains120ms. Full final rerun pending.
+No TouchController, Smali, version or build edits by agent.
+GREEN final350ms capture full bridge601.
+Additional RED missing START result callback after native UP + positive loading did not arm by1500mswatchdog.
+Final fix requires actually accepted own START+fresh strict post-dispatch black loading for bout intent; Touch busy serialization defers actual pair until UP/cancel20ms/watchdog1500. No successful-completion dependency.
+GREEN loading-callback-loss13 assertions; GREEN final fullDuelBridgeRuntimeTest618 assertions.
+Production frozen final; no running test processes; TouchController untouched.

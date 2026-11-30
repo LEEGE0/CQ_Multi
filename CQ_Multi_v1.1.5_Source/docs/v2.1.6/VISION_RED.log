@@ -1,0 +1,15 @@
+PASS CoreTest: 226 assertions
+PASS AsyncFrameGateTest: 7 assertions
+PASS CombatContinuityTest: 101 assertions
+PASS CombatInputGateTest: 92 assertions
+PASS InputLeaseTest: 16 assertions
+Exception in thread "main" java.lang.AssertionError: positive black VS loading must not require a fixed league title: loading_027.jpg got UNKNOWN
+	at VisionTest.loadingWithoutFixedLeague(VisionTest.java:69)
+	at VisionTest.main(VisionTest.java:82)
+Traceback (most recent call last):
+  File "/workspace/scratch/d451c16d4194/CQ_Popo_Duel/duel-module/tools/test.py", line 11, in <module>
+    if (r/'tests'/f'{name}.java').exists():subprocess.run([str(jdk/'bin/java'),'-cp',str(out),name],cwd=r,env=env,check=True)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/workspace/scratch/d451c16d4194/toolchain/jdk/jdk-17/bin/java', '-cp', '/workspace/scratch/d451c16d4194/CQ_Popo_Duel/duel-module/build/test', 'VisionTest']' returned non-zero exit status 1.

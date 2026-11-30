@@ -1,0 +1,357 @@
+RUN test_multi_adapters.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS TouchQueueAcceptanceTest: 11 assertions
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS RecognitionIsolationTest: 4 assertions
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS QuizQueueFreshnessTest: 5 assertions
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS DuelOverlayEvidenceTest: 30 assertions
+PASS multi-binding: 23 assertions
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS QuizHostDeliveryTest: 68 assertions
+PASS DuelBridgeRuntimeTest: 756 assertions
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS TouchDeliveryTest: 25 assertions
+PASS TouchRuntimeTest: 19 assertions
+PASS TouchClockTest: 91 assertions
+PASS TouchOrderingTest: 25 assertions
+PASS TapRandomizationTest: 230 assertions
+PASS DelayedFlowTest: 51 assertions
+PASS StartCompletionTest: 227 assertions
+PASS test_multi_adapters.py
+RUN test_multi_capture_dispatch.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+CaptureDispatchHostTest: 9 passed
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+v1.0.2 baseline rejected: queue both pane frames before inspection
+PASS test_multi_capture_dispatch.py
+RUN test_multi_challenge_stages.py
+PASS ChallengeStageTest 225 assertions; supplied screenshots + actual original APK core
+PASS test_multi_challenge_stages.py
+RUN test_multi_core.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS CoreTest: 226 assertions
+PASS AsyncFrameGateTest: 7 assertions
+PASS CombatContinuityTest: 101 assertions
+PASS CombatInputGateTest: 92 assertions
+PASS InputLeaseTest: 16 assertions
+entry_empty_v110/actual.png => ENTRY tickets=0 confidence=1.000
+main_001.jpg => MAIN tickets=null confidence=0.899
+mode_002.jpg => MODE_SELECT tickets=null confidence=0.854
+mode_003.jpg => MODE_SELECT tickets=null confidence=0.838
+entry_10_image.png => ENTRY tickets=10 confidence=0.918
+entry_8_user_4767.png => ENTRY tickets=8 confidence=0.842
+entry_6_user_4793.png => ENTRY tickets=6 confidence=0.842
+entry_8_user_4767_q75.jpg => ENTRY tickets=8 confidence=0.811
+synthetic_entry_0_q75.jpg => ENTRY tickets=0 confidence=0.912
+synthetic_entry_1_q75.jpg => ENTRY tickets=1 confidence=0.912
+entry_8_user_4767_q90.jpg => ENTRY tickets=8 confidence=0.829
+synthetic_entry_0_q90.jpg => ENTRY tickets=0 confidence=0.955
+synthetic_entry_1_q90.jpg => ENTRY tickets=1 confidence=0.955
+entry_9_045.jpg => ENTRY tickets=9 confidence=0.955
+entry_9_046.jpg => ENTRY tickets=9 confidence=0.962
+entry_9_047.jpg => ENTRY tickets=9 confidence=0.958
+opponent_010.jpg => OPPONENT tickets=null confidence=0.958
+counter_8_47_25.png => OPPONENT tickets=null confidence=0.898
+team_014.jpg => TEAM tickets=null confidence=0.973
+team_019.jpg => TEAM tickets=null confidence=0.979
+team_050.jpg => TEAM tickets=null confidence=0.977
+team_start_v018/team_android.png => TEAM tickets=null confidence=0.766
+team_start_v018/team_q75_android.png => TEAM tickets=null confidence=0.758
+loading_027.jpg => LOADING tickets=null confidence=0.923
+loading_029.jpg => LOADING tickets=null confidence=0.998
+loading_051.jpg => LOADING tickets=null confidence=0.924
+loading_055.jpg => LOADING tickets=null confidence=0.986
+battle_035.jpg => BATTLE tickets=null confidence=0.894
+battle_039.jpg => BATTLE tickets=null confidence=0.777
+battle_057.jpg => BATTLE tickets=null confidence=0.867
+battle_063.jpg => BATTLE tickets=null confidence=0.740
+win_041.jpg => WIN tickets=null confidence=0.738
+win_042.jpg => WIN tickets=null confidence=0.688
+win_064.jpg => WIN tickets=null confidence=0.712
+win_066.jpg => WIN tickets=null confidence=0.647
+win_user_4803.png => WIN tickets=null confidence=0.744
+result_044.jpg => RESULT tickets=null confidence=0.953
+quiz_007.jpg => QUIZ tickets=null confidence=0.997
+goddess_016.jpg => UNKNOWN tickets=null confidence=0.000
+goddess_018.jpg => UNKNOWN tickets=null confidence=0.000
+synthetic_entry_0.png => ENTRY tickets=0 confidence=1.000
+synthetic_entry_1.png => ENTRY tickets=1 confidence=1.000
+synthetic_entry_2.png => ENTRY tickets=2 confidence=1.000
+synthetic_entry_3.png => ENTRY tickets=3 confidence=1.000
+synthetic_entry_4.png => ENTRY tickets=4 confidence=1.000
+synthetic_entry_5.png => ENTRY tickets=5 confidence=1.000
+synthetic_entry_6.png => ENTRY tickets=6 confidence=1.000
+synthetic_entry_7.png => ENTRY tickets=7 confidence=1.000
+synthetic_entry_8.png => ENTRY tickets=8 confidence=1.000
+synthetic_blank_numerator.png => ENTRY tickets=null confidence=1.000
+synthetic_missing_context.png => ENTRY tickets=null confidence=1.000
+synthetic_garbage_numerator.png => ENTRY tickets=null confidence=1.000
+synthetic_black.png => UNKNOWN tickets=null confidence=0.000
+synthetic_yellow.png => UNKNOWN tickets=null confidence=0.000
+PASS VisionTest: 286 assertions
+PASS TicketReaderRegressionTest: 124 assertions
+PASS TicketAvailabilityTest: 65 assertions
+PASS ForegroundPolicyTest: 48 assertions
+PASS LoadingStartTest: 114 assertions
+PASS EmptyResultTest: 146 assertions
+PASS MenuTargetsTest: 28 assertions
+PASS test_multi_core.py
+RUN test_multi_delegate_count.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS DelegateCountDragTest 763 checks; actual original APK controller and immutable actions
+PASS test_multi_delegate_count.py
+RUN test_multi_diagnostics.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+MultiDiagnosticsTest: 16 passed
+PASS test_multi_diagnostics.py
+RUN test_multi_duel_farm_flow.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS DuelFarmFlowTest: 26 checks; synthetic farm observations + actual original Controller + production duel bridge
+PASS test_multi_duel_farm_flow.py
+RUN test_multi_duel_menu_protection.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS DuelMenuProtectionTest: 36 assertions
+PASS test_multi_duel_menu_protection.py
+RUN test_multi_duel_tickets.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS DuelWaitPolicyTest: 110 assertions
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS DuelBridgeRuntimeTest tickets: 133 assertions
+PASS test_multi_duel_tickets.py
+RUN test_multi_export.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+Output calls: singles=114 bulks=406 bytes=200677
+MultiExportTest: cancel, launch error, rotation, process-loss feedback, nested ZIP identity, output failures, owner finish and bulk forwarding passed
+PASS test_multi_export.py
+RUN test_multi_farm_battle.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS FarmBattleTest 96 checks; actual battle/menu inputs and original farm core; popup/mask mutations explicitly synthetic
+PASS test_multi_farm_battle.py
+RUN test_multi_farm_host.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS MultiFarmHostTest 551 assertions; production PopoService + PendingFarm, original APK core + real arena Vision
+PASS test_multi_farm_host.py
+RUN test_multi_frame_workers.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PaneFrameWorkersTest: 8 passed
+PASS test_multi_frame_workers.py
+RUN test_multi_geometry_broker.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS AOSP stationary90ms tap: exact DOWN-to-UP duration despite immediate first callback
+PASS AOSP stationary1200ms hold: idle slices keep the accepted contact without empty dispatch
+PASS unequal stationary peers: independent actual UP times and accepted IDs
+PASS late peer after virtual waits: physical overlap, held1200ms and peer90ms
+PASS STOP inside virtual hold: immediate owner cancellation and independent peer UP
+PASS callback timing: early, declared-duration, late, and duplicate results remain bounded
+PASS virtual wait telemetry: accepted shared batches describe only physical dispatches
+PASS MultiRuntimeTest 117 checks
+PASS BrokerDiagnosticsTest 4 scenarios
+PASS production broker: 16 continuously backlogged pairs per pane, 16 shared batches, 32 independent accepted/completed sources
+PASS production broker: peer stop during merged town/A-B preserves the full 1200ms swipe and cancels only peer
+PASS staggered live A/B clocks (10ms): 8 shared physical batches, pane completions=7/7
+PASS staggered live A/B clocks (60ms): 8 shared physical batches, pane completions=7/7
+PASS staggered live A/B clocks (100ms): 8 shared physical batches, pane completions=7/7
+PASS late farm drag: full 1200ms continuation with live combat in every chunk
+PASS shared peer stop: stopped source cancels once, other live clock continues
+PASS pane restart at Android stroke cap: release reservation preserves the peer
+PASS staggered nonrepeat taps: 6 simultaneous physical batches of 19 in1000ms, accepted=7/6
+PASS short tap/long press/swipe overlap: original paths, durations, and contact counts preserved
+PASS nonrepeat peer STOP: isolated cancellation, full peer swipe, all contacts released
+PASS delayed source: no empty physical dispatch or unbounded scheduling loop
+PASS unequal source timing: short peer cannot advance a delayed contact early
+PASS contact-free tail: peer STOP, duplicate results, and watchdog remain isolated
+PASS test_multi_geometry_broker.py
+RUN test_multi_host.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+GameWindowPolicyTest: 24 checks passed
+PaneActionFenceTest: 15 checks passed
+PASS test_multi_host.py
+RUN test_multi_identity.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+WindowIdentityCacheTest: 39 assertions passed
+PASS test_multi_identity.py
+RUN test_multi_left_diagnostic.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+bilinear recorded left=UNKNOWN town_start=0.75687635 right=TOWN town_start=0.94769883 retained reprojection=UNKNOWN town_start=0.8752859 at 619,312
+nearest recorded left=UNKNOWN town_start=0.7589325 right=TOWN town_start=0.9218273 retained reprojection=UNKNOWN town_start=0.847903 at 619,312
+1310 bilinear recorded left=UNKNOWN town_start=0.75691724 retained reprojection=TOWN town_start=0.89690906 at 619,312; offline retained pixels only, not fresh capture/device proof
+1310 nearest recorded left=UNKNOWN town_start=0.7522603 retained reprojection=UNKNOWN town_start=0.8699755 at 619,312; offline retained pixels only, not fresh capture/device proof
+PASS LeftDiagnosticTest 76 checks; actual original core and retained user pixels
+PASS test_multi_left_diagnostic.py
+RUN test_multi_mask_host.py
+MultiMaskHostTest: 124 checks passed (production bodies; Android boundaries doubled)
+PASS test_multi_mask_host.py
+RUN test_multi_metadata.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+WindowMetadataCacheTest: 1019 assertions passed
+PASS test_multi_metadata.py
+RUN test_multi_occlusion.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS PaneOcclusionTest: 37 checks
+PASS test_multi_occlusion.py
+RUN test_multi_panel.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PanelCloseTest PASS 19 checks
+PASS test_multi_panel.py
+RUN test_multi_panel_controls.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PanelControlsTest PASS 150 checks
+PASS test_multi_panel_controls.py
+RUN test_multi_regions.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS WindowRegionPolicyTest: 20 assertions; no focus or active state required
+PASS test_multi_regions.py
+RUN test_multi_screen_crop.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+lower outer=0,953,709,1351 town_start=0.5392157; resolved=0,909,709,1307 town_start=0.95285946
+upper outer=0,185,709,583 duel=UNKNOWN; resolved=0,214,709,612 duel=MODE_SELECT
+5024 upper outer=0,185,709,583 challenge_footer=0.7450844; resolved=0,214,709,612 challenge_footer=0.9270697
+5024 lower outer=0,953,709,1351 town_start=0.5392157 right_trophy=0.7686819; resolved=0,909,709,1307 town_start=0.95285946 right_trophy=0.93337417
+PASS ScreenCropRegression: 23 assertions
+5053 genuine canonical challenge_footer=0.547195; recovered genuine footer=0.952751; canonical shift=59.604613
+5053 screenshot challenge_footer upper 0.741925 -> 0.927070; lower 0.547985 -> 0.946773
+PASS DisplayViewportRegression: 34 assertions
+4949 landscape stage_clear 0.556481 -> 0.945234; town_start 0.812337 -> 0.918696
+PASS LandscapeSystemBarsRegression: 44 assertions
+PASS test_multi_screen_crop.py
+RUN test_multi_shop_cache.py
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+changed_real_roi pane1 full_pipeline_ms=[1263.382402, 749.336534, 1488.87663] median=1263.382402; every frame differs, host replay only
+changed_real_roi pane2 full_pipeline_ms=[423.570156, 451.865339, 442.442991] median=442.442991; every frame differs, host replay only
+Exception in thread "main" java.lang.AssertionError: changing actual item ROI must avoid prior exhaustive multi-second cost: median full-pipeline host budget 650ms per pane
+	at com.cq.popo.ShopCacheTest.check(ShopCacheTest.java:17)
+	at com.cq.popo.ShopCacheTest.changedRealFrames(ShopCacheTest.java:39)
+	at com.cq.popo.ShopCacheTest.main(ShopCacheTest.java:133)
+Traceback (most recent call last):
+  File "/workspace/scratch/d2cabf69db98/v111-work/CQ_Multi_v1.1.1_Source/tools/test_multi_shop_cache.py", line 43, in <module>
+    subprocess.run(command+['com.cq.popo.ShopCacheTest',str(root)],check=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/workspace/scratch/d2cabf69db98/deps-20261111/jdk/bin/java', '-Xverify:all', '-Djava.awt.headless=true', '-cp', '/workspace/scratch/d2cabf69db98/v111-work/CQ_Multi_v1.1.1_Source/integration/shop-viewport-tests/provenance/v105-core-original.jar:/workspace/scratch/d2cabf69db98/v111-work/CQ_Multi_v1.1.1_Source/build/shop-cache-tests/classes', 'com.cq.popo.ShopCacheTest', '/workspace/scratch/d2cabf69db98/v111-work/CQ_Multi_v1.1.1_Source']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/workspace/scratch/d2cabf69db98/v111-work/CQ_Multi_v1.1.1_Source/build.py", line 51, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/d2cabf69db98/v111-work/CQ_Multi_v1.1.1_Source/build.py", line 36, in main
+    if not a.skip_tests:tests(java,env)
+                        ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/d2cabf69db98/v111-work/CQ_Multi_v1.1.1_Source/build.py", line 23, in tests
+    run([sys.executable,script],env)
+  File "/workspace/scratch/d2cabf69db98/v111-work/CQ_Multi_v1.1.1_Source/build.py", line 16, in run
+    def run(command,env):subprocess.run(list(map(str,command)),env=env,cwd=ROOT,check=True)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3', '/workspace/scratch/d2cabf69db98/v111-work/CQ_Multi_v1.1.1_Source/tools/test_multi_shop_cache.py']' returned non-zero exit status 1.

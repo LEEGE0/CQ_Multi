@@ -1,0 +1,145 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+HIT ticket_icon-background ticket_icon xy=460,131 wh=33,29 error=0.0 corr=1.0
+CASE ticket_icon-background item= products=1 elapsedMs=3147
+HIT ticket_icon-light_080 ticket_icon xy=463,134 wh=26,23 error=0.7708333 corr=0.9921203
+CASE ticket_icon-light_080 item= products=1 elapsedMs=193
+HIT ticket_icon-small ticket_icon xy=465,135 wh=23,20 error=0.0 corr=1.0
+CASE ticket_icon-small item= products=1 elapsedMs=158
+HIT ticket_icon-large ticket_icon xy=451,123 wh=50,44 error=0.65833336 corr=0.9960103
+CASE ticket_icon-large item= products=1 elapsedMs=234
+HIT ticket_icon-wide ticket_icon xy=451,135 wh=50,20 error=1.1 corr=0.9909667
+CASE ticket_icon-wide item= products=1 elapsedMs=151
+HIT ticket_icon-tall ticket_icon xy=465,123 wh=23,44 error=0.0 corr=1.0
+CASE ticket_icon-tall item= products=1 elapsedMs=152
+HIT ticket_icon-holdout_083_113 ticket_icon xy=464,129 wh=25,33 error=5.4375 corr=0.9485938
+CASE ticket_icon-holdout_083_113 item= products=1 elapsedMs=155
+HIT ticket_icon-holdout_137_097 ticket_icon xy=454,131 wh=45,28 error=0.0 corr=1.0
+CASE ticket_icon-holdout_137_097 item= products=1 elapsedMs=200
+HIT key_icon-background key_icon xy=460,132 wh=32,26 error=0.0 corr=1.0
+CASE key_icon-background item= products=1 elapsedMs=146
+HIT key_icon-light_080 key_icon xy=463,135 wh=26,21 error=3.5021098 corr=0.974241
+CASE key_icon-light_080 item= products=1 elapsedMs=154
+HIT key_icon-small key_icon xy=465,136 wh=22,18 error=0.0 corr=1.0
+CASE key_icon-small item= products=1 elapsedMs=145
+HIT key_icon-large key_icon xy=452,126 wh=48,39 error=3.2333333 corr=0.98338777
+CASE key_icon-large item= products=1 elapsedMs=183
+HIT key_icon-wide key_icon xy=452,136 wh=48,18 error=5.295833 corr=0.9614377
+CASE key_icon-wide item= products=1 elapsedMs=160
+HIT key_icon-tall key_icon xy=465,126 wh=22,39 error=0.0 corr=1.0
+CASE key_icon-tall item= products=1 elapsedMs=149
+HIT key_icon-holdout_083_113 key_icon xy=463,131 wh=27,29 error=3.4625 corr=0.9655036
+CASE key_icon-holdout_083_113 item= products=1 elapsedMs=155
+HIT key_icon-holdout_137_097 key_icon xy=455,133 wh=43,25 error=7.141667 corr=0.8278369
+CASE key_icon-holdout_137_097 item= products=1 elapsedMs=152
+HIT ticket_word-background ticket_word xy=439,86 wh=74,15 error=0.0 corr=1.0
+CASE ticket_word-background item= products=1 elapsedMs=163
+HIT ticket_word-light_080 ticket_word xy=447,87 wh=59,12 error=2.5833333 corr=0.97862726
+CASE ticket_word-light_080 item= products=1 elapsedMs=185
+HIT ticket_word-small ticket_word xy=450,88 wh=52,10 error=0.0 corr=1.0
+CASE ticket_word-small item= products=1 elapsedMs=157
+HIT ticket_word-large ticket_word xy=421,82 wh=111,22 error=4.7291665 corr=0.92646456
+CASE ticket_word-large item= products=1 elapsedMs=169
+HIT ticket_word-wide ticket_word xy=421,88 wh=111,10 error=7.3875 corr=0.818602
+CASE ticket_word-wide item= products=1 elapsedMs=154
+HIT ticket_word-tall ticket_word xy=450,82 wh=52,22 error=0.0 corr=1.0
+CASE ticket_word-tall item= products=1 elapsedMs=156
+HIT ticket_word-holdout_083_113 ticket_word xy=446,85 wh=61,17 error=4.3625 corr=0.82474184
+CASE ticket_word-holdout_083_113 item= products=1 elapsedMs=152
+HIT ticket_word-holdout_137_097 ticket_word xy=426,86 wh=101,15 error=0.0 corr=1.0
+CASE ticket_word-holdout_137_097 item= products=1 elapsedMs=153
+HIT key_word-background key_word xy=464,86 wh=25,15 error=0.0 corr=1.0
+CASE key_word-background item= products=1 elapsedMs=151
+HIT key_word-light_080 key_word xy=466,87 wh=20,12 error=1.5 corr=0.98248845
+CASE key_word-light_080 item= products=1 elapsedMs=157
+HIT key_word-small key_word xy=467,88 wh=18,10 error=0.0 corr=1.0
+CASE key_word-small item= products=1 elapsedMs=146
+HIT key_word-large key_word xy=457,82 wh=38,22 error=3.3916667 corr=0.9076103
+CASE key_word-large item= products=1 elapsedMs=154
+HIT key_word-wide key_word xy=457,88 wh=38,10 error=9.195833 corr=0.79565495
+CASE key_word-wide item= products=1 elapsedMs=149
+HIT key_word-tall key_word xy=467,82 wh=18,22 error=0.0 corr=1.0
+CASE key_word-tall item= products=1 elapsedMs=150
+HIT key_word-holdout_083_113 key_word xy=466,85 wh=21,17 error=8.654166 corr=0.8090915
+CASE key_word-holdout_083_113 item= products=1 elapsedMs=148
+HIT key_word-holdout_137_097 key_word xy=459,86 wh=34,15 error=0.0 corr=1.0
+CASE key_word-holdout_137_097 item= products=1 elapsedMs=157
+HIT buy_ticket_icon-background buy_ticket_icon xy=236,154 wh=29,28 error=0.0 corr=1.0
+CASE buy_ticket_icon-background item=ticket products=0 elapsedMs=93
+HIT buy_ticket_icon-light_080 buy_ticket_icon xy=239,157 wh=23,22 error=1.425 corr=0.98856175
+CASE buy_ticket_icon-light_080 item=ticket products=0 elapsedMs=77
+HIT buy_ticket_icon-small buy_ticket_icon xy=240,158 wh=20,20 error=0.0 corr=1.0
+CASE buy_ticket_icon-small item=ticket products=0 elapsedMs=67
+HIT buy_ticket_icon-large buy_ticket_icon xy=228,147 wh=44,42 error=0.84166664 corr=0.99627954
+CASE buy_ticket_icon-large item=ticket products=0 elapsedMs=123
+HIT buy_ticket_icon-wide buy_ticket_icon xy=228,158 wh=44,20 error=0.81666666 corr=0.99606895
+CASE buy_ticket_icon-wide item=ticket products=0 elapsedMs=77
+HIT buy_ticket_icon-tall buy_ticket_icon xy=240,147 wh=20,42 error=0.0 corr=1.0
+CASE buy_ticket_icon-tall item=ticket products=0 elapsedMs=78
+HIT buy_ticket_icon-holdout_083_113 buy_ticket_icon xy=239,152 wh=22,32 error=6.054167 corr=0.9431299
+CASE buy_ticket_icon-holdout_083_113 item=ticket products=0 elapsedMs=73
+HIT buy_ticket_icon-holdout_137_097 buy_ticket_icon xy=231,155 wh=38,27 error=2.225 corr=0.94632494
+CASE buy_ticket_icon-holdout_137_097 item=ticket products=0 elapsedMs=75
+HIT buy_key_icon-background buy_key_icon xy=238,148 wh=24,40 error=0.0 corr=1.0
+CASE buy_key_icon-background item=key products=0 elapsedMs=73
+HIT buy_key_icon-light_080 buy_key_icon xy=241,152 wh=19,32 error=2.625 corr=0.9811212
+CASE buy_key_icon-light_080 item=key products=0 elapsedMs=88
+HIT buy_key_icon-small buy_key_icon xy=242,154 wh=17,28 error=0.0 corr=1.0
+CASE buy_key_icon-small item=key products=0 elapsedMs=68
+HIT buy_key_icon-large buy_key_icon xy=232,138 wh=36,60 error=2.8291667 corr=0.9863222
+CASE buy_key_icon-large item=key products=0 elapsedMs=80
+HIT buy_key_icon-wide buy_key_icon xy=232,154 wh=36,28 error=5.9 corr=0.9685657
+CASE buy_key_icon-wide item=key products=0 elapsedMs=66
+HIT buy_key_icon-tall buy_key_icon xy=242,138 wh=17,60 error=0.0 corr=1.0
+CASE buy_key_icon-tall item=key products=0 elapsedMs=66
+HIT buy_key_icon-holdout_083_113 buy_key_icon xy=240,146 wh=20,46 error=6.8 corr=0.96233374
+CASE buy_key_icon-holdout_083_113 item=key products=0 elapsedMs=70
+HIT buy_key_icon-holdout_137_097 buy_key_icon xy=235,149 wh=32,40 error=11.583333 corr=0.8634082
+CASE buy_key_icon-holdout_137_097 item=key products=0 elapsedMs=70
+HIT buy_ticket_word-background buy_ticket_word xy=358,108 wh=64,16 error=0.0 corr=1.0
+CASE buy_ticket_word-background item=ticket products=0 elapsedMs=76
+HIT buy_ticket_word-light_080 buy_ticket_word xy=365,110 wh=51,13 error=4.519774 corr=0.95335215
+CASE buy_ticket_word-light_080 item=ticket products=0 elapsedMs=94
+HIT buy_ticket_word-small buy_ticket_word xy=368,111 wh=45,11 error=0.0 corr=1.0
+CASE buy_ticket_word-small item=ticket products=0 elapsedMs=67
+HIT buy_ticket_word-large buy_ticket_word xy=342,104 wh=96,24 error=9.783334 corr=0.89919263
+CASE buy_ticket_word-large item=ticket products=0 elapsedMs=75
+HIT buy_ticket_word-wide buy_ticket_word xy=342,111 wh=96,11 error=13.8125 corr=0.80628127
+CASE buy_ticket_word-wide item=ticket products=0 elapsedMs=70
+HIT buy_ticket_word-tall buy_ticket_word xy=368,104 wh=45,24 error=0.0 corr=1.0
+CASE buy_ticket_word-tall item=ticket products=0 elapsedMs=71
+HIT buy_ticket_word-holdout_083_113 buy_ticket_word xy=364,107 wh=53,18 error=8.679167 corr=0.8566831
+CASE buy_ticket_word-holdout_083_113 item=ticket products=0 elapsedMs=67
+HIT buy_ticket_word-holdout_137_097 buy_ticket_word xy=346,108 wh=88,16 error=0.0 corr=1.0
+CASE buy_ticket_word-holdout_137_097 item=ticket products=0 elapsedMs=74
+HIT buy_key_word-background buy_key_word xy=378,109 wh=25,15 error=0.0 corr=1.0
+CASE buy_key_word-background item=key products=0 elapsedMs=74
+HIT buy_key_word-light_080 buy_key_word xy=380,110 wh=20,12 error=4.117647 corr=0.951372
+CASE buy_key_word-light_080 item=key products=0 elapsedMs=73
+HIT buy_key_word-small buy_key_word xy=381,111 wh=18,10 error=0.0 corr=1.0
+CASE buy_key_word-small item=key products=0 elapsedMs=64
+HIT buy_key_word-large buy_key_word xy=371,105 wh=38,22 error=6.0666666 corr=0.91168934
+CASE buy_key_word-large item=key products=0 elapsedMs=72
+HIT buy_key_word-wide buy_key_word xy=371,111 wh=38,10 error=10.359788 corr=0.7954572
+CASE buy_key_word-wide item=key products=0 elapsedMs=68
+HIT buy_key_word-tall buy_key_word xy=381,105 wh=18,22 error=0.0 corr=1.0
+CASE buy_key_word-tall item=key products=0 elapsedMs=68
+HIT buy_key_word-holdout_083_113 buy_key_word xy=380,108 wh=21,17 error=6.269841 corr=0.8582824
+CASE buy_key_word-holdout_083_113 item=key products=0 elapsedMs=73
+HIT buy_key_word-holdout_137_097 buy_key_word xy=373,109 wh=34,15 error=0.0 corr=1.0
+CASE buy_key_word-holdout_137_097 item=key products=0 elapsedMs=72
+CASE flat-ticket_icon item= products=0 elapsedMs=146
+CASE flat-key_icon item= products=0 elapsedMs=146
+CASE flat-ticket_word item= products=0 elapsedMs=181
+CASE flat-buy_key_icon item= products=0 elapsedMs=68
+CASE tiny-ticket_icon item= products=0 elapsedMs=147
+CASE tiny-key_icon item= products=0 elapsedMs=148
+CASE tiny-buy_ticket_word item= products=0 elapsedMs=64
+CASE tiny-buy_key_word item= products=0 elapsedMs=65
+PASS ShopMatchingTest checks=299 failures=0

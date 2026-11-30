@@ -1,0 +1,24 @@
+{
+  "source": "Exact user-uploaded 01-6543.jpg, 1536x709. No source-image mutations.",
+  "transforms": "Pillow RGB; direct\u21921170x540; fitted\u2192960x540 pasted at105,0 within1170x540; then\u2192768x355; named nearest/bilinear used at both resize steps.",
+  "synthetic_tests": "Clock digit, nearby text, timer removal, flat red, second timer, popup and legacy observation controls are explicitly synthetic at Java runtime.",
+  "files": {
+    "01-6543.jpg": "bba0df3f27d3eca0046b284a072c0c0a9f857dad5e47f16283f444ce9af66b7f",
+    "direct-bilinear.png": "b37060a178b9a1f264359c7d90bb8a23de5eca0ef2922b1578dfc17b875ba8c2",
+    "direct-nearest.png": "963e91c16a80a505b93fca145b57955ee93e062943406bb5d20c43051d61aea1",
+    "fitted-bilinear.png": "d51caa551e7cc28447f9235207bd0d5b6f0cc4d900c60be3c43182a132caf45e",
+    "fitted-nearest.png": "9332a52b163a4872fa452530e26d3d05e6a5c4d99acef14a6da6813282335755",
+    "host-fit-bilinear.png": "3b6960f383b04e5ede51d222ed56eb33d9d1267eea6282fd5f730439d48ee7fd",
+    "host-fit-nearest.png": "55060f74a3b6b2554e6910c1cf0730a5ea08dd995295d8beacaddfcff70543b8",
+    "host-wide-bilinear.png": "aaebfa02d067430feb888f755c3e517c94537f34f211265f0153fe6eaccb3696",
+    "host-wide-nearest.png": "055133e67e7a95d815d92e04e2656551e6eb443f3443c1e8fb4ba73b70318474",
+    "synthetic-direct-actual-font-2m27s-fixed-center.png": "0e590cf266e77a183a17673159c2b0a95e6c1bf390e7b43f2fb11283a11eef0b",
+    "synthetic-direct-actual-font-2m27s-shrink.png": "eca286659cca4fb42b94395c8ac56260c806ae1043241133571473db828ef469",
+    "synthetic-fitted-actual-font-2m27s-fixed-center.png": "384c288971041181820fa3f12b7727c602dddf82267f2eecb3b72b130306cd33",
+    "synthetic-fitted-actual-font-2m27s-shrink.png": "2a5e8b4872ff575c1f236ec4f67f93de4a111548f93cb18da9183f78e155aa13"
+  },
+  "synthetic_m_ss": "Explicit pixel mutation of bilinear real farm pill: remove photographed leading1+padding (direct relative columns8..11; fitted6..9), concatenate retained actual-font2:27, paste centered; fixed-center retains original red-pill width; shrink keeps shortened width. These are not additional real screenshots.",
+  "host_transforms": "Actual MultiFarmHostTest.regionalMerchantFrame/PopoService.inspect export: ImageIO/JPEG decode then Java2D nearest or bilinear to direct1170x540 or fitted960x540+x105, then the Android Bitmap test runtime Java2D bilinear farm768x355. Image content is still the exact source photo; no pixel mutations.",
+  "pillow_version": "13.0.0",
+  "source_image_sha256": "bba0df3f27d3eca0046b284a072c0c0a9f857dad5e47f16283f444ce9af66b7f"
+}

@@ -1,0 +1,9 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.cq.duel'
+ compileSdk 35
+ defaultConfig { applicationId 'com.cq.duel'; minSdk 30; targetSdk 35; versionCode 10; versionName '0.1.9' }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+ signingConfigs { sharedDebug { storeFile file('../keys/debug.keystore'); storePassword 'android'; keyAlias 'androiddebugkey'; keyPassword 'android' } }
+ buildTypes { debug { signingConfig signingConfigs.sharedDebug } }
+}

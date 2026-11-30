@@ -1,0 +1,14 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+lower outer=0,953,709,1351 town_start=0.5392157; resolved=0,909,709,1307 town_start=0.95285946
+upper outer=0,185,709,583 duel=UNKNOWN; resolved=0,214,709,612 duel=MODE_SELECT
+5024 upper outer=0,185,709,583 challenge_footer=0.7450844; resolved=0,214,709,612 challenge_footer=0.9270697
+5024 lower outer=0,953,709,1351 town_start=0.5392157 right_trophy=0.7686819; resolved=0,909,709,1307 town_start=0.95285946 right_trophy=0.93337417
+PASS ScreenCropRegression: 23 assertions
+5053 genuine canonical challenge_footer=0.547195; recovered genuine footer=0.952751; canonical shift=59.604613
+5053 screenshot challenge_footer upper 0.741925 -> 0.927070; lower 0.547985 -> 0.946773
+PASS DisplayViewportRegression: 34 assertions
+4949 landscape stage_clear 0.556481 -> 0.945234; town_start 0.812337 -> 0.918696
+PASS LandscapeSystemBarsRegression: 44 assertions

@@ -1,0 +1,15 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+pane=1 frozen_frame=0 products=0 action=SWIPE target= offset=69.0
+pane=1 frozen_frame=1 products=0 action=SWIPE target= offset=69.0
+pane=1 frozen_frame=2 products=0 action=SWIPE target= offset=69.0
+pane=1 frozen_frame=3 products=0 action=SWIPE target= offset=69.0
+pane=1 frozen_frame=4 products=0 action=TAP target=close offset=69.0
+pane=2 frozen_frame=0 products=0 action=SWIPE target= offset=69.0
+pane=2 frozen_frame=1 products=0 action=SWIPE target= offset=69.0
+pane=2 frozen_frame=2 products=0 action=SWIPE target= offset=69.0
+pane=2 frozen_frame=3 products=0 action=SWIPE target= offset=69.0
+pane=2 frozen_frame=4 products=0 action=TAP target=close offset=69.0
+PASS latest supplied diagnostic photos: production host finite close + timer wait both panes. Frozen pixels and simulated transport do not establish live phone input.

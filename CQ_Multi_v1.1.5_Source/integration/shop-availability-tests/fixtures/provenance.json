@@ -1,0 +1,14 @@
+{
+  "origin": "Exact user-supplied CQ Multi1.1.2 diagnostic game-record/slot-2.png received for v1.1.3 repair, original 1170x540 canonical frame. No pixels changed.",
+  "files": {
+    "20261113-soldout-slot-2.png": "7bbad727b1f446cda2ab2425ff7afdb47031ad6788aebaef8fb19f016643e499"
+  },
+  "glyph_crop_xyxy": [
+    734,
+    219,
+    839,
+    243
+  ],
+  "glyph_mask_rule": "Luma = (77*R + 150*G + 29*B)>>8; # below105, . above140, space ignored. Embedded static shape only; no APK asset changes.",
+  "limitations": "This fixture is actual SOLD OUT evidence. Available card and BUY behavior controls are explicitly synthetic until an actual available image is located."
+}

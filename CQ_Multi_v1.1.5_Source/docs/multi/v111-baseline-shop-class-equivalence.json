@@ -1,0 +1,21 @@
+{
+  "identical_class_count": 16,
+  "classes": [
+    "com/cq/popo/ShopItemMatcher$Detection.class",
+    "com/cq/popo/ShopItemMatcher$1.class",
+    "com/cq/popo/ShopItemMatcher$Pattern.class",
+    "com/cq/popo/ShopItemMatcher.class",
+    "com/cq/popo/ShopCacheTest.class",
+    "com/cq/popo/ShopViewportAdapter$Result.class",
+    "com/cq/popo/ShopItemMatcher$DetectionCache.class",
+    "com/cq/popo/ShopItemMatcher$2.class",
+    "com/cq/popo/ShopViewportAdapter$1.class",
+    "com/cq/popo/ShopMatcherEquivalenceTest$BaselineLoader.class",
+    "com/cq/popo/ShopItemMatcher$Variant.class",
+    "com/cq/popo/ShopItemMatcher$Variant$1.class",
+    "com/cq/popo/ShopItemMatcher$ColorDistances.class",
+    "com/cq/popo/ShopViewportAdapter.class",
+    "com/cq/popo/ShopMatcherEquivalenceTest.class",
+    "com/cq/popo/ShopItemMatcher$FrameStats.class"
+  ]
+}

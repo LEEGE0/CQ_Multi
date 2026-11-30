@@ -1,0 +1,19 @@
+plugins { id 'java-library' }
+
+group = 'kr.cq.common'
+version = '2.0.2'
+dependencies { implementation project(':quiz-core') }
+sourceCompatibility = JavaVersion.VERSION_1_8
+targetCompatibility = JavaVersion.VERSION_1_8
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+['kr.cq.common.quiz.IntegrationTest', 'example.quiz.PopoQuizIntegrationTest', 'example.quiz.QuizConfidenceTest', 'example.quiz.QuizFreshnessDeadlineTest', 'example.quiz.QuizRealScreenIntegrationTest'].each { testName ->
+    def regression = tasks.register("run${testName.tokenize('.').last()}", JavaExec) {
+        dependsOn testClasses
+        classpath = sourceSets.test.runtimeClasspath
+        mainClass = testName
+        workingDir rootProject.projectDir
+    }
+    check.dependsOn regression
+}
+
+sourceSets { main { java { srcDir '../compatibility/src/main/java' } } }

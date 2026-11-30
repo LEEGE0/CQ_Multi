@@ -1,0 +1,1 @@
+package com.cq.popo;public class PopoService {public boolean active;public int stops,hides;public boolean duelIsActive(){return active;}public void stopRun(){stops++;active=false;}public void stopAndHidePanel(){hides++;stopRun();}}

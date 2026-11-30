@@ -1,0 +1,6 @@
+TIMING ChallengeStageAdapter stage-missing-row warmed-host n=8 mean=114.94ms max=122.87ms (not device timing)
+TIMING ChallengeStageAdapter partial-card-fit warmed-host n=8 mean=39.36ms max=42.42ms (not device timing)
+TIMING ChallengeStageAdapter carousel-no-card warmed-host n=8 mean=36.81ms max=41.57ms (not device timing)
+TIMING ChallengeStageAdapter normal-card-body-close-scan warmed-host n=8 mean=28.26ms max=34.37ms (not device timing)
+TIMING ChallengeStageAdapter normal-stage-body-close-scan warmed-host n=8 mean=26.45ms max=28.47ms (not device timing)
+PASS ChallengeStageTest 347 assertions; supplied screenshots + actual original APK core

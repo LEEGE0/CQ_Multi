@@ -1,0 +1,8 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+pane=1 stage_id=4 raw=RECOVERY refined=RECOVERY
+Exception in thread "main" java.lang.AssertionError: actual valid eastern stage must not be RECOVERY pane1 id4
+	at com.cq.popo.MultiFarmHostTest.check(MultiFarmHostTest.java:23)
+	at com.cq.popo.LatestEastStageHostReplay.main(LatestEastStageHostReplay.java:21)

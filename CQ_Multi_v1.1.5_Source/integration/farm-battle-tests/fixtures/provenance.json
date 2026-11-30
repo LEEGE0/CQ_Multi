@@ -1,0 +1,51 @@
+{
+  "origin": "Exact user-supplied CQ Multi1.0.9 Build20261029-R1 game-record retained canonical recognition inputs recorded Thu Oct29 14:46:02 GMT+09:00 2026, Samsung SM-S948N SDK37. Right shows running AUTO delegated battle; left shows arena menu. Host replay is not device proof.",
+  "files": {
+    "running-auto-battle.png": "0d2c8b463b21ee02e7d11850d0ebd91be1d59b044463fd1ee6e0a7ae08e3093a",
+    "actual-arena-menu.png": "dc916e03ef8588a6127d5c6ab10fec6bd320f8c2152177f1a288d8e5e1a8a3eb"
+  },
+  "report_sha256": "f3630805b527e788d71257426e48cecba1255e8a68aa3d07b9d9b3e43fedeed2",
+  "canonical_dimensions": [
+    1170,
+    540
+  ],
+  "farm_dimensions": [
+    768,
+    355
+  ],
+  "pixel_evidence_canonical": {
+    "pause": [
+      1018,
+      7,
+      1057,
+      47
+    ],
+    "pause_left_white_bar": [
+      1029,
+      16,
+      1035,
+      34
+    ],
+    "pause_right_white_bar": [
+      1039,
+      16,
+      1045,
+      34
+    ],
+    "auto": [
+      113,
+      450,
+      174,
+      531
+    ],
+    "skill_ring_first": [
+      289,
+      450,
+      374,
+      536
+    ],
+    "skill_ring_x_step": 97,
+    "skill_ring_count": 8
+  },
+  "unchanged_original_recognizer": "Only stopped template maps to COMBAT; running battle recorded UNKNOWN, generic close .9 matches can map dynamic effects to RECOVERY."
+}

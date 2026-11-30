@@ -1,0 +1,41 @@
+{
+  "total_launchers": 32,
+  "passed_count": 31,
+  "passed": [
+    "test_multi_adapters.py",
+    "test_multi_capture_dispatch.py",
+    "test_multi_challenge_stages.py",
+    "test_multi_core.py",
+    "test_multi_delegate_count.py",
+    "test_multi_diagnostics.py",
+    "test_multi_duel_farm_flow.py",
+    "test_multi_duel_menu_protection.py",
+    "test_multi_duel_tickets.py",
+    "test_multi_export.py",
+    "test_multi_farm_battle.py",
+    "test_multi_farm_host.py",
+    "test_multi_frame_workers.py",
+    "test_multi_geometry_broker.py",
+    "test_multi_host.py",
+    "test_multi_identity.py",
+    "test_multi_left_diagnostic.py",
+    "test_multi_mask_host.py",
+    "test_multi_metadata.py",
+    "test_multi_occlusion.py",
+    "test_multi_panel.py",
+    "test_multi_panel_controls.py",
+    "test_multi_regions.py",
+    "test_multi_screen_crop.py",
+    "test_multi_shop_item_integration.py",
+    "test_multi_shop_matching.py",
+    "test_multi_shop_viewport.py",
+    "test_multi_stage_settings.py",
+    "test_multi_town.py",
+    "test_multi_visible_packages.py",
+    "test_multi_window_capture.py"
+  ],
+  "failed": {
+    "test_multi_shop_cache.py": "existing 650ms host performance assertion, reproduced unchanged baseline"
+  },
+  "notes": "All canonical launchers executed. Existing shop performance failure reproduced with byte-identical1.0.10 classes; no threshold or shop-code changes."
+}

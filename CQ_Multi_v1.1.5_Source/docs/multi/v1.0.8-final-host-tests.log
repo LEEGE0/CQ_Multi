@@ -1,0 +1,13 @@
+BEGIN test_multi_shop_viewport.py
+PASS ShopViewportTest 106 assertions; original APK Recognizer + Controller
+END test_multi_shop_viewport.py exit=0
+BEGIN test_multi_town.py
+MultiTownGestureTest: 72 assertions passed
+END test_multi_town.py exit=0
+BEGIN test_multi_visible_packages.py
+VisibleApplicationPolicyTest: 13 assertions passed
+END test_multi_visible_packages.py exit=0
+BEGIN test_multi_window_capture.py
+WindowCaptureHostTest: 182 checks passed
+END test_multi_window_capture.py exit=0
+GROUP COMPLETE

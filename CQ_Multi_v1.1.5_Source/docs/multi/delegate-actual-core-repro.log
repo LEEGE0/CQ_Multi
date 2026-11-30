@@ -1,0 +1,14 @@
+Controller origin=file:/workspace/scratch/d2cabf69db98/work/CQ_Multi_v1.0.7_Source/integration/shop-viewport-tests/provenance/v105-core-original.jar
+completed-or-ineffective step1 maxOn=false maximumAttempted=true kind=SWIPE target='' (247.920,144.500)->(486.000,144.500) duration=520 delay=1400 message=위임 횟수 최대로 설정 시도 · 1회
+completed-or-ineffective step2 maxOn=false maximumAttempted=true kind=TAP target='start' (424.000,309.500)->(0.000,0.000) duration=90 delay=1300 message=현재 횟수로 전투 위임 시작
+cancelled-or-refused step1 maxOn=false maximumAttempted=true kind=SWIPE target='' (247.920,144.500)->(486.000,144.500) duration=520 delay=1400 message=위임 횟수 최대로 설정 시도 · 1회
+cancelled-or-refused step2 maxOn=false maximumAttempted=true kind=TAP target='start' (424.000,309.500)->(0.000,0.000) duration=90 delay=1300 message=현재 횟수로 전투 위임 시작
+source-unavailable step1 maxOn=false maximumAttempted=true kind=SWIPE target='' (247.920,144.500)->(486.000,144.500) duration=520 delay=1400 message=위임 횟수 최대로 설정 시도 · 1회
+source-unavailable step2 maxOn=false maximumAttempted=true kind=TAP target='start' (424.000,309.500)->(0.000,0.000) duration=90 delay=1300 message=현재 횟수로 전투 위임 시작
+missing-max-point step1 maxOn=false maximumAttempted=true kind=TAP target='start' (424.000,309.500)->(0.000,0.000) duration=90 delay=1300 message=현재 횟수로 전투 위임 시작
+visually-max step1 maxOn=true maximumAttempted=true kind=TAP target='start' (424.000,309.500)->(0.000,0.000) duration=90 delay=1300 message=현재 횟수로 전투 위임 시작
+synthetic-delegate screen=DELEGATE flags=[merchantOn, boostOn] max=486.0,144.5 start=424.0,309.5
+recognizer-unverified step1 maxOn=false maximumAttempted=true kind=SWIPE target='' (247.920,144.500)->(486.000,144.500) duration=520 delay=1400 message=위임 횟수 최대로 설정 시도 · 1회
+recognizer-unverified step2 maxOn=false maximumAttempted=true kind=TAP target='start' (424.000,309.500)->(0.000,0.000) duration=90 delay=1300 message=현재 횟수로 전투 위임 시작
+synthetic-green-max screen=DELEGATE flags=[merchantOn, boostOn, maxOn] (6x6 green patch, no numeric count OCR)
+PASS investigation checks=14

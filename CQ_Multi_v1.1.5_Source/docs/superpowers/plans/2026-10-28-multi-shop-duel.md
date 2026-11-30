@@ -1,0 +1,11 @@
+# Multi1.0.6 measured merchant/arena defects and concurrency evidence
+
+User reported ticket/key buying, arena recognition and simultaneous progress problems and supplied1.0.5 diagnostics. Scope includes preserving panel position and compact UI.
+
+Evidence: original APK farm Recognizer and Controller converted by official google/enjarify and executed under JVM verification classify real merchant and OPPONENT frames as RECOVERY, then issue close. Actual duel Vision classifies saved lower arena OPPONENT at confidence0.9083. Old export omits duel enabled/owner/result. Thus actual OFF setting versus bridge-yield reason cannot be inferred. Both panes have successful dispatched/completed actions; explicit stop caused one current=false cancellation. Existing physical scheduler starvation is not established.
+
+- Reconcile right-anchored merchant canvas with centered16:9 padding, keeping core methods, templates, thresholds, allowed ticket/key types, price verification and counters unchanged. Actual+69farm-pixel translation returnsSHOP at unchanged thresholds. SHOP-source rail and close actions must map back by the same source-specific offset; BUY remains centered and unshifted. Never apply a merchant translation to arbitrary state/action.
+- Protect positive explicit arena menus from farm RECOVERY closing even when duel isOFF or bridge cannot yet take ownership. Detection alone must not start duel or spend tickets. Retain original enabled manual-adoption path and paid-bout rules.
+- Keep a bounded operation history independent of noisy window events, and trace request/batch IDs and first rejection reason without changing guards or scheduling. Record per-pane duel enabled/active/classification/owner and shop source mapping.
+- Red/green tests use actual unchanged core bytecode plus real supplied pixels; synthetic purchase confirmation cases remain labeled synthetic. Test mapping for rail/close/BUY, wrong types and cancellation; positive arena passive protection; broker trace equivalence/fairness. No claims of device execution until phone retest.
+- CompileAPI35, full project regression, independent review, same-signature update APK, clean source ZIP rebuild/payload comparison, persistent APK/source artifacts.

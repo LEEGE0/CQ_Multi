@@ -1,0 +1,14 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+Exception in thread "main" java.lang.AssertionError: separate bounded shop history is exported
+	at com.cq.popo.MultiDiagnosticsTest.check(MultiDiagnosticsTest.java:463)
+	at com.cq.popo.MultiDiagnosticsTest.shopHistorySurvivesGestureChurn(MultiDiagnosticsTest.java:53)
+	at com.cq.popo.MultiDiagnosticsTest.main(MultiDiagnosticsTest.java:20)
+Traceback (most recent call last):
+  File "/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/tools/test_multi_diagnostics.py", line 20, in <module>
+    subprocess.run([java, '-cp', str(out), 'com.cq.popo.MultiDiagnosticsTest'],
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/workspace/scratch/d2cabf69db98/deps-20261111/jdk/bin/java', '-cp', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/build/multi-diagnostics-tests', 'com.cq.popo.MultiDiagnosticsTest']' returned non-zero exit status 1.

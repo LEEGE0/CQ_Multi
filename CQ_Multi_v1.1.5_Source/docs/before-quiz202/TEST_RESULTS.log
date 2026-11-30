@@ -1,0 +1,23 @@
+Note: /workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Source/quiz-module/quiz-core/src/main/java/kr/cq/common/quiz/QuizVision.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+QuizModuleTest: 66 checks passed (synthetic/state tests)
+IntegrationTest: 18 checks passed (synthetic host/mapping)
+SYNTHETIC matcher fixtures: 24/24 ranked correctly; accepted=24 accepted_correct=24; median_ms=44.08708 max_ms=57.060212
+QuizImprovementTest: 100 checks passed; synthetic only, real-game accuracy unknown
+QuizDeadlineTest: 3 checks passed
+QuizFrameCacheTest: 7 checks passed
+QuizBudgetTest: 7 checks passed; maximum-size stress_ms=150.951971
+original: present=true rank=4 result=false confirm=false scores=[0.7380240922532365, 0.4971938268101112, 0.469393137328815, 0.453465564631965] centers=[296.0, 328.0, 362.0, 410.0] reason=후보 4등 ms=156.318072
+upper mirrored: present=true rank=1 result=false confirm=false scores=[0.453465564631965, 0.4658110283901702, 0.4971938268101112, 0.7380240922532365] centers=[350.0, 398.0, 432.0, 464.0] reason=후보 1등 ms=66.227611
+brightness 0.75: present=true rank=4 result=false confirm=false scores=[0.7425311709358026, 0.5045594171899317, 0.46717496365950767, 0.4564013610925313] centers=[297.0, 327.0, 362.0, 408.0] reason=후보 4등 ms=59.229162
+brightness 1.15: present=true rank=4 result=false confirm=false scores=[0.7189360501160786, 0.4833640285512989, 0.46389435813247365, 0.4447907873956527] centers=[296.0, 328.0, 362.0, 411.0] reason=후보 4등 ms=68.936806
+outside scenery: present=true rank=4 result=false confirm=false scores=[0.7380240922532365, 0.4971938268101112, 0.469393137328815, 0.453465564631965] centers=[296.0, 328.0, 362.0, 410.0] reason=후보 4등 ms=54.854611
+one-pixel shift -1: present=true rank=4 result=false confirm=false scores=[0.7380240922532365, 0.4971938268101112, 0.469393137328815, 0.453465564631965] centers=[295.0, 327.0, 361.0, 409.0] reason=후보 4등 ms=41.115347
+one-pixel shift 1: present=true rank=4 result=false confirm=false scores=[0.7380240922532365, 0.4971938268101112, 0.469393137328815, 0.453465564631965] centers=[297.0, 329.0, 363.0, 411.0] reason=후보 4등 ms=88.085864
+QuizRealScreenTest: 30 checks; failures=0 (1 real screenshot + derived variants)
+Built and tested: /workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Source/quiz-module/dist/cq-quiz-core-0.1.16.jar
+PopoQuizIntegrationTest: 45 checks passed
+QuizConfidenceTest: 15 checks passed
+QuizFreshnessDeadlineTest: 3 checks passed
+QuizRealScreenIntegrationTest: 7 checks passed (desktop simulated host, not Android)
+IntegrationTest: 18 checks passed (synthetic host/mapping)

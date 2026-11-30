@@ -1,0 +1,4 @@
+Exception in thread "main" java.lang.AssertionError: v1.1.1 compatibility: available ticket must be selected after two original reset swipes without away/return proof
+	at com.cq.popo.MultiFarmHostTest.check(MultiFarmHostTest.java:23)
+	at com.cq.popo.MultiFarmHostTest.availableProductsFromImagesBothPanes(MultiFarmHostTest.java:140)
+	at com.cq.popo.MultiFarmHostTest.main(MultiFarmHostTest.java:389)

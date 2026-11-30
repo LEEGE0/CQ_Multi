@@ -1,0 +1,33 @@
+{
+  "base_source_sha256": "b9369b1a218d314cd032bb2cff6519abbb712214b21ee182a3fce2b573de0ac9",
+  "version": "1.1.5",
+  "version_code": 10105,
+  "build_id": "20261113-R3",
+  "base_file_count": 1467,
+  "unchanged_existing_files": 1448,
+  "changed_existing_files": [
+    "README_KO.md",
+    "app/apktool.yml",
+    "app/smali/com/cq/popo/ChallengeStageAdapter$Match.smali",
+    "app/smali/com/cq/popo/ChallengeStageAdapter$Pattern.smali",
+    "app/smali/com/cq/popo/ChallengeStageAdapter$View.smali",
+    "app/smali/com/cq/popo/ChallengeStageAdapter.smali",
+    "app/smali/com/cq/popo/MultiActivity.smali",
+    "app/smali/com/cq/popo/MultiDiagnostics.smali",
+    "app/smali/com/cq/popo/MultiService.smali",
+    "build.py",
+    "docs/multi/generated-sources.json",
+    "integration/challenge-stage-tests/provenance.json",
+    "integration/challenge-stage-tests/tests/com/cq/popo/ChallengeStageTest.java",
+    "integration/java/com/cq/popo/ChallengeStageAdapter.java",
+    "integration/java/com/cq/popo/MultiActivity.java",
+    "integration/java/com/cq/popo/MultiDiagnostics.java",
+    "integration/java/com/cq/popo/MultiService.java",
+    "integration/multi-export-tests/com/cq/popo/MultiExportTest.java.template",
+    "tools/test_multi_challenge_stages.py"
+  ],
+  "deleted_existing_files": [],
+  "apk_sha256": "06f9d5b731afb8f4863700827194643344951f9fb552e6bf0aa19e676e72b206",
+  "canonical_launchers": 35,
+  "source_fingerprint_matches": true
+}

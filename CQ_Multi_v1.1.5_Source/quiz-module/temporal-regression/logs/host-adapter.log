@@ -1,0 +1,3 @@
+Note: /workspace/scratch/e8478b897470/quiz-runtime-update/app/quiz-module/quiz-core/src/main/java/kr/cq/common/quiz/QuizVision.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+FishingQuizAdapterTest: 48 checks passed

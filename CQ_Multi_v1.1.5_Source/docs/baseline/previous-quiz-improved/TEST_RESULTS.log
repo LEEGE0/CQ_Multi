@@ -1,0 +1,14 @@
+Note: /workspace/scratch/8ff9739d860a/CQ_Popo_v2.0_QuizImproved_Source/quiz-module/quiz-core/src/main/java/kr/cq/common/quiz/QuizVision.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+QuizModuleTest: 66 checks passed (synthetic/state tests)
+IntegrationTest: 18 checks passed (synthetic host/mapping)
+SYNTHETIC matcher fixtures: 24/24 ranked correctly; accepted=24 accepted_correct=24; median_ms=43.33743 max_ms=73.017449
+QuizImprovementTest: 100 checks passed; synthetic only, real-game accuracy unknown
+QuizDeadlineTest: 3 checks passed
+QuizFrameCacheTest: 7 checks passed
+QuizBudgetTest: 7 checks passed; maximum-size stress_ms=102.507315
+Built and tested: /workspace/scratch/8ff9739d860a/CQ_Popo_v2.0_QuizImproved_Source/quiz-module/dist/cq-quiz-core-0.1.16.jar
+PopoQuizIntegrationTest: 45 checks passed
+QuizConfidenceTest: 15 checks passed
+QuizFreshnessDeadlineTest: 3 checks passed
+IntegrationTest: 18 checks passed (synthetic host/mapping)

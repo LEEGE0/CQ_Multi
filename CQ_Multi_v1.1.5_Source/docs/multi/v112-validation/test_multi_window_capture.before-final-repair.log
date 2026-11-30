@@ -1,0 +1,26 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/build/multi-window-capture-tests/generated/com/cq/popo/WindowCaptureHostTest.java:95: error: cannot find symbol
+            cancelFarm(true);shopScroll.interrupt();generation++;host.broker().cancel(this);quizBridge.reset();recognition.resetRecognition();townGesture.reset();
+                             ^
+  symbol:   variable shopScroll
+  location: class PopoService
+/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/build/multi-window-capture-tests/generated/com/cq/popo/WindowCaptureHostTest.java:106: error: cannot find symbol
+            cancelFarm(true);shopScroll.interrupt();generation++;host.broker().cancel(this);quizBridge.reset();recognition.resetRecognition();townGesture.reset();duelBridge.onUnavailable();controller.onUnavailable();
+                             ^
+  symbol:   variable shopScroll
+  location: class PopoService
+/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/build/multi-window-capture-tests/generated/com/cq/popo/WindowCaptureHostTest.java:123: error: cannot find symbol
+        controller.start();shopScroll.reset(controller);delegateCount.reset();gate.start(packageName);quizBridge.reset();recognition.resetRecognition();duelBridge.reset();townGesture.reset();farmReadyAfter=0;dueAt=SystemClock.uptimeMillis();
+                           ^
+  symbol:   variable shopScroll
+  location: class PopoService
+3 errors
+3 warnings
+Traceback (most recent call last):
+  File "/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/tools/test_multi_window_capture.py", line 70, in <module>
+    subprocess.run([str(java), '-m', 'jdk.compiler/com.sun.tools.javac.Main', '--release', '8',
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/workspace/scratch/d2cabf69db98/deps-20261111/jdk/bin/java', '-m', 'jdk.compiler/com.sun.tools.javac.Main', '--release', '8', '-encoding', 'UTF-8', '-d', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/build/multi-window-capture-tests/classes', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/build/multi-window-capture-tests/generated/com/cq/popo/WindowCaptureHostTest.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/multi-window-capture-tests/android/graphics/Rect.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/java/com/cq/popo/GameWindowPolicy.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/java/com/cq/popo/PaneGeometry.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/java/com/cq/popo/DisplayClientBounds.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/java/com/cq/popo/WindowIdentityCache.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/java/com/cq/popo/WindowMetadataCache.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/java/com/cq/popo/WindowRegionPolicy.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/java/com/cq/popo/PaneOcclusion.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/multi-region-tests/stubs/android/graphics/Region.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/java/com/cq/popo/ChallengeStages.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/stubs/com/cq/popo/core/Action.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/stubs/com/cq/popo/core/Controller.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/stubs/com/cq/popo/core/Observation.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/stubs/com/cq/popo/core/Recognizer.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/stubs/com/cq/popo/core/RgbImage.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/stubs/com/cq/popo/core/SessionGate.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/shop-viewport-tests/signatures/com/cq/popo/DuelSnapshot.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/shop-viewport-tests/signatures/com/cq/popo/QuizSnapshot.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/multi-runtime/stubs/android/graphics/Matrix.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/multi-runtime/stubs/android/graphics/Path.java', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/multi-runtime/stubs/android/graphics/RectF.java']' returned non-zero exit status 1.

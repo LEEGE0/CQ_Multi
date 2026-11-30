@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.cq.popo.multi">
+ <application android:allowBackup="false" android:icon="@drawable/ic_ticket_lime_v2" android:roundIcon="@drawable/ic_ticket_lime_v2" android:label="크퀘 멀티" android:supportsRtl="true" android:theme="@style/AppTheme">
+  <activity android:exported="true" android:name="com.cq.popo.MultiActivity" android:icon="@drawable/ic_ticket_lime_v2">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity>
+  <service android:exported="true" android:label="크퀘 멀티" android:icon="@drawable/ic_ticket_lime_v2" android:name="com.cq.popo.MultiService" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+   <intent-filter><action android:name="android.accessibilityservice.AccessibilityService"/></intent-filter>
+   <meta-data android:name="android.accessibilityservice" android:resource="@xml/accessibility_service"/>
+  </service>
+ </application>
+</manifest>

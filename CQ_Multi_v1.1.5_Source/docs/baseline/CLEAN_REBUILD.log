@@ -1,0 +1,23 @@
+Note: /workspace/scratch/8ff9739d860a/work/rebuild-check/CQ_Popo_v2.0_Source/quiz-module/quiz-core/src/main/java/kr/cq/common/quiz/QuizVision.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+QuizModuleTest: 66 checks passed (synthetic/state tests)
+IntegrationTest: 18 checks passed (synthetic host/mapping)
+Built and tested: /workspace/scratch/8ff9739d860a/work/rebuild-check/CQ_Popo_v2.0_Source/quiz-module/dist/cq-quiz-core-0.1.16.jar
+PopoQuizIntegrationTest: 45 checks passed
+IntegrationTest: 18 checks passed (synthetic host/mapping)
+I: Using Apktool 2.11.1 on CQ_Popo_v2.0-unsigned.apk with 8 threads
+I: Smaling smali folder into classes.dex...
+I: Building resources with aapt2...
+I: Building apk file...
+I: Importing assets...
+I: Built apk into: /workspace/scratch/8ff9739d860a/work/rebuild-check/CQ_Popo_v2.0_Source/build/CQ_Popo_v2.0-unsigned.apk
+Note: /workspace/scratch/8ff9739d860a/work/rebuild-check/CQ_Popo_v2.0_Source/SignApk.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Verified APK: /workspace/scratch/8ff9739d860a/work/clean-rebuild.apk
+v1=false v2=false v3=true
+Signer certificate SHA-256: b710507fb15bbe2dfb1f7a7f171e4c597f3529666a0dded98a30cbadffe01480
+Signature check API 18-23: v1=true v2=false v3=false
+Signature check API 24-27: v1=false v2=true v3=false
+Signature check API 28-34: v1=false v2=false v3=true
+Built: /workspace/scratch/8ff9739d860a/work/clean-rebuild.apk
+SHA-256: fbb40d42311e9379d98469a649d8c0c892cff577abaab85a85abd2ed15d54603

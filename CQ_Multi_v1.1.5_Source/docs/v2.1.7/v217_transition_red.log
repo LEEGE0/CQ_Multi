@@ -1,0 +1,11 @@
+Exception in thread "main" java.lang.AssertionError: missed black loading must still start A/B when own START changes to a battle screen dispatch count
+	at com.cq.popo.DuelBridgeRuntimeTest.check(DuelBridgeRuntimeTest.java:19)
+	at com.cq.popo.DuelBridgeRuntimeTest.pair(DuelBridgeRuntimeTest.java:93)
+	at com.cq.popo.DuelBridgeRuntimeTest.acceptsAnyStartTransition(DuelBridgeRuntimeTest.java:106)
+	at com.cq.popo.DuelBridgeRuntimeTest.main(DuelBridgeRuntimeTest.java:636)
+Traceback (most recent call last):
+  File "/workspace/scratch/d451c16d4194/work_v217/CQ_Popo_v2.1.6_Source/tools/test_duel_bridge.py", line 25, in <module>
+    subprocess.run([str(java),'-cp',str(out),'com.cq.popo.DuelBridgeRuntimeTest',a.scenario],cwd=r,env=env,check=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/usr/lib/jvm/java-17-openjdk-amd64/bin/java', '-cp', '/workspace/scratch/d451c16d4194/work_v217/CQ_Popo_v2.1.6_Source/build/duel-runtime', 'com.cq.popo.DuelBridgeRuntimeTest', 'screen-transition']' returned non-zero exit status 1.

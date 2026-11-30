@@ -1,0 +1,39 @@
+Note: /workspace/scratch/8ff9739d860a/work/real-clean-source/CQ_Popo_v2.0.0_Source/quiz-module/quiz-core/src/main/java/kr/cq/common/quiz/QuizVision.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+QuizModuleTest: 66 checks passed (synthetic/state tests)
+IntegrationTest: 18 checks passed (synthetic host/mapping)
+SYNTHETIC matcher fixtures: 24/24 ranked correctly; accepted=24 accepted_correct=24; median_ms=47.959733 max_ms=72.141488
+QuizImprovementTest: 100 checks passed; synthetic only, real-game accuracy unknown
+QuizDeadlineTest: 3 checks passed
+QuizFrameCacheTest: 7 checks passed
+QuizBudgetTest: 7 checks passed; maximum-size stress_ms=138.618205
+original: present=true rank=4 result=false confirm=false scores=[0.7380240922532365, 0.4971938268101112, 0.469393137328815, 0.453465564631965] centers=[296.0, 328.0, 362.0, 410.0] reason=후보 4등 ms=126.66487
+upper mirrored: present=true rank=1 result=false confirm=false scores=[0.453465564631965, 0.4658110283901702, 0.4971938268101112, 0.7380240922532365] centers=[350.0, 398.0, 432.0, 464.0] reason=후보 1등 ms=57.185929
+brightness 0.75: present=true rank=4 result=false confirm=false scores=[0.7425311709358026, 0.5045594171899317, 0.46717496365950767, 0.4564013610925313] centers=[297.0, 327.0, 362.0, 408.0] reason=후보 4등 ms=45.787388
+brightness 1.15: present=true rank=4 result=false confirm=false scores=[0.7189360501160786, 0.4833640285512989, 0.46389435813247365, 0.4447907873956527] centers=[296.0, 328.0, 362.0, 411.0] reason=후보 4등 ms=49.040187
+outside scenery: present=true rank=4 result=false confirm=false scores=[0.7380240922532365, 0.4971938268101112, 0.469393137328815, 0.453465564631965] centers=[296.0, 328.0, 362.0, 410.0] reason=후보 4등 ms=47.274691
+one-pixel shift -1: present=true rank=4 result=false confirm=false scores=[0.7380240922532365, 0.4971938268101112, 0.469393137328815, 0.453465564631965] centers=[295.0, 327.0, 361.0, 409.0] reason=후보 4등 ms=60.859287
+one-pixel shift 1: present=true rank=4 result=false confirm=false scores=[0.7380240922532365, 0.4971938268101112, 0.469393137328815, 0.453465564631965] centers=[297.0, 329.0, 363.0, 411.0] reason=후보 4등 ms=57.027518
+QuizRealScreenTest: 30 checks; failures=0 (1 real screenshot + derived variants)
+Built and tested: /workspace/scratch/8ff9739d860a/work/real-clean-source/CQ_Popo_v2.0.0_Source/quiz-module/dist/cq-quiz-core-0.1.16.jar
+PopoQuizIntegrationTest: 45 checks passed
+QuizConfidenceTest: 15 checks passed
+QuizFreshnessDeadlineTest: 3 checks passed
+QuizRealScreenIntegrationTest: 7 checks passed (desktop simulated host, not Android)
+IntegrationTest: 18 checks passed (synthetic host/mapping)
+I: Using Apktool 2.11.1 on CQ_Popo_v2.0.0-unsigned.apk with 8 threads
+I: Smaling smali folder into classes.dex...
+I: Building resources with aapt2...
+I: Building apk file...
+I: Importing assets...
+I: Built apk into: /workspace/scratch/8ff9739d860a/work/real-clean-source/CQ_Popo_v2.0.0_Source/build/CQ_Popo_v2.0.0-unsigned.apk
+Note: /workspace/scratch/8ff9739d860a/work/real-clean-source/CQ_Popo_v2.0.0_Source/SignApk.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Verified APK: /workspace/scratch/8ff9739d860a/work/real-clean-rebuilt.apk
+v1=false v2=false v3=true
+Signer certificate SHA-256: b710507fb15bbe2dfb1f7a7f171e4c597f3529666a0dded98a30cbadffe01480
+Signature check API 18-23: v1=true v2=false v3=false
+Signature check API 24-27: v1=false v2=true v3=false
+Signature check API 28-34: v1=false v2=false v3=true
+Built: /workspace/scratch/8ff9739d860a/work/real-clean-rebuilt.apk
+SHA-256: ec68a3d2df43fe2e08c01d2d58351c4f2cc8cc05faee98006d118d66362accd7

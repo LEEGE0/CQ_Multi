@@ -1,0 +1,349 @@
+RUN test_multi_adapters.py
+PASS TouchQueueAcceptanceTest: 11 assertions
+PASS RecognitionIsolationTest: 4 assertions
+PASS QuizQueueFreshnessTest: 5 assertions
+PASS DuelOverlayEvidenceTest: 30 assertions
+PASS multi-binding: 23 assertions
+PASS QuizHostDeliveryTest: 68 assertions
+PASS DuelBridgeRuntimeTest: 756 assertions
+PASS TouchDeliveryTest: 25 assertions
+PASS TouchRuntimeTest: 19 assertions
+PASS TouchClockTest: 91 assertions
+PASS TouchOrderingTest: 25 assertions
+PASS TapRandomizationTest: 230 assertions
+PASS DelayedFlowTest: 51 assertions
+PASS StartCompletionTest: 227 assertions
+PASS test_multi_adapters.py
+RUN test_multi_capture_dispatch.py
+CaptureDispatchHostTest: 9 passed
+v1.0.2 baseline rejected: queue both pane frames before inspection
+PASS test_multi_capture_dispatch.py
+RUN test_multi_core.py
+PASS CoreTest: 226 assertions
+PASS AsyncFrameGateTest: 7 assertions
+PASS CombatContinuityTest: 101 assertions
+PASS CombatInputGateTest: 92 assertions
+PASS InputLeaseTest: 16 assertions
+entry_empty_v110/actual.png => ENTRY tickets=0 confidence=1.000
+main_001.jpg => MAIN tickets=null confidence=0.899
+mode_002.jpg => MODE_SELECT tickets=null confidence=0.854
+mode_003.jpg => MODE_SELECT tickets=null confidence=0.838
+entry_10_image.png => ENTRY tickets=10 confidence=0.918
+entry_8_user_4767.png => ENTRY tickets=8 confidence=0.842
+entry_6_user_4793.png => ENTRY tickets=6 confidence=0.842
+entry_8_user_4767_q75.jpg => ENTRY tickets=8 confidence=0.811
+synthetic_entry_0_q75.jpg => ENTRY tickets=0 confidence=0.912
+synthetic_entry_1_q75.jpg => ENTRY tickets=1 confidence=0.912
+entry_8_user_4767_q90.jpg => ENTRY tickets=8 confidence=0.829
+synthetic_entry_0_q90.jpg => ENTRY tickets=0 confidence=0.955
+synthetic_entry_1_q90.jpg => ENTRY tickets=1 confidence=0.955
+entry_9_045.jpg => ENTRY tickets=9 confidence=0.955
+entry_9_046.jpg => ENTRY tickets=9 confidence=0.962
+entry_9_047.jpg => ENTRY tickets=9 confidence=0.958
+opponent_010.jpg => OPPONENT tickets=null confidence=0.958
+counter_8_47_25.png => OPPONENT tickets=null confidence=0.898
+team_014.jpg => TEAM tickets=null confidence=0.973
+team_019.jpg => TEAM tickets=null confidence=0.979
+team_050.jpg => TEAM tickets=null confidence=0.977
+team_start_v018/team_android.png => TEAM tickets=null confidence=0.766
+team_start_v018/team_q75_android.png => TEAM tickets=null confidence=0.758
+loading_027.jpg => LOADING tickets=null confidence=0.923
+loading_029.jpg => LOADING tickets=null confidence=0.998
+loading_051.jpg => LOADING tickets=null confidence=0.924
+loading_055.jpg => LOADING tickets=null confidence=0.986
+battle_035.jpg => BATTLE tickets=null confidence=0.894
+battle_039.jpg => BATTLE tickets=null confidence=0.777
+battle_057.jpg => BATTLE tickets=null confidence=0.867
+battle_063.jpg => BATTLE tickets=null confidence=0.740
+win_041.jpg => WIN tickets=null confidence=0.738
+win_042.jpg => WIN tickets=null confidence=0.688
+win_064.jpg => WIN tickets=null confidence=0.712
+win_066.jpg => WIN tickets=null confidence=0.647
+win_user_4803.png => WIN tickets=null confidence=0.744
+result_044.jpg => RESULT tickets=null confidence=0.953
+quiz_007.jpg => QUIZ tickets=null confidence=0.997
+goddess_016.jpg => UNKNOWN tickets=null confidence=0.000
+goddess_018.jpg => UNKNOWN tickets=null confidence=0.000
+synthetic_entry_0.png => ENTRY tickets=0 confidence=1.000
+synthetic_entry_1.png => ENTRY tickets=1 confidence=1.000
+synthetic_entry_2.png => ENTRY tickets=2 confidence=1.000
+synthetic_entry_3.png => ENTRY tickets=3 confidence=1.000
+synthetic_entry_4.png => ENTRY tickets=4 confidence=1.000
+synthetic_entry_5.png => ENTRY tickets=5 confidence=1.000
+synthetic_entry_6.png => ENTRY tickets=6 confidence=1.000
+synthetic_entry_7.png => ENTRY tickets=7 confidence=1.000
+synthetic_entry_8.png => ENTRY tickets=8 confidence=1.000
+synthetic_blank_numerator.png => ENTRY tickets=null confidence=1.000
+synthetic_missing_context.png => ENTRY tickets=null confidence=1.000
+synthetic_garbage_numerator.png => ENTRY tickets=null confidence=1.000
+synthetic_black.png => UNKNOWN tickets=null confidence=0.000
+synthetic_yellow.png => UNKNOWN tickets=null confidence=0.000
+PASS VisionTest: 286 assertions
+PASS TicketReaderRegressionTest: 124 assertions
+PASS TicketAvailabilityTest: 65 assertions
+PASS ForegroundPolicyTest: 48 assertions
+PASS LoadingStartTest: 114 assertions
+PASS EmptyResultTest: 146 assertions
+PASS MenuTargetsTest: 28 assertions
+PASS test_multi_core.py
+RUN test_multi_delegate_count.py
+PASS DelegateCountDragTest 763 checks; actual original APK controller and immutable actions
+PASS test_multi_delegate_count.py
+RUN test_multi_diagnostics.py
+MultiDiagnosticsTest: 16 passed
+PASS test_multi_diagnostics.py
+RUN test_multi_duel_farm_flow.py
+PASS DuelFarmFlowTest: 26 checks; synthetic farm observations + actual original Controller + production duel bridge
+PASS test_multi_duel_farm_flow.py
+RUN test_multi_duel_menu_protection.py
+PASS DuelMenuProtectionTest: 36 assertions
+PASS test_multi_duel_menu_protection.py
+RUN test_multi_duel_tickets.py
+PASS DuelWaitPolicyTest: 110 assertions
+PASS DuelBridgeRuntimeTest tickets: 133 assertions
+PASS test_multi_duel_tickets.py
+RUN test_multi_export.py
+Output calls: singles=114 bulks=406 bytes=200681
+MultiExportTest: cancel, launch error, rotation, process-loss feedback, nested ZIP identity, output failures, owner finish and bulk forwarding passed
+PASS test_multi_export.py
+RUN test_multi_farm_battle.py
+PASS FarmBattleTest 96 checks; actual battle/menu inputs and original farm core; popup/mask mutations explicitly synthetic
+PASS test_multi_farm_battle.py
+RUN test_multi_farm_host.py
+PASS MultiFarmHostTest 461 assertions; production PopoService + PendingFarm, original APK core + real arena Vision
+PASS test_multi_farm_host.py
+RUN test_multi_frame_workers.py
+PaneFrameWorkersTest: 8 passed
+PASS test_multi_frame_workers.py
+RUN test_multi_geometry_broker.py
+PASS AOSP stationary90ms tap: exact DOWN-to-UP duration despite immediate first callback
+PASS AOSP stationary1200ms hold: idle slices keep the accepted contact without empty dispatch
+PASS unequal stationary peers: independent actual UP times and accepted IDs
+PASS late peer after virtual waits: physical overlap, held1200ms and peer90ms
+PASS STOP inside virtual hold: immediate owner cancellation and independent peer UP
+PASS callback timing: early, declared-duration, late, and duplicate results remain bounded
+PASS virtual wait telemetry: accepted shared batches describe only physical dispatches
+PASS MultiRuntimeTest 117 checks
+PASS BrokerDiagnosticsTest 4 scenarios
+PASS production broker: 16 continuously backlogged pairs per pane, 16 shared batches, 32 independent accepted/completed sources
+PASS production broker: peer stop during merged town/A-B preserves the full 1200ms swipe and cancels only peer
+PASS staggered live A/B clocks (10ms): 8 shared physical batches, pane completions=7/7
+PASS staggered live A/B clocks (60ms): 8 shared physical batches, pane completions=7/7
+PASS staggered live A/B clocks (100ms): 8 shared physical batches, pane completions=7/7
+PASS late farm drag: full 1200ms continuation with live combat in every chunk
+PASS shared peer stop: stopped source cancels once, other live clock continues
+PASS pane restart at Android stroke cap: release reservation preserves the peer
+PASS staggered nonrepeat taps: 6 simultaneous physical batches of 19 in1000ms, accepted=7/6
+PASS short tap/long press/swipe overlap: original paths, durations, and contact counts preserved
+PASS nonrepeat peer STOP: isolated cancellation, full peer swipe, all contacts released
+PASS delayed source: no empty physical dispatch or unbounded scheduling loop
+PASS unequal source timing: short peer cannot advance a delayed contact early
+PASS contact-free tail: peer STOP, duplicate results, and watchdog remain isolated
+PASS test_multi_geometry_broker.py
+RUN test_multi_host.py
+GameWindowPolicyTest: 24 checks passed
+PaneActionFenceTest: 15 checks passed
+PASS test_multi_host.py
+RUN test_multi_identity.py
+WindowIdentityCacheTest: 39 assertions passed
+PASS test_multi_identity.py
+RUN test_multi_left_diagnostic.py
+bilinear recorded left=UNKNOWN town_start=0.75687635 right=TOWN town_start=0.94769883 retained reprojection=UNKNOWN town_start=0.8752859 at 619,312
+nearest recorded left=UNKNOWN town_start=0.7589325 right=TOWN town_start=0.9218273 retained reprojection=UNKNOWN town_start=0.847903 at 619,312
+1310 bilinear recorded left=UNKNOWN town_start=0.75691724 retained reprojection=TOWN town_start=0.89690906 at 619,312; offline retained pixels only, not fresh capture/device proof
+1310 nearest recorded left=UNKNOWN town_start=0.7522603 retained reprojection=UNKNOWN town_start=0.8699755 at 619,312; offline retained pixels only, not fresh capture/device proof
+PASS LeftDiagnosticTest 76 checks; actual original core and retained user pixels
+PASS test_multi_left_diagnostic.py
+RUN test_multi_mask_host.py
+MultiMaskHostTest: 124 checks passed (production bodies; Android boundaries doubled)
+PASS test_multi_mask_host.py
+RUN test_multi_metadata.py
+WindowMetadataCacheTest: 1019 assertions passed
+PASS test_multi_metadata.py
+RUN test_multi_occlusion.py
+PASS PaneOcclusionTest: 37 checks
+PASS test_multi_occlusion.py
+RUN test_multi_panel.py
+PanelCloseTest PASS 19 checks
+PASS test_multi_panel.py
+RUN test_multi_panel_controls.py
+PanelControlsTest PASS 150 checks
+PASS test_multi_panel_controls.py
+RUN test_multi_regions.py
+PASS WindowRegionPolicyTest: 20 assertions; no focus or active state required
+PASS test_multi_regions.py
+RUN test_multi_screen_crop.py
+lower outer=0,953,709,1351 town_start=0.5392157; resolved=0,909,709,1307 town_start=0.95285946
+upper outer=0,185,709,583 duel=UNKNOWN; resolved=0,214,709,612 duel=MODE_SELECT
+5024 upper outer=0,185,709,583 challenge_footer=0.7450844; resolved=0,214,709,612 challenge_footer=0.9270697
+5024 lower outer=0,953,709,1351 town_start=0.5392157 right_trophy=0.7686819; resolved=0,909,709,1307 town_start=0.95285946 right_trophy=0.93337417
+PASS ScreenCropRegression: 23 assertions
+5053 genuine canonical challenge_footer=0.547195; recovered genuine footer=0.952751; canonical shift=59.604613
+5053 screenshot challenge_footer upper 0.741925 -> 0.927070; lower 0.547985 -> 0.946773
+PASS DisplayViewportRegression: 34 assertions
+4949 landscape stage_clear 0.556481 -> 0.945234; town_start 0.812337 -> 0.918696
+PASS LandscapeSystemBarsRegression: 44 assertions
+PASS test_multi_screen_crop.py
+RUN test_multi_shop_cache.py
+changed_real_roi pane1 full_pipeline_ms=[592.107099, 498.104686, 495.046527] median=498.104686; every frame differs, host replay only
+changed_real_roi pane2 full_pipeline_ms=[268.811238, 266.425307, 274.650336] median=268.811238; every frame differs, host replay only
+real pane1 cold_ms=552.946 best_fresh_same_roi_ms=45.787 (host replay, not device deadline proof)
+real pane2 cold_ms=761.382 best_fresh_same_roi_ms=49.435 (host replay, not device deadline proof)
+single_roi_pixel_mutation_recompute_ms=718.202; exact pixels, scene and size invalidations checked
+PASS ShopCacheTest 75 checks; real retained inputs plus explicit synthetic cache mutations
+PASS test_multi_shop_cache.py
+RUN test_multi_shop_item_integration.py
+PASS ShopItemIntegrationTest 562 assertions / 67 independent image trials; production adapter + original APK core
+PASS test_multi_shop_item_integration.py
+RUN test_multi_shop_matching.py
+HIT ticket_icon-background ticket_icon xy=460,131 wh=33,29 error=0.0 corr=1.0
+CASE ticket_icon-background item= products=1 elapsedMs=1211
+HIT ticket_icon-light_080 ticket_icon xy=463,134 wh=26,23 error=0.7708333 corr=0.9921203
+CASE ticket_icon-light_080 item= products=1 elapsedMs=212
+HIT ticket_icon-small ticket_icon xy=465,135 wh=23,20 error=0.0 corr=1.0
+CASE ticket_icon-small item= products=1 elapsedMs=168
+HIT ticket_icon-large ticket_icon xy=451,123 wh=50,44 error=0.65833336 corr=0.9960103
+CASE ticket_icon-large item= products=1 elapsedMs=234
+HIT ticket_icon-wide ticket_icon xy=451,135 wh=50,20 error=1.1125 corr=0.9906587
+CASE ticket_icon-wide item= products=1 elapsedMs=205
+HIT ticket_icon-tall ticket_icon xy=465,123 wh=23,44 error=0.0 corr=1.0
+CASE ticket_icon-tall item= products=1 elapsedMs=206
+HIT ticket_icon-holdout_083_113 ticket_icon xy=464,129 wh=25,33 error=5.4375 corr=0.9485938
+CASE ticket_icon-holdout_083_113 item= products=1 elapsedMs=194
+HIT ticket_icon-holdout_137_097 ticket_icon xy=454,131 wh=45,28 error=0.0 corr=1.0
+CASE ticket_icon-holdout_137_097 item= products=1 elapsedMs=196
+HIT key_icon-background key_icon xy=460,132 wh=32,26 error=0.0 corr=1.0
+CASE key_icon-background item= products=1 elapsedMs=189
+HIT key_icon-light_080 key_icon xy=463,135 wh=26,21 error=3.5021098 corr=0.974241
+CASE key_icon-light_080 item= products=1 elapsedMs=188
+HIT key_icon-small key_icon xy=465,136 wh=22,18 error=0.0 corr=1.0
+CASE key_icon-small item= products=1 elapsedMs=185
+HIT key_icon-large key_icon xy=452,126 wh=48,39 error=3.2333333 corr=0.98338777
+CASE key_icon-large item= products=1 elapsedMs=188
+HIT key_icon-wide key_icon xy=452,136 wh=48,18 error=5.2875 corr=0.9612178
+CASE key_icon-wide item= products=1 elapsedMs=183
+HIT key_icon-tall key_icon xy=465,126 wh=22,39 error=0.0 corr=1.0
+CASE key_icon-tall item= products=1 elapsedMs=187
+HIT key_icon-holdout_083_113 key_icon xy=463,131 wh=27,29 error=3.4625 corr=0.9655036
+CASE key_icon-holdout_083_113 item= products=1 elapsedMs=188
+HIT key_icon-holdout_137_097 key_icon xy=455,133 wh=43,25 error=7.141667 corr=0.8278369
+CASE key_icon-holdout_137_097 item= products=1 elapsedMs=190
+HIT ticket_word-background ticket_word xy=439,86 wh=74,15 error=0.0 corr=1.0
+CASE ticket_word-background item= products=1 elapsedMs=196
+HIT ticket_word-light_080 ticket_word xy=447,87 wh=59,12 error=2.5833333 corr=0.97862726
+CASE ticket_word-light_080 item= products=1 elapsedMs=232
+HIT ticket_word-small ticket_word xy=450,88 wh=52,10 error=0.0 corr=1.0
+CASE ticket_word-small item= products=1 elapsedMs=187
+HIT ticket_word-large ticket_word xy=421,82 wh=111,22 error=4.7291665 corr=0.92646456
+CASE ticket_word-large item= products=1 elapsedMs=201
+HIT ticket_word-wide ticket_word xy=421,88 wh=111,10 error=7.420833 corr=0.81648827
+CASE ticket_word-wide item= products=1 elapsedMs=202
+HIT ticket_word-tall ticket_word xy=450,82 wh=52,22 error=0.0 corr=1.0
+CASE ticket_word-tall item= products=1 elapsedMs=201
+HIT ticket_word-holdout_083_113 ticket_word xy=446,85 wh=61,17 error=4.3625 corr=0.82474184
+CASE ticket_word-holdout_083_113 item= products=1 elapsedMs=195
+HIT ticket_word-holdout_137_097 ticket_word xy=426,86 wh=101,15 error=0.0 corr=1.0
+CASE ticket_word-holdout_137_097 item= products=1 elapsedMs=206
+HIT key_word-background key_word xy=464,86 wh=25,15 error=0.0 corr=1.0
+CASE key_word-background item= products=1 elapsedMs=192
+HIT key_word-light_080 key_word xy=466,87 wh=20,12 error=1.5 corr=0.98248845
+CASE key_word-light_080 item= products=1 elapsedMs=197
+HIT key_word-small key_word xy=467,88 wh=18,10 error=0.0 corr=1.0
+CASE key_word-small item= products=1 elapsedMs=194
+HIT key_word-large key_word xy=457,82 wh=38,22 error=3.3916667 corr=0.9076103
+CASE key_word-large item= products=1 elapsedMs=193
+HIT key_word-wide key_word xy=457,88 wh=38,10 error=9.25 corr=0.79754734
+CASE key_word-wide item= products=1 elapsedMs=192
+HIT key_word-tall key_word xy=467,82 wh=18,22 error=0.0 corr=1.0
+CASE key_word-tall item= products=1 elapsedMs=212
+HIT key_word-holdout_083_113 key_word xy=466,85 wh=21,17 error=8.654166 corr=0.8090915
+CASE key_word-holdout_083_113 item= products=1 elapsedMs=200
+HIT key_word-holdout_137_097 key_word xy=459,86 wh=34,15 error=0.0 corr=1.0
+CASE key_word-holdout_137_097 item= products=1 elapsedMs=205
+HIT buy_ticket_icon-background buy_ticket_icon xy=236,154 wh=29,28 error=0.0 corr=1.0
+CASE buy_ticket_icon-background item=ticket products=0 elapsedMs=90
+HIT buy_ticket_icon-light_080 buy_ticket_icon xy=239,157 wh=23,22 error=1.425 corr=0.98856175
+CASE buy_ticket_icon-light_080 item=ticket products=0 elapsedMs=94
+HIT buy_ticket_icon-small buy_ticket_icon xy=240,158 wh=20,20 error=0.0 corr=1.0
+CASE buy_ticket_icon-small item=ticket products=0 elapsedMs=86
+HIT buy_ticket_icon-large buy_ticket_icon xy=228,147 wh=44,42 error=0.84166664 corr=0.99627954
+CASE buy_ticket_icon-large item=ticket products=0 elapsedMs=137
+HIT buy_ticket_icon-wide buy_ticket_icon xy=228,158 wh=44,20 error=0.7875 corr=0.9959602
+CASE buy_ticket_icon-wide item=ticket products=0 elapsedMs=95
+HIT buy_ticket_icon-tall buy_ticket_icon xy=240,147 wh=20,42 error=0.0 corr=1.0
+CASE buy_ticket_icon-tall item=ticket products=0 elapsedMs=94
+HIT buy_ticket_icon-holdout_083_113 buy_ticket_icon xy=239,152 wh=22,32 error=6.054167 corr=0.9431299
+CASE buy_ticket_icon-holdout_083_113 item=ticket products=0 elapsedMs=97
+HIT buy_ticket_icon-holdout_137_097 buy_ticket_icon xy=231,155 wh=38,27 error=2.225 corr=0.94632494
+CASE buy_ticket_icon-holdout_137_097 item=ticket products=0 elapsedMs=103
+HIT buy_key_icon-background buy_key_icon xy=238,148 wh=24,40 error=0.0 corr=1.0
+CASE buy_key_icon-background item=key products=0 elapsedMs=90
+HIT buy_key_icon-light_080 buy_key_icon xy=241,152 wh=19,32 error=2.625 corr=0.9811212
+CASE buy_key_icon-light_080 item=key products=0 elapsedMs=94
+HIT buy_key_icon-small buy_key_icon xy=242,154 wh=17,28 error=0.0 corr=1.0
+CASE buy_key_icon-small item=key products=0 elapsedMs=93
+HIT buy_key_icon-large buy_key_icon xy=232,138 wh=36,60 error=2.8291667 corr=0.9863222
+CASE buy_key_icon-large item=key products=0 elapsedMs=104
+HIT buy_key_icon-wide buy_key_icon xy=232,154 wh=36,28 error=5.925 corr=0.9688971
+CASE buy_key_icon-wide item=key products=0 elapsedMs=87
+HIT buy_key_icon-tall buy_key_icon xy=242,138 wh=17,60 error=0.0 corr=1.0
+CASE buy_key_icon-tall item=key products=0 elapsedMs=89
+HIT buy_key_icon-holdout_083_113 buy_key_icon xy=240,146 wh=20,46 error=6.8 corr=0.96233374
+CASE buy_key_icon-holdout_083_113 item=key products=0 elapsedMs=96
+HIT buy_key_icon-holdout_137_097 buy_key_icon xy=235,149 wh=32,40 error=11.583333 corr=0.8634082
+CASE buy_key_icon-holdout_137_097 item=key products=0 elapsedMs=96
+HIT buy_ticket_word-background buy_ticket_word xy=358,108 wh=64,16 error=0.0 corr=1.0
+CASE buy_ticket_word-background item=ticket products=0 elapsedMs=95
+HIT buy_ticket_word-light_080 buy_ticket_word xy=365,110 wh=51,13 error=4.519774 corr=0.95335215
+CASE buy_ticket_word-light_080 item=ticket products=0 elapsedMs=120
+HIT buy_ticket_word-small buy_ticket_word xy=368,111 wh=45,11 error=0.0 corr=1.0
+CASE buy_ticket_word-small item=ticket products=0 elapsedMs=95
+HIT buy_ticket_word-large buy_ticket_word xy=342,104 wh=96,24 error=9.783334 corr=0.89919263
+CASE buy_ticket_word-large item=ticket products=0 elapsedMs=97
+HIT buy_ticket_word-wide buy_ticket_word xy=342,111 wh=96,11 error=13.783334 corr=0.8060788
+CASE buy_ticket_word-wide item=ticket products=0 elapsedMs=86
+HIT buy_ticket_word-tall buy_ticket_word xy=368,104 wh=45,24 error=0.0 corr=1.0
+CASE buy_ticket_word-tall item=ticket products=0 elapsedMs=90
+HIT buy_ticket_word-holdout_083_113 buy_ticket_word xy=364,107 wh=53,18 error=8.679167 corr=0.8566831
+CASE buy_ticket_word-holdout_083_113 item=ticket products=0 elapsedMs=87
+HIT buy_ticket_word-holdout_137_097 buy_ticket_word xy=346,108 wh=88,16 error=0.0 corr=1.0
+CASE buy_ticket_word-holdout_137_097 item=ticket products=0 elapsedMs=95
+HIT buy_key_word-background buy_key_word xy=378,109 wh=25,15 error=0.0 corr=1.0
+CASE buy_key_word-background item=key products=0 elapsedMs=88
+HIT buy_key_word-light_080 buy_key_word xy=380,110 wh=20,12 error=4.117647 corr=0.951372
+CASE buy_key_word-light_080 item=key products=0 elapsedMs=93
+HIT buy_key_word-small buy_key_word xy=381,111 wh=18,10 error=0.0 corr=1.0
+CASE buy_key_word-small item=key products=0 elapsedMs=101
+HIT buy_key_word-large buy_key_word xy=371,105 wh=38,22 error=6.0666666 corr=0.91168934
+CASE buy_key_word-large item=key products=0 elapsedMs=85
+HIT buy_key_word-wide buy_key_word xy=371,111 wh=38,10 error=10.328042 corr=0.7930129
+CASE buy_key_word-wide item=key products=0 elapsedMs=84
+HIT buy_key_word-tall buy_key_word xy=381,105 wh=18,22 error=0.0 corr=1.0
+CASE buy_key_word-tall item=key products=0 elapsedMs=83
+HIT buy_key_word-holdout_083_113 buy_key_word xy=380,108 wh=21,17 error=6.269841 corr=0.8582824
+CASE buy_key_word-holdout_083_113 item=key products=0 elapsedMs=83
+HIT buy_key_word-holdout_137_097 buy_key_word xy=373,109 wh=34,15 error=0.0 corr=1.0
+CASE buy_key_word-holdout_137_097 item=key products=0 elapsedMs=86
+CASE flat-ticket_icon item= products=0 elapsedMs=192
+CASE flat-key_icon item= products=0 elapsedMs=216
+CASE flat-ticket_word item= products=0 elapsedMs=261
+CASE flat-buy_key_icon item= products=0 elapsedMs=102
+CASE tiny-ticket_icon item= products=0 elapsedMs=212
+CASE tiny-key_icon item= products=0 elapsedMs=235
+CASE tiny-buy_ticket_word item= products=0 elapsedMs=87
+CASE tiny-buy_key_word item= products=0 elapsedMs=98
+PASS ShopMatchingTest checks=299 failures=0
+PASS test_multi_shop_matching.py
+RUN test_multi_shop_viewport.py
+PASS ShopViewportTest 106 assertions; original APK Recognizer + Controller
+PASS test_multi_shop_viewport.py
+RUN test_multi_town.py
+MultiTownGestureTest: 72 assertions passed
+PASS test_multi_town.py
+RUN test_multi_visible_packages.py
+VisibleApplicationPolicyTest: 13 assertions passed
+PASS test_multi_visible_packages.py
+RUN test_multi_window_capture.py
+WindowCaptureHostTest: 217 checks passed
+PASS test_multi_window_capture.py
+Completed 30 multi regression launchers.

@@ -1,0 +1,1 @@
+package com.cq.popo.core;public final class SessionGate {public int generation=1;public boolean running=true;public String target="game";public int token(){return generation;}public boolean running(){return running;}public String target(){return target;}public boolean accepts(int n,String p){return running&&n==generation&&target.equals(p);} }

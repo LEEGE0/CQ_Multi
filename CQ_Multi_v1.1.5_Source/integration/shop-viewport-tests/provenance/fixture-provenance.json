@@ -1,0 +1,62 @@
+[
+  {
+    "file": "merchant-bilinear.png",
+    "sha256": "6c4fc0356c125009291db6119bf5a8569aef9819cfee96bf5e93efeee9943f48",
+    "origin": "v1.0.5 diagnostic game-record/slot-1.png",
+    "canonical_input_sha256": "3d8b4efbccdd08b4b3d952f5afaea554f3d302013d4e5fc3e6cfcfaf5efc47fe",
+    "canonical_dimensions": [
+      1170,
+      540
+    ],
+    "farm_dimensions": [
+      768,
+      355
+    ],
+    "resampling": "Pillow Resampling.BILINEAR"
+  },
+  {
+    "file": "merchant-nearest.png",
+    "sha256": "cac565aa266f24247821c6f38d613ad95375635194ed7a0dd2ba1fd1f33b1ba2",
+    "origin": "v1.0.5 diagnostic game-record/slot-1.png",
+    "canonical_input_sha256": "3d8b4efbccdd08b4b3d952f5afaea554f3d302013d4e5fc3e6cfcfaf5efc47fe",
+    "canonical_dimensions": [
+      1170,
+      540
+    ],
+    "farm_dimensions": [
+      768,
+      355
+    ],
+    "resampling": "Pillow Resampling.NEAREST"
+  },
+  {
+    "file": "arena-bilinear.png",
+    "sha256": "5d0ba79f1f2edc4452f8fff6e684c6066cd195a3dd49770e1309b14593ecf754",
+    "origin": "v1.0.5 diagnostic game-record/slot-2.png",
+    "canonical_input_sha256": "2a492d9df708bc066bfd71f7cb1abdc8cfdf2b0a475e7fab0c46f82cf9be840b",
+    "canonical_dimensions": [
+      1170,
+      540
+    ],
+    "farm_dimensions": [
+      768,
+      355
+    ],
+    "resampling": "Pillow Resampling.BILINEAR"
+  },
+  {
+    "file": "arena-nearest.png",
+    "sha256": "bf4b13b76d971a29e94f1469e1dfe0c61b73157a12ed15a0ec4ccb1b4769901d",
+    "origin": "v1.0.5 diagnostic game-record/slot-2.png",
+    "canonical_input_sha256": "2a492d9df708bc066bfd71f7cb1abdc8cfdf2b0a475e7fab0c46f82cf9be840b",
+    "canonical_dimensions": [
+      1170,
+      540
+    ],
+    "farm_dimensions": [
+      768,
+      355
+    ],
+    "resampling": "Pillow Resampling.NEAREST"
+  }
+]

@@ -1,0 +1,32 @@
+PopoQuizIntegrationTest: 45 checks passed
+QuizConfidenceTest: 15 checks passed
+QuizFreshnessDeadlineTest: 3 checks passed
+QuizRealScreenIntegrationTest: 7 checks passed (desktop simulated host, not Android)
+IntegrationTest: 18 checks passed (synthetic host/mapping)
+QuizCaptureSessionTest: 13 checks passed
+QuizCaptureConcurrencyTest: 96 checks passed (24 service-recreation overlaps)
+QuizRecognitionResetTest: 6 checks passed
+QuizQueuedIdentityTest: 18 checks passed
+PASS DuelWaitPolicyTest: 103 assertions
+PASS QuizHostDeliveryTest: 68 assertions
+PASS DuelBridgeRuntimeTest: 681 assertions
+PASS TestControls: 11 assertions
+TownGestureRuntimeTest: 52 assertions passed
+Legacy fixture SHA256 Controller.smali: 95be94d965dfffd7f27b577d295b71db33ea88b8f409d6390fd40a3681fe0df8
+Legacy fixture SHA256 PopoService$3.smali: 8649f82c4777388bae80d1517d95e89a62998314428c661a2d82ac53092314eb
+Legacy fixture SHA256 PopoService.smali: ab8a20cade6129f810f7e3ff659ab10be8af726d80aa20a2eadc6e50bcdf45a2
+PASS original Smali left completed: one automatic capture; Android dispatchGesture returned True; capture scheduled at 1500
+PASS original Smali left cancelled: one automatic capture; Android dispatchGesture returned True; capture scheduled at 1400
+PASS original Smali left rejected: one automatic capture; Android dispatchGesture returned False; capture scheduled at 1600
+PASS original Smali right completed: one automatic capture; Android dispatchGesture returned True; capture scheduled at 1500
+PASS original Smali right cancelled: one automatic capture; Android dispatchGesture returned True; capture scheduled at 1400
+PASS original Smali right rejected: one automatic capture; Android dispatchGesture returned False; capture scheduled at 1600
+REPRO original Smali lost callback: Android dispatchGesture returned True; captures=0; pending tasks=0
+PASS archived original failure-mode evidence: missing callback leaves no automatic recovery
+PASS capture watchdog 18 checks
+PASS actual capture Smali 10 checks
+PASS actual farm Smali handoff 16 checks
+Legacy capture fixture SHA256: ab8a20cade6129f810f7e3ff659ab10be8af726d80aa20a2eadc6e50bcdf45a2
+PASS original capture foreground rejection schedules an automatic retry
+REPRO original missing screenshot callback: after60000ms and forced tick screenshots=1 processing=True scheduled=0
+PASS archived original capture failure-mode evidence

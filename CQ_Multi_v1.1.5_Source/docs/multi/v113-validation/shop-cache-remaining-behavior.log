@@ -1,0 +1,4 @@
+real pane1 cold_ms=1154.401 best_fresh_same_roi_ms=59.079 (host replay, not device deadline proof)
+real pane2 cold_ms=796.925 best_fresh_same_roi_ms=56.682 (host replay, not device deadline proof)
+single_roi_pixel_mutation_recompute_ms=686.739; exact pixels, scene and size invalidations checked
+PASS ShopCacheBehaviorRemainder 67 checks; existing assertions and timing limits unchanged

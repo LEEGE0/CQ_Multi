@@ -1,0 +1,30 @@
+Note: /workspace/scratch/8ff9739d860a/work/improved-clean-check/CQ_Popo_v2.0_QuizImproved_Source/quiz-module/quiz-core/src/main/java/kr/cq/common/quiz/QuizVision.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+QuizModuleTest: 66 checks passed (synthetic/state tests)
+IntegrationTest: 18 checks passed (synthetic host/mapping)
+SYNTHETIC matcher fixtures: 24/24 ranked correctly; accepted=24 accepted_correct=24; median_ms=43.935179 max_ms=57.381944
+QuizImprovementTest: 100 checks passed; synthetic only, real-game accuracy unknown
+QuizDeadlineTest: 3 checks passed
+QuizFrameCacheTest: 7 checks passed
+QuizBudgetTest: 7 checks passed; maximum-size stress_ms=128.329399
+Built and tested: /workspace/scratch/8ff9739d860a/work/improved-clean-check/CQ_Popo_v2.0_QuizImproved_Source/quiz-module/dist/cq-quiz-core-0.1.16.jar
+PopoQuizIntegrationTest: 45 checks passed
+QuizConfidenceTest: 15 checks passed
+QuizFreshnessDeadlineTest: 3 checks passed
+IntegrationTest: 18 checks passed (synthetic host/mapping)
+I: Using Apktool 2.11.1 on CQ_Popo_v2.0-unsigned.apk with 8 threads
+I: Smaling smali folder into classes.dex...
+I: Building resources with aapt2...
+I: Building apk file...
+I: Importing assets...
+I: Built apk into: /workspace/scratch/8ff9739d860a/work/improved-clean-check/CQ_Popo_v2.0_QuizImproved_Source/build/CQ_Popo_v2.0-unsigned.apk
+Note: /workspace/scratch/8ff9739d860a/work/improved-clean-check/CQ_Popo_v2.0_QuizImproved_Source/SignApk.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Verified APK: /workspace/scratch/8ff9739d860a/work/improved-clean-rebuild.apk
+v1=false v2=false v3=true
+Signer certificate SHA-256: b710507fb15bbe2dfb1f7a7f171e4c597f3529666a0dded98a30cbadffe01480
+Signature check API 18-23: v1=true v2=false v3=false
+Signature check API 24-27: v1=false v2=true v3=false
+Signature check API 28-34: v1=false v2=false v3=true
+Built: /workspace/scratch/8ff9739d860a/work/improved-clean-rebuild.apk
+SHA-256: 0a8cdf0051e4e90015a5341b998cc188ee9a8b2f34ccebf1bf8160c51499f44d

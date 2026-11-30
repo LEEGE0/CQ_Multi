@@ -1,0 +1,22 @@
+{
+  "application": "크퀘 멀티",
+  "package": "com.cq.popo.multi",
+  "version": "1.0.0",
+  "version_code": 10001,
+  "apk_bytes": 684016,
+  "apk_sha256": "2334d10b6e3bd1705ef9d0ca1489a094d9b795dd23ec2a70d09e6558ade32746",
+  "dex_classes": 209,
+  "protected_original_core_assets": 58,
+  "retained_core_abi_references": 51,
+  "registered_checks": 3979,
+  "full_quiz_suite": "passed",
+  "signature": "verified v1/v2/v3 API range checks",
+  "source_review": "two findings addressed; scoped rereview clean",
+  "original_v217_output_unchanged": true,
+  "device_execution_verified": false,
+  "clean_source_rebuild": "previous runtime release passed; icon update package integrity checked",
+  "clean_payload_entries_identical": 50,
+  "icon_update": "reference ticket artwork",
+  "icon_only_verification": "passed; executable DEX unchanged",
+  "registered_checks_scope": "3979passed before icon-only update; runtime code unchanged"
+}

@@ -1,0 +1,62 @@
+/workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Quiz202_Source/integration/tests/QuizCaptureSessionTest.java:43: error: cannot find symbol
+    private static QuizVision.Observation drain(QuizCaptureSession scope,QuizCaptureSession.Token token,Frame frame){
+                                                ^
+  symbol:   class QuizCaptureSession
+  location: class QuizCaptureSessionTest
+/workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Quiz202_Source/integration/tests/QuizCaptureSessionTest.java:43: error: package QuizCaptureSession does not exist
+    private static QuizVision.Observation drain(QuizCaptureSession scope,QuizCaptureSession.Token token,Frame frame){
+                                                                                           ^
+/workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Quiz202_Source/integration/tests/QuizRecognitionResetTest.java:3: error: cannot find symbol
+import com.cq.popo.QuizCaptureSession;
+                  ^
+  symbol:   class QuizCaptureSession
+  location: package com.cq.popo
+/workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Quiz202_Source/integration/tests/QuizCaptureSessionTest.java:20: error: cannot find symbol
+        QuizCaptureSession scope=new QuizCaptureSession(new QuizVision());
+        ^
+  symbol:   class QuizCaptureSession
+  location: class QuizCaptureSessionTest
+/workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Quiz202_Source/integration/tests/QuizCaptureSessionTest.java:20: error: cannot find symbol
+        QuizCaptureSession scope=new QuizCaptureSession(new QuizVision());
+                                     ^
+  symbol:   class QuizCaptureSession
+  location: class QuizCaptureSessionTest
+/workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Quiz202_Source/integration/tests/QuizCaptureSessionTest.java:21: error: package QuizCaptureSession does not exist
+        QuizCaptureSession.Token old=scope.capture(7,SOURCE);
+                          ^
+/workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Quiz202_Source/integration/tests/QuizCaptureSessionTest.java:26: error: package QuizCaptureSession does not exist
+        QuizCaptureSession.Token fresh=scope.capture(8,SOURCE);
+                          ^
+/workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Quiz202_Source/integration/tests/QuizCaptureSessionTest.java:32: error: package QuizCaptureSession does not exist
+        QuizCaptureSession.Token movedPanel=scope.capture(8,changedSource);
+                          ^
+/workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Quiz202_Source/integration/tests/QuizCaptureSessionTest.java:37: error: cannot find symbol
+        QuizCaptureSession other=new QuizCaptureSession(new QuizVision());
+        ^
+  symbol:   class QuizCaptureSession
+  location: class QuizCaptureSessionTest
+/workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Quiz202_Source/integration/tests/QuizCaptureSessionTest.java:37: error: cannot find symbol
+        QuizCaptureSession other=new QuizCaptureSession(new QuizVision());
+                                     ^
+  symbol:   class QuizCaptureSession
+  location: class QuizCaptureSessionTest
+/workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Quiz202_Source/integration/tests/QuizRecognitionResetTest.java:20: error: cannot find symbol
+        Host h=new Host();final QuizCaptureSession worker=new QuizCaptureSession(new QuizVision());
+                                ^
+  symbol:   class QuizCaptureSession
+  location: class QuizRecognitionResetTest
+/workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Quiz202_Source/integration/tests/QuizRecognitionResetTest.java:20: error: cannot find symbol
+        Host h=new Host();final QuizCaptureSession worker=new QuizCaptureSession(new QuizVision());
+                                                              ^
+  symbol:   class QuizCaptureSession
+  location: class QuizRecognitionResetTest
+/workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Quiz202_Source/integration/tests/QuizRecognitionResetTest.java:21: error: constructor QuizIntegration in class QuizIntegration cannot be applied to given types;
+        QuizIntegration quiz=new QuizIntegration(h,new Runnable(){public void run(){worker.reset();}});
+                             ^
+  required: example.quiz.QuizIntegration.Host
+  found:    example.quiz.QuizRecognitionResetTest.Host,<anonymous Runnable>
+  reason: actual and formal argument lists differ in length
+/workspace/scratch/8ff9739d860a/CQ_Popo_v2.0.0_Quiz202_Source/integration/tests/QuizRecognitionResetTest.java:22: error: package QuizCaptureSession does not exist
+        QuizCaptureSession.Token token=worker.capture(1,new int[]{1});quiz.reset();
+                          ^
+14 errors

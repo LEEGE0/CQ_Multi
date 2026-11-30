@@ -1,0 +1,11 @@
+Note: /workspace/scratch/d451c16d4194/tmp/quiz202_slow_verification/quiz-core/src/main/java/kr/cq/common/quiz/QuizVision.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+original-synthetic box=[280, 260, 300, 300] centers=[300.0, 340.0, 380.0, 420.0] scores=[0.41986720311311004, 0.9999999999999999, 0.4530858461372292, 0.36689115177591647] consistent=true calls=354 max_slice_ms=7.174418 total_slice_ms=1773.026574 baseline_unbounded_ms=1615.71371 create_ms=0.774383
+4601.jpg box=[265, 269, 318, 337] centers=[279.0, 313.0, 347.0, 382.0] scores=[0.26388726439502086, 0.6559336790645304, 0.4169132081627963, 0.25992010251238323] consistent=true calls=473 max_slice_ms=7.240927 total_slice_ms=2390.02228 baseline_unbounded_ms=2278.319755 create_ms=0.559467
+aura-2.jpeg box=[274, 261, 318, 334] centers=[201.0, 234.0, 270.0, 301.0] scores=[0.6602600269492895, 0.3147183502563777, 0.23711887801881462, 0.3343751808686498] consistent=true calls=416 max_slice_ms=7.658151 total_slice_ms=2100.896092 baseline_unbounded_ms=2027.566525 create_ms=0.177569
+4588.jpg box=[272, 273, 319, 335] centers=[296.0, 328.0, 362.0, 410.0] scores=[0.7590666993100006, 0.44130950761054355, 0.39898825890763456, 0.24425745733476567] consistent=true calls=453 max_slice_ms=5.412049 total_slice_ms=2280.053227 baseline_unbounded_ms=2229.940285 create_ms=0.46911
+ResumableMatcherRegression: 101 checks passed
+QuizQueuedIdentityTest: 18 checks passed
+QuizElapsedHostTest: fresh=14 stale=0 correctanswer=3
+QuizWorkerSessionTest: 30 checks passed
+QuizResumableVisionTest: 26 checks passed

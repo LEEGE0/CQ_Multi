@@ -1,0 +1,20 @@
+[
+  {
+    "test": "test_multi_shop_availability.py",
+    "exit_code": 0,
+    "known_baseline_failure": false,
+    "seconds": 58.38,
+    "log": "test_multi_shop_availability.final-source.log",
+    "launcher_sha256": "7e6a59379a1618ffe78f544ad1ac98bb798d11110489c5299e7fb666a3d0f3af",
+    "final_source_revalidation": true
+  },
+  {
+    "test": "test_multi_export.py",
+    "exit_code": 0,
+    "known_baseline_failure": false,
+    "seconds": 1.33,
+    "log": "test_multi_export.final-source.log",
+    "launcher_sha256": "e8442a2f6cf6f8cdc86e8e7c7730b39f4fbd5b87933af9c899c4baacaec40d4e",
+    "final_source_revalidation": true
+  }
+]

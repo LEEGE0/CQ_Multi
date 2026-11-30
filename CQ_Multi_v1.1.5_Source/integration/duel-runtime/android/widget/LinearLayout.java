@@ -1,0 +1,1 @@
+package android.widget; public class LinearLayout {public int visibility=8,x,y,width,height;public int getVisibility(){return visibility;}public void getLocationOnScreen(int[] a){a[0]=x;a[1]=y;}public int getWidth(){return width;}public int getHeight(){return height;} }

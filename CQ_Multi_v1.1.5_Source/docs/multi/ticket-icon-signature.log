@@ -1,0 +1,6 @@
+Verified APK: /workspace/scratch/d451c16d4194/output/CQ_Multi_v1.0.0.apk
+v1=false v2=false v3=true
+Signer certificate SHA-256: b710507fb15bbe2dfb1f7a7f171e4c597f3529666a0dded98a30cbadffe01480
+Signature check API 18-23: v1=true v2=false v3=false
+Signature check API 24-27: v1=false v2=true v3=false
+Signature check API 28-34: v1=false v2=false v3=true

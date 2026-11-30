@@ -1,0 +1,4 @@
+Exception in thread "main" java.lang.AssertionError: coherent return stopping just short of candidate gets a bounded correction
+	at com.cq.popo.ShopScrollCoreStateTest.check(ShopScrollCoreStateTest.java:5)
+	at com.cq.popo.ShopScrollCoreStateTest.progressiveShortReturn(ShopScrollCoreStateTest.java:46)
+	at com.cq.popo.ShopScrollCoreStateTest.main(ShopScrollCoreStateTest.java:57)

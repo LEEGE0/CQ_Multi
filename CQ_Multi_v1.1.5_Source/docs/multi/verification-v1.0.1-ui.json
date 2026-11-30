@@ -1,0 +1,22 @@
+{
+  "application": "크퀘 멀티",
+  "package": "com.cq.popo.multi",
+  "version": "1.0.1",
+  "version_code": 10002,
+  "apk_bytes": 684016,
+  "apk_sha256": "b37e76360ecade44b0352dcf7a2e8a5126eac6b806355a34d7819b6ceb66fa2b",
+  "current_regression_suites": 33,
+  "current_regression_checks": 3996,
+  "panel_lifecycle_checks": 17,
+  "android_sdk_compile": "passed API35",
+  "signature": "verified v1/v2/v3 API ranges",
+  "signer_certificate_sha256": "b710507fb15bbe2dfb1f7a7f171e4c597f3529666a0dded98a30cbadffe01480",
+  "source_review": "queued dialog dismissal deadline fixed; rereview has no blockers",
+  "retained_farm_core": "byte-for-byte unchanged from HEAD",
+  "recognition_assets": "unchanged from v1.0.0",
+  "green_ticket_icon": "unchanged from v1.0.0; APK has sole icon resource",
+  "installer_icon_device_behavior_verified": false,
+  "device_execution_verified": false,
+  "clean_source_rebuild": "passed from packaged source in independent directory",
+  "clean_payload_entries_identical": 50
+}

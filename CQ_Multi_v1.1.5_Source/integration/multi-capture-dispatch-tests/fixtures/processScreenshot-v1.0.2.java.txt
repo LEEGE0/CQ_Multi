@@ -1,0 +1,33 @@
+private void processScreenshot(long sequence,List<PopoService.FrameRequest> requests,ScreenshotResult screenshot){
+        Bitmap hardware=null,full=null;HardwareBuffer buffer=screenshot.getHardwareBuffer();
+        try{
+            if(sequence!=captureSequence||destroyed)return;
+            long age=SystemClock.uptimeMillis()-screenshot.getTimestamp();
+            if(age<0||age>=1800)throw new IllegalStateException("stale screenshot");
+            hardware=Bitmap.wrapHardwareBuffer(buffer,screenshot.getColorSpace());
+            if(hardware==null)throw new IllegalStateException("empty screenshot");
+            full=hardware.copy(Bitmap.Config.ARGB_8888,false);
+            long timestamp=screenshot.getTimestamp();
+            for(PopoService.FrameRequest request:requests){
+                if(!request.current()||destroyed)continue;
+                Bitmap nativeContent=null,scaled=null,canonical=null;
+                try{
+                    Rect content=request.geometry.contentBounds();
+                    if(content.left<0||content.top<0||content.right>full.getWidth()||content.bottom>full.getHeight())throw new IllegalStateException("window outside screenshot");
+                    nativeContent=Bitmap.createBitmap(full,content.left,content.top,content.width(),content.height());
+                    scaled=Bitmap.createScaledBitmap(nativeContent,960,540,true);
+                    canonical=Bitmap.createBitmap(1170,540,Bitmap.Config.ARGB_8888);canonical.eraseColor(Color.BLACK);
+                    new Canvas(canonical).drawBitmap(scaled,105,0,null);
+                    Observation observation=request.pane.inspect(request,canonical,nativeContent,timestamp);
+                    main.post(()->{if(sequence==captureSequence)request.pane.frameReady(request,observation);});
+                }catch(RuntimeException error){Log.w("CQ_Multi","pane capture unavailable",error);main.post(()->{if(sequence==captureSequence&&request.current())request.pane.unavailable("게임 화면 캡처 재확인 중",450);});}
+                finally{
+                    if(canonical!=null)canonical.recycle();
+                    if(scaled!=null&&scaled!=nativeContent&&scaled!=full)scaled.recycle();
+                    if(nativeContent!=null&&nativeContent!=full)nativeContent.recycle();
+                }
+            }
+            main.post(()->finishCapture(sequence));
+        }catch(RuntimeException error){Log.w("CQ_Multi","capture conversion unavailable",error);main.post(()->finishCaptureFailure(sequence,requests,"화면 캡처 재시도 중"));}
+        finally{if(full!=null)full.recycle();if(hardware!=null)hardware.recycle();buffer.close();}
+    }

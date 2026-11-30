@@ -1,0 +1,145 @@
+// Android surfaces are test doubles; lifecycle/export bodies are injected from production.
+package com.cq.popo;
+import java.io.*;
+import java.util.*;
+import java.util.concurrent.*;
+import java.util.zip.*;
+public class MultiExportTest {
+ static class Activity {
+  static final int RESULT_OK=-1; int launches; boolean launchFailure,finished,changing; Object retained;
+  protected void onCreate(Bundle b){}Object getLastNonConfigurationInstance(){return retained;}
+  final Resolver resolver=new Resolver();
+  void startActivityForResult(Intent i,int request){if(launchFailure)throw new RuntimeException("no picker");launches++;}
+  protected void onActivityResult(int r,int c,Intent d){}
+  protected void onStart(){}protected void onStop(){}
+  protected void onDestroy(){}boolean isChangingConfigurations(){return changing;}
+  Resolver getContentResolver(){return resolver;}
+  Object getApplicationContext(){return this;}
+  void runOnUiThread(Runnable r){r.run();}
+  void finish(){finished=true;}
+ }
+ static class TrackingOutput extends ByteArrayOutputStream {boolean closed;public void close()throws IOException{closed=true;super.close();}}
+ static class Resolver { OutputStream output=new TrackingOutput(); OutputStream openOutputStream(Uri u,String mode)throws IOException{return output;} }
+ static class Uri {}
+ static class Bundle {}
+ static class SystemClock {static long now=1000;static long uptimeMillis(){return now++;}}
+ static class Intent {
+  static final String ACTION_CREATE_DOCUMENT="create",CATEGORY_OPENABLE="open",EXTRA_TITLE="title";
+  Uri uri;Intent(String a){} Intent addCategory(String s){return this;}Intent setType(String s){return this;}void putExtra(String a,String b){}Uri getData(){return uri;}
+ }
+ static class Build {static String MANUFACTURER="fake",MODEL="test";static class VERSION {static int SDK_INT=30;}}
+ static class Toast {
+  static final int LENGTH_SHORT=0,LENGTH_LONG=1; static volatile String last;static volatile CountDownLatch latch;
+  final String text;Toast(String t){text=t;}static Toast makeText(Object c,String s,int l){return new Toast(s);}void show(){last=text;CountDownLatch l=latch;if(l!=null)l.countDown();}
+ }
+ static class Bitmap {
+  enum Config{ARGB_8888}enum CompressFormat{PNG}
+  static Bitmap createBitmap(int[] p,int w,int h,Config c){return new Bitmap();}
+  boolean compress(CompressFormat c,int quality,OutputStream o){try{o.write(new byte[]{1,2,3});return true;}catch(IOException e){return false;}}
+  void recycle(){}
+ }
+ static class MultiService {static void trace(String c,String m){}
+  // __PRODUCTION_ARCHIVE_MEMBERS__
+ }
+ static final List<Shell> owners=new ArrayList<>();
+ static class Shell extends Activity {
+  Shell(){owners.add(this);}
+  // __PRODUCTION_FIELDS__
+  private void render(){}
+  // __PRODUCTION_MEMBERS__
+
+ }
+ static void check(boolean b,String message){if(!b)throw new AssertionError(message);}
+ static void reset(){for(Shell owner:owners){owner.changing=false;owner.onDestroy();}owners.clear();Shell.exportingDiagnostics=false;Toast.last=null;Toast.latch=null;MultiService.gameDiagnosticArchive.reset();}
+ static Shell opened(){Shell shell=new Shell();shell.onCreate(new Bundle());shell.onStart();return shell;}
+ static void game(MultiDiagnostics.Snapshot snapshot){game(1,snapshot);}
+ static void game(int slot,MultiDiagnostics.Snapshot snapshot){MultiService.archiveGameDiagnostics(slot,SystemClock.uptimeMillis(),snapshot);}
+ static Map<String,byte[]> unzip(byte[] bytes)throws Exception{
+  Map<String,byte[]> entries=new HashMap<>();try(ZipInputStream z=new ZipInputStream(new ByteArrayInputStream(bytes))){for(ZipEntry e;(e=z.getNextEntry())!=null;){ByteArrayOutputStream b=new ByteArrayOutputStream();byte[] temp=new byte[4096];for(int n;(n=z.read(temp))!=-1;)b.write(temp,0,n);entries.put(e.getName(),b.toByteArray());}}return entries;
+ }
+ static class CountingOutput extends OutputStream {boolean closed;int singles,bulks;public void close(){closed=true;}final ByteArrayOutputStream bytes=new ByteArrayOutputStream();public void write(int b){singles++;bytes.write(b);}public void write(byte[]b,int o,int n){bulks++;bytes.write(b,o,n);}}
+ static Intent destination(){Intent i=new Intent("result");i.uri=new Uri();return i;}
+ static void awaitExport()throws Exception{check(Toast.latch.await(5,TimeUnit.SECONDS),"export toast received");check(!Shell.exportingDiagnostics,"export flag reset");}
+ static void activityWindowDoesNotReplaceGame()throws Exception{
+  reset();MultiDiagnostics.INSTANCE.frame(1,1,1,new int[]{11},"PRE-ACTIVITY-FRAME");game(MultiDiagnostics.INSTANCE.snapshot("PRE-ACTIVITY-GAME"));Shell opened=opened();MultiDiagnostics.Snapshot original=MultiService.gameDiagnostics();
+  MultiDiagnostics.INSTANCE.record(500,"capture","OWN-ACTIVITY-MASK");MultiDiagnostics.INSTANCE.frame(1,1,1,new int[]{22},"OWN-ACTIVITY-FRAME");game(MultiDiagnostics.INSTANCE.snapshot("MASKED-REPLACEMENT-GAME"));
+  check(MultiService.gameDiagnostics()==original,"own-window capture cannot replace the service game archive");
+  Shell rotated=new Shell();rotated.retained=opened.onRetainNonConfigurationInstance();opened.changing=true;opened.onStop();opened.onDestroy();rotated.onCreate(new Bundle());rotated.onStart();game(MultiDiagnostics.INSTANCE.snapshot("ROTATED-ACTIVITY-MASK"));check(MultiService.gameDiagnostics()==original,"rotation transfers the archive lease without releasing it");rotated.saveDiagnostics();
+  Toast.latch=new CountDownLatch(1);rotated.onActivityResult(104,-1,destination());awaitExport();
+  Map<String,byte[]> outer=unzip(((ByteArrayOutputStream)rotated.resolver.output).toByteArray());
+  String current=new String(unzip(outer.get("current-record.zip")).get("report.txt"),"UTF-8"),game=new String(unzip(outer.get("game-record.zip")).get("report.txt"),"UTF-8");
+  check(current.contains("OWN-ACTIVITY-MASK")&&current.contains("OWN-ACTIVITY-FRAME")&&game.contains("PRE-ACTIVITY-GAME")&&game.contains("PRE-ACTIVITY-FRAME")&&!game.contains("MASKED-REPLACEMENT-GAME")&&!game.contains("OWN-ACTIVITY-FRAME"),"opening settings and rotating before Save must retain pre-Activity game while current evidence stays live");
+  rotated.onDestroy();Shell reopened=opened();check(reopened.openedGameDiagnostics==original,"immediate reopen without a game sample keeps the pre-Activity record");reopened.onDestroy();
+  game(MultiDiagnostics.INSTANCE.snapshot("FRESH-GAME-AFTER-CLOSE"));check(MultiService.gameDiagnostics()!=original,"fresh game capture can refresh the archive after all Activities close");
+  Shell reconnecting=opened();MultiDiagnostics.Snapshot held=reconnecting.openedGameDiagnostics;MultiService.gameDiagnosticArchive.reset();reconnecting.saveDiagnostics();check(reconnecting.pendingDiagnostics.game==held,"export uses the Activity-owned game even if service reconnect resets its live archive");
+ }
+ static void archiveLifecycle(){
+  reset();game(MultiDiagnostics.INSTANCE.snapshot("GAME-BEFORE-TWO-OWNERS"));MultiDiagnostics.Snapshot original=MultiService.gameDiagnostics();Shell first=opened(),second=opened();
+  first.onStop();first.onDestroy();game(MultiDiagnostics.INSTANCE.snapshot("SECOND-OWNER-COVER"));check(MultiService.gameDiagnostics()==original,"closing one Activity cannot release another Activity's archive lease");
+  long coveredCaptureAt=SystemClock.uptimeMillis();MultiDiagnostics.Snapshot covered=MultiDiagnostics.INSTANCE.snapshot("CAPTURED-WHILE-SETTINGS-OPEN");second.onStop();second.onDestroy();
+  MultiService.archiveGameDiagnostics(1,coveredCaptureAt,covered);check(MultiService.gameDiagnostics()==original,"late analysis from a covered capture cannot replace the game after Activity close");
+  game(MultiDiagnostics.INSTANCE.snapshot("NEW-GAME"));MultiDiagnostics.Snapshot fresh=MultiService.gameDiagnostics();check(fresh!=original,"last Activity close releases the archive");
+  first.onDestroy();second.onDestroy();game(MultiDiagnostics.INSTANCE.snapshot("NEWER-GAME"));check(MultiService.gameDiagnostics()!=fresh,"repeated destroy cannot leak or underflow leases");
+  Shell active=opened();MultiDiagnostics.Snapshot held=active.openedGameDiagnostics;MultiService.gameDiagnosticArchive.reset();game(covered);check(MultiService.gameDiagnostics()==null&&active.openedGameDiagnostics==held,"service reconnect clears its archive but retains the visible Activity's lease and original record");active.onStop();active.onDestroy();game(original);check(MultiService.gameDiagnostics()!=null,"archive sampling resumes after reconnect and owner close");
+  GameDiagnosticsArchive restarted=new GameDiagnosticsArchive();restarted.sample(1,0,original);check(restarted.latest()!=null,"new process archive starts without a stuck Activity lease");
+ }
+ static int pixel(MultiDiagnostics.Snapshot snapshot,int slot)throws Exception{
+  final Map<Integer,Integer> values=new HashMap<>();snapshot.writeZip(new ByteArrayOutputStream(),(frame,out)->{values.put(frame.slot,frame.pixels()[0]);out.write(1);});Integer value=values.get(slot);return value==null?Integer.MIN_VALUE:value;
+ }
+ static String report(MultiDiagnostics.Snapshot snapshot)throws Exception{ByteArrayOutputStream out=new ByteArrayOutputStream();snapshot.writeZip(out,(frame,target)->target.write(1));return new String(unzip(out.toByteArray()).get("report.txt"),"UTF-8");}
+ static void backgroundWithoutDestroy()throws Exception{
+  reset();game(MultiDiagnostics.INSTANCE.snapshot("BEFORE-BACKGROUND"));Shell activity=opened();MultiDiagnostics.Snapshot original=activity.openedGameDiagnostics;
+  activity.onStop();game(MultiDiagnostics.INSTANCE.snapshot("HEALTHY-GAME-WHILE-SETTINGS-BACKGROUND"));MultiDiagnostics.Snapshot fresh=MultiService.gameDiagnostics();
+  check(fresh!=original,"stopping settings without destroying it must release the game archive");activity.onStart();check(activity.openedGameDiagnostics==fresh,"ordinary resume freezes the fresh game record instead of the old opening record");
+ }
+ static void partialRefreshKeepsPeer()throws Exception{
+  for(int freshSlot:new int[]{1,2}){
+   reset();MultiDiagnostics store=new MultiDiagnostics();store.frame(1,1,1,new int[]{11},"GOOD-ONE");store.frame(2,1,1,new int[]{22},"GOOD-TWO");game(1,store.snapshot("BEFORE-SETTINGS"));game(2,store.snapshot("BEFORE-SETTINGS"));Shell activity=opened();MultiDiagnostics.Snapshot original=activity.openedGameDiagnostics;int peer=3-freshSlot,peerValue=peer==1?11:22;
+   store.frame(1,1,1,new int[]{0},"MASKED-ONE");store.frame(2,1,1,new int[]{0},"MASKED-TWO");game(freshSlot,store.snapshot("SETTINGS-MASKED"));activity.onStop();activity.onDestroy();store.frame(freshSlot,1,1,new int[]{33},"FRESH-SLOT");store.record(600,"capture","FRESH-LOG");MultiDiagnostics.Snapshot incoming=store.snapshot("AFTER-SETTINGS");game(freshSlot,incoming);
+   check(pixel(MultiService.gameDiagnostics(),freshSlot)==33&&pixel(MultiService.gameDiagnostics(),peer)==peerValue,"fresh slot must retain the peer's last good game frame instead of importing its masked live frame, order="+freshSlot);check(pixel(original,1)==11&&pixel(original,2)==22,"held opening snapshots remain immutable after partial refresh");
+   check(pixel(incoming,peer)==0&&report(MultiService.gameDiagnostics()).contains("AFTER-SETTINGS")&&report(MultiService.gameDiagnostics()).contains("FRESH-LOG"),"game merge keeps incoming logs/header without changing current live peer pixels");
+   store.frame(freshSlot,1,1,new int[]{44},"FRESH-AGAIN");game(freshSlot,store.snapshot("PEER-STOPPED"));check(pixel(MultiService.gameDiagnostics(),freshSlot)==44&&pixel(MultiService.gameDiagnostics(),peer)==peerValue,"one running pane can keep refreshing while its peer is stopped");
+  }
+ }
+ static void emptyAndResetFrames()throws Exception{
+  reset();MultiDiagnostics store=new MultiDiagnostics();store.frame(1,1,1,new int[]{0},"UNSAMPLED-ONE");store.frame(2,1,1,new int[]{22},"FRESH-TWO");game(2,store.snapshot("ONLY-TWO-ACTIVE"));MultiDiagnostics.Snapshot held=MultiService.gameDiagnostics();
+  check(pixel(held,1)==Integer.MIN_VALUE&&pixel(held,2)==22,"initial archive imports only the fresh pane and does not require a peer capture");
+  MultiService.gameDiagnosticArchive.reset();store.frame(1,1,1,new int[]{33},"FRESH-ONE-AFTER-RESET");game(1,store.snapshot("SERVICE-RESET"));check(pixel(MultiService.gameDiagnostics(),1)==33&&pixel(MultiService.gameDiagnostics(),2)==Integer.MIN_VALUE,"service reset cannot import its unsampled peer from the live frame store");check(pixel(held,1)==Integer.MIN_VALUE&&pixel(held,2)==22,"reset leaves an already-held immutable game snapshot intact");
+  MultiDiagnostics.Snapshot beforeInvalid=MultiService.gameDiagnostics();MultiService.archiveGameDiagnostics(0,SystemClock.uptimeMillis(),store.snapshot("INVALID-SLOT"));check(MultiService.gameDiagnostics()==beforeInvalid,"invalid diagnostic slot cannot replace game evidence");
+ }
+ static void pickerAndConfigurationVisibility(){
+  reset();game(MultiDiagnostics.INSTANCE.snapshot("OPENED-GAME"));Shell activity=opened();MultiDiagnostics.Snapshot opened=activity.openedGameDiagnostics;activity.saveDiagnostics();Shell.DiagnosticExport pending=activity.pendingDiagnostics;
+  activity.onStop();game(MultiDiagnostics.INSTANCE.snapshot("MASKED-GAME-WHILE-PICKER-OPEN"));MultiDiagnostics.Snapshot latest=MultiService.gameDiagnostics();check(latest==opened,"outstanding document picker keeps the game archive frozen despite settings onStop");activity.onStart();check(activity.openedGameDiagnostics==opened&&activity.pendingDiagnostics==pending&&pending.game==opened,"picker return preserves its opening game and pending export");activity.onActivityResult(104,0,null);
+  activity.changing=true;Object retained=activity.onRetainNonConfigurationInstance();activity.onStop();activity.onDestroy();game(MultiDiagnostics.INSTANCE.snapshot("GAME-IN-CONFIGURATION-GAP"));Shell rotated=new Shell();rotated.retained=retained;rotated.onCreate(new Bundle());rotated.onStart();check(rotated.openedGameDiagnostics==opened,"configuration recreation preserves its private opened snapshot even if the global game archive changed while stopped");
+  rotated.onStop();game(MultiDiagnostics.INSTANCE.snapshot("HEALTHY-GAME-AFTER-ROTATION"));latest=MultiService.gameDiagnostics();rotated.onStart();check(rotated.openedGameDiagnostics==latest,"later ordinary background and resume takes a fresh game snapshot");
+ }
+ static void pickerTerminalWhileStopped()throws Exception{
+  for(int result:new int[]{0,-1}){
+   reset();MultiDiagnostics store=new MultiDiagnostics();store.frame(1,1,1,new int[]{11},"BEFORE-PICKER");game(store.snapshot("BEFORE-PICKER"));Shell activity=opened();MultiDiagnostics.Snapshot before=activity.openedGameDiagnostics;activity.saveDiagnostics();activity.onStop();store.frame(1,1,1,new int[]{0},"PICKER-MASK");game(store.snapshot("PICKER-MASK"));check(MultiService.gameDiagnostics()==before,"picker mask cannot refresh a stopped pending owner's archive");long coveredAt=SystemClock.uptimeMillis();
+   if(result==-1)Toast.latch=new CountDownLatch(1);activity.onActivityResult(104,result,result==-1?destination():null);if(result==-1)awaitExport();check(activity.pendingDiagnostics==null&&activity.diagnosticLease==null,"terminal picker result releases a stopped owner's lease before destruction");
+   MultiService.archiveGameDiagnostics(1,coveredAt,store.snapshot("LATE-PICKER-MASK"));check(MultiService.gameDiagnostics()==before,"result-time close fence rejects delayed picker captures");Shell reopened=opened();check(pixel(reopened.openedGameDiagnostics,1)==11,"cancel or save and immediate reopening retains the original game without a new capture");reopened.onStop();store.frame(1,1,1,new int[]{33},"HEALTHY-AFTER-PICKER");game(store.snapshot("HEALTHY-AFTER-PICKER"));check(pixel(MultiService.gameDiagnostics(),1)==33,"terminal stopped owner cannot leave an archive lease until onDestroy");reopened.onStart();check(pixel(reopened.openedGameDiagnostics,1)==33,"ordinary resume after picker completion can take a new game snapshot");
+  }
+ }
+ public static void main(String[]a)throws Exception{
+  if(a.length>0){if(a[0].equals("partial"))partialRefreshKeepsPeer();else backgroundWithoutDestroy();return;}
+  backgroundWithoutDestroy();partialRefreshKeepsPeer();emptyAndResetFrames();pickerAndConfigurationVisibility();pickerTerminalWhileStopped();
+  activityWindowDoesNotReplaceGame();
+  archiveLifecycle();
+  reset();Shell s=opened();s.saveDiagnostics();check(s.launches==1&&s.pendingDiagnostics!=null,"snapshot frozen before picker");
+  s.onActivityResult(104,0,null);check(s.pendingDiagnostics==null,"cancel clears pending");s.saveDiagnostics();check(s.launches==2,"retry after cancel");
+  reset();s=opened();s.launchFailure=true;s.saveDiagnostics();check(s.pendingDiagnostics==null&&Toast.last.contains("없습니다"),"picker failure clears pending and explains");
+  reset();s=opened();s.saveDiagnostics();Shell rotated=new Shell();rotated.retained=s.onRetainNonConfigurationInstance();MultiDiagnostics.Snapshot beforeRotation=MultiService.gameDiagnostics();s.changing=true;s.onStop();s.onDestroy();game(MultiDiagnostics.INSTANCE.snapshot("PICKER-CONFIGURATION-GAP-MASK"));check(MultiService.gameDiagnostics()==beforeRotation,"pending picker transfers its lease across the configuration gap");rotated.onCreate(new Bundle());rotated.onStart();check(rotated.pendingDiagnostics!=null&&rotated.pendingDiagnostics==s.pendingDiagnostics,"rotation restores the same frozen export");rotated.onActivityResult(104,0,null);check(rotated.pendingDiagnostics==null,"rotation instance receives cancel");
+  reset();s=opened();s.onActivityResult(104,-1,destination());check(Toast.last.contains("다시")&&s.resolver.output instanceof ByteArrayOutputStream,"missing snapshot gives retry feedback");
+  reset();MultiDiagnostics.INSTANCE.record(1,"test","export event");MultiDiagnostics.INSTANCE.frame(1,1,1,new int[]{1},"frame");s=opened();s.saveDiagnostics();Toast.latch=new CountDownLatch(1);s.onActivityResult(104,-1,destination());awaitExport();check(Toast.last.contains("저장했습니다"),"success feedback");check(((TrackingOutput)s.resolver.output).closed,"Activity closes provider output");
+  byte[] zip=((ByteArrayOutputStream)s.resolver.output).toByteArray();Map<String,byte[]> outer=unzip(zip);check(outer.size()==1&&outer.containsKey("current-record.zip"),"no phantom game ZIP");Map<String,byte[]> entries=unzip(outer.get("current-record.zip"));
+  check(entries.containsKey("report.txt")&&entries.containsKey("slot-1.png"),"ZIP valid with report and frame");
+  check(new String(entries.get("report.txt"),"UTF-8").contains("Build: 20261113-R3"),"current exported report identifies the running build");
+  reset();game(MultiDiagnostics.INSTANCE.snapshot(Shell.diagnosticHeader()+"FROZEN-GAME"));MultiDiagnostics.INSTANCE.record(300,"capture","NEWEST-CAPTURE-ERROR");s=opened();s.saveDiagnostics();MultiDiagnostics.INSTANCE.record(301,"windows","AFTER-PICKER");game(MultiDiagnostics.INSTANCE.snapshot("REPLACEMENT-GAME"));Toast.latch=new CountDownLatch(1);s.onActivityResult(104,-1,destination());awaitExport();outer=unzip(((ByteArrayOutputStream)s.resolver.output).toByteArray());check(outer.size()==2,"current plus frozen game ZIPs");String currentReport=new String(unzip(outer.get("current-record.zip")).get("report.txt"),"UTF-8"),gameReport=new String(unzip(outer.get("game-record.zip")).get("report.txt"),"UTF-8");check(currentReport.contains("NEWEST-CAPTURE-ERROR")&&gameReport.contains("FROZEN-GAME")&&!gameReport.contains("NEWEST-CAPTURE-ERROR")&&!currentReport.contains("AFTER-PICKER")&&!gameReport.contains("REPLACEMENT-GAME"),"current and game evidence independently frozen before picker");check(currentReport.contains("Build: 20261113-R3")&&gameReport.contains("Build: 20261113-R3"),"current and frozen game exported reports identify the running build");
+  reset();s=opened();s.resolver.output=null;s.saveDiagnostics();Toast.latch=new CountDownLatch(1);s.onActivityResult(104,-1,destination());awaitExport();check(Toast.last.contains("실패"),"null output feedback");
+  reset();s=opened();s.resolver.output=new OutputStream(){public void write(int b)throws IOException{throw new IOException("write failed");}};s.saveDiagnostics();Toast.latch=new CountDownLatch(1);s.onActivityResult(104,-1,destination());awaitExport();check(Toast.last.contains("실패"),"write failure feedback");
+  reset();s=opened();s.resolver.output=new OutputStream(){public void write(int b){}public void close()throws IOException{throw new IOException("close failed");}};s.saveDiagnostics();Toast.latch=new CountDownLatch(1);s.onActivityResult(104,-1,destination());awaitExport();check(Toast.last.contains("실패"),"close failure cannot claim success");
+  reset();s=opened();s.saveDiagnostics();s.finish();Shell reopened=opened();reopened.saveDiagnostics();check(reopened.launches==1,"finished owner without result does not block reopened export");
+  CountingOutput counted=new CountingOutput();byte[] noisy=new byte[200000];new Random(42).nextBytes(noisy);new Shell.DiagnosticExport(MultiDiagnostics.INSTANCE.snapshot("bulk"),null).writeTo(counted,(frame,target)->target.write(noisy));System.out.println("Output calls: singles="+counted.singles+" bulks="+counted.bulks+" bytes="+counted.bytes.size());check(counted.singles<1000&&counted.bulks>0,"bulk ZIP output must not degrade into single-byte provider writes");check(!counted.closed,"nested writer leaves provider output owned by caller");
+  System.out.println("MultiExportTest: visible-lifetime leases, per-slot archive merge, both refresh orders, stopped/empty peers, live current frames, rotation/picker/background, late capture, reconnect, restart, export failures and bulk forwarding passed");
+ }
+}

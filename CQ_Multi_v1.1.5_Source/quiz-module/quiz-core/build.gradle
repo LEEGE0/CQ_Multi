@@ -1,0 +1,17 @@
+plugins { id 'java-library' }
+
+group = 'kr.cq.common'
+version = '2.0.2'
+sourceCompatibility = JavaVersion.VERSION_1_8
+targetCompatibility = JavaVersion.VERSION_1_8
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+sourceSets { test { java { srcDirs = ['../tests'] } } }
+['QuizModuleTest', 'QuizImprovementTest', 'QuizDeadlineTest', 'QuizFrameCacheTest', 'QuizBudgetTest', 'QuizRealScreenTest'].each { testName ->
+    def regression = tasks.register("run${testName}", JavaExec) {
+        dependsOn testClasses
+        classpath = sourceSets.test.runtimeClasspath
+        mainClass = "kr.cq.common.quiz.${testName}"
+        workingDir rootProject.projectDir
+    }
+    check.dependsOn regression
+}

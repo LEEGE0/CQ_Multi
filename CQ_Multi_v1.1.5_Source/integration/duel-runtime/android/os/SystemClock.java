@@ -1,0 +1,1 @@
+package android.os; public final class SystemClock { static long now;public static long uptimeMillis(){return now;} public static long elapsedRealtime(){return now;} public static void set(long n){if(n<now)throw new IllegalArgumentException("backwards");now=n;}public static void reset(){now=10000;} }

@@ -1,0 +1,49 @@
+{
+  "changed_original_classes": [
+    "com/cq/popo/PopoService.smali",
+    "com/cq/popo/MainActivity.smali",
+    "com/cq/popo/PopoService$2.smali",
+    "com/cq/popo/core/Observation.smali"
+  ],
+  "unchanged_original_classes": 33,
+  "unchanged_quiz_classes": 10,
+  "unchanged_original_assets": 42,
+  "apk_sha256": "66cc2719bff8d3acf2006fa9b861f0596e75d1759e3ec3f1ce22e3eadd0677b4",
+  "resource_alignment": 49544,
+  "device_tested": false,
+  "version_name": "2.0",
+  "version_code": 200,
+  "min_sdk": 30,
+  "target_sdk": 34,
+  "package": "com.cq.popo",
+  "app_name": "크퀘 포포작",
+  "signatures_verified": [
+    "v1 (API 18–23)",
+    "v2 (API 24–27)",
+    "v3 (API 28–34)"
+  ],
+  "signer_certificate_sha256": "b710507fb15bbe2dfb1f7a7f171e4c597f3529666a0dded98a30cbadffe01480",
+  "modified_methods": {
+    "com/cq/popo/PopoService.smali": [
+      "private startRun()V",
+      "private unavailable(Ljava/lang/String;I)V",
+      "public constructor <init>()V",
+      "public onDestroy()V",
+      "public stopRun()V"
+    ],
+    "com/cq/popo/PopoService$2.smali": [
+      "public onSuccess(Landroid/accessibilityservice/AccessibilityService$ScreenshotResult;)V",
+      "synthetic lambda$0$com-cq-popo-PopoService$2(ILcom/cq/popo/core/Observation;Landroid/graphics/Rect;)V"
+    ],
+    "com/cq/popo/MainActivity.smali": [
+      "public onCreate(Landroid/os/Bundle;)V"
+    ],
+    "com/cq/popo/core/Observation.smali": []
+  },
+  "final_dex_classes": 58,
+  "core_checks": 66,
+  "new_integration_checks": 45,
+  "original_integration_checks": 18,
+  "independent_review": "no critical/important/minor integration findings",
+  "clean_source_archive_rebuild": "PASS"
+}

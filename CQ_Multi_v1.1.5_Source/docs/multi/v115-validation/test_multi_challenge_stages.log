@@ -1,0 +1,7 @@
+PROBE latest-stage nearest-neighbor counterfactual=RECOVERY; production filter=true is bilinear. This new synthetic derivative exposes pre-existing first-row aliasing; no live-device or positive-stage claim is made for it.
+TIMING ChallengeStageAdapter stage-missing-row warmed-host n=8 mean=128.38ms max=139.15ms (not device timing)
+TIMING ChallengeStageAdapter partial-card-fit warmed-host n=8 mean=41.84ms max=44.72ms (not device timing)
+TIMING ChallengeStageAdapter carousel-no-card warmed-host n=8 mean=41.24ms max=50.16ms (not device timing)
+TIMING ChallengeStageAdapter normal-card-body-close-scan warmed-host n=8 mean=30.12ms max=35.48ms (not device timing)
+TIMING ChallengeStageAdapter normal-stage-body-close-scan warmed-host n=8 mean=29.40ms max=34.72ms (not device timing)
+PASS ChallengeStageTest 395 assertions; supplied screenshots + actual original APK core

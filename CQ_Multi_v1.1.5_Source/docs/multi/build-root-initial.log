@@ -1,0 +1,16 @@
+I: Using Apktool 2.11.1 on CQ_Multi_v1.0.0-unsigned.apk with 8 threads
+I: Smaling smali folder into classes.dex...
+I: Building resources with aapt2...
+I: Building apk file...
+I: Importing assets...
+I: Built apk into: /workspace/scratch/d451c16d4194/work_multi/CQ_Multi_v1.0.0_Source/build/CQ_Multi_v1.0.0-unsigned.apk
+Note: /workspace/scratch/d451c16d4194/work_multi/CQ_Multi_v1.0.0_Source/SignApk.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Verified APK: /workspace/scratch/d451c16d4194/output/CQ_Multi_v1.0.0.apk
+v1=false v2=false v3=true
+Signer certificate SHA-256: b710507fb15bbe2dfb1f7a7f171e4c597f3529666a0dded98a30cbadffe01480
+Signature check API 18-23: v1=true v2=false v3=false
+Signature check API 24-27: v1=false v2=true v3=false
+Signature check API 28-34: v1=false v2=false v3=true
+Built: /workspace/scratch/d451c16d4194/output/CQ_Multi_v1.0.0.apk
+SHA-256: 0729cf912f2985443712f7570b82f02d2683b879a77295f21fc993165f14cef7

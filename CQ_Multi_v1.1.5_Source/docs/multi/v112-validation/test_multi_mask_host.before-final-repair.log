@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/tools/test_multi_mask_host.py", line 112, in <module>
+    main()
+  File "/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/tools/test_multi_mask_host.py", line 89, in main
+    run('current', source)
+  File "/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/tools/test_multi_mask_host.py", line 75, in run
+    raise RuntimeError(f'{label} did not compile:\n{compile_result.stderr}')
+RuntimeError: current did not compile:
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/build/multi-mask-host-tests/current/generated/com/cq/popo/MultiMaskHostTest.java:83: error: package ShopScrollGuard does not exist
+        volatile ShopScrollGuard.Sample shopRail;
+                                ^
+/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/build/multi-mask-host-tests/current/generated/com/cq/popo/MultiMaskHostTest.java:75: error: cannot find symbol
+            cancelFarm(true);shopScroll.reset(controller);generation++;host.broker().cancel(this);quizBridge.reset();recognition.resetRecognition();townGesture.reset();duelBridge.onUnavailable();controller.onUnavailable();
+                             ^
+  symbol:   variable shopScroll
+  location: class PopoService
+2 errors
+3 warnings
+

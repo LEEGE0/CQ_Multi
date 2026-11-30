@@ -1,0 +1,20 @@
+{
+  "change": "reference lime-green ticket art on all3stacked tickets",
+  "version_code": 10001,
+  "version": "1.0.0",
+  "apk_sha256": "2334d10b6e3bd1705ef9d0ca1489a094d9b795dd23ec2a70d09e6558ade32746",
+  "apk_bytes": 684016,
+  "changed_unsigned_entries": [
+    "AndroidManifest.xml",
+    "res/drawable/ic_ticket.png"
+  ],
+  "classes_dex_sha256": "bacace2ee689f142d1c60b6310c972c7ea7b4327e6514ca874157eb0f759260d",
+  "executable_code_unchanged": true,
+  "runtime_assets_unchanged": true,
+  "icon_pixels_match": true,
+  "icon_size": [
+    512,
+    512
+  ],
+  "device_execution_verified": false
+}

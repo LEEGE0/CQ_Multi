@@ -1,0 +1,549 @@
+CQ Multi diagnostic report
+CQ Multi 1.0.8 diagnostic Recorded: Thu Oct 29 12:51:18 GMT+09:00 2026 Device: samsung SM-S948N SDK 37 Each frame is the latest sampled recognition input for its slot; frame and event times are uptime milliseconds. Frozen after the latest sampled game analysis. 
+
+Latest states (32)
+[1200873871] root27442: completed window=27442 ms=1 accepted=true result=com.google.android.gms root=Rect(1170, 84 - 2205, 354) manual=false
+[1200874078] identity27443: started window=27443 at=1200874078
+[1200877931] window27443: id=27443 type=1 layer=1 pkg=com.google.android.gms title= outer=Rect(104, 84 - 1147, 354) region=SkRegion((104,84,1147,354))
+[1200874079] root27443: completed window=27443 ms=1 accepted=true result=com.google.android.gms root=Rect(104, 84 - 1147, 354) manual=false
+[1200879662] window27444: id=27444 type=4 layer=7 pkg= title= outer=Rect(631, 220 - 1812, 860) region=SkRegion((631,220,1812,860))
+[1200881947] window27445: id=27445 type=4 layer=7 pkg= title= outer=Rect(631, 220 - 1812, 860) region=SkRegion((631,220,1812,860))
+[1200883554] identity27446: started window=27446 at=1200883554
+[1200894864] window27446: id=27446 type=1 layer=1 pkg=com.google.android.gms title= outer=Rect(104, 84 - 1147, 354) region=SkRegion((104,84,1147,354))
+[1200883554] root27446: completed window=27446 ms=0 accepted=true result=com.google.android.gms root=Rect(104, 84 - 1147, 354) manual=false
+[1200976783] window27434: id=27434 type=4 layer=7 pkg= title= outer=Rect(1281, 28 - 1900, 123) region=SkRegion((1281,28,1900,123))
+[1200975406] identity27439: started window=27439 at=1200975406
+[1200973317] identity27438: started window=27438 at=1200973317
+[1200957698] input1: visible portion allowed window=27438
+[1200976783] window215: id=215 type=7 layer=2 pkg= title= outer=Rect(1621, 84 - 1888, 154) region=SkRegion((1621,84,1888,154))
+[1200976783] window27439: id=27439 type=1 layer=1 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200975414] window210: id=210 type=7 layer=1 pkg= title= outer=Rect(440, 84 - 707, 154) region=SkRegion((440,84,707,154))
+[1200976783] window27438: id=27438 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200971767] input2: visible portion allowed window=27439
+[1200975407] root27439: completed window=27439 ms=1 accepted=true result=com.nhnent.SKQUEST root=Rect(1170, 0 - 2340, 1080) manual=true
+[1200978680] display-client: display=Rect(0, 0 - 2340, 1080) visibleInsets=Insets{left=104, top=84, right=135, bottom=0} client=Rect(104, 84 - 2205, 1080)
+[1200976783] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/7///Rect(1281, 28 - 1900, 123)/SkRegion((1281,28,1900,123));211/3/6//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/5///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/4///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/3///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));215/7/2///Rect(1621, 84 - 1888, 154)/SkRegion((1621,84,1888,154));27439/1/1/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));27438/1/0/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200976783] window211: id=211 type=3 layer=6 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200976783] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200976783] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200976783] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200976783] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200973322] slot1: selected=27438 pkg=com.nhnent.SKQUEST candidate=true visible=true running=true bounds=104,84,1147,1080
+[1200973318] root27438: completed window=27438 ms=1 accepted=true result=com.nhnent.SKQUEST root=Rect(0, 0 - 1147, 1080) manual=true
+[1200976783] window217: id=217 type=3 layer=4 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200976783] window8827: id=8827 type=3 layer=5 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200976783] window27441: id=27441 type=5 layer=3 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200975414] slot2: selected=27439 pkg=com.nhnent.SKQUEST candidate=true visible=true running=true bounds=1170,84,2205,1080
+
+Operations (105)
+[1200860020] action1: status=준비 완료 · 게임 화면에서 시작
+[1200860021] action2: status=준비 완료 · 게임 화면에서 시작
+[1200869022] run1: stop
+[1200869022] action1: status=정지
+[1200869023] run2: stop
+[1200869023] action2: status=정지
+[1200872390] run1: stop
+[1200872391] action1: status=창 연결 완료 · 시작을 누르세요
+[1200872391] run2: stop
+[1200872391] action2: status=창 연결 완료 · 시작을 누르세요
+[1200880710] run1: stop
+[1200880710] action1: status=정지
+[1200880711] action1: status=창 연결 완료 · 시작을 누르세요
+[1200882342] run2: stop
+[1200882342] action2: status=정지
+[1200882343] action2: status=창 연결 완료 · 시작을 누르세요
+[1200948500] run1: start window=27438 pkg=com.nhnent.SKQUEST visible=true
+[1200948501] action1: status=게임 화면 확인 중
+[1200948699] input1: visible portion allowed window=27438
+[1200948699] duel1: enabled=true active=false farm=UNKNOWN rawFarm=UNKNOWN farmOffsetX=0.0 duel=UNKNOWN quiz=false confidence=0.0 tickets=UNKNOWN
+[1200948700] duel1: owner=farm
+[1200948700] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200948701] action1: status=현재 화면 확인 중 · 자동 재시도
+[1200949944] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200951349] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200952746] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200953810] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200954877] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200956284] input1: panel interaction hold window=27438
+[1200956284] unavailable1: 창 상태 재확인 중 · 자동 재시도 visible=true generation=41
+[1200956284] action1: status=창 상태 재확인 중 · 자동 재시도
+[1200956996] unavailable1: 창 상태 재확인 중 · 자동 재시도 visible=true generation=41
+[1200957698] input1: visible portion allowed window=27438
+[1200957699] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200957699] action1: status=현재 화면 확인 중 · 자동 재시도
+[1200959113] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200960517] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200961925] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200961998] action1: status=선택한 게임 창 대기 · 자동 입력 보류
+[1200962015] action1: status=게임 화면 확인 중
+[1200963327] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200963327] action1: status=현재 화면 확인 중 · 자동 재시도
+[1200964384] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200965439] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200966500] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200967916] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200969313] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200970372] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200971439] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200971517] run2: start window=27439 pkg=com.nhnent.SKQUEST visible=true
+[1200971517] action2: status=게임 화면 확인 중
+[1200971767] input2: visible portion allowed window=27439
+[1200971767] duel2: enabled=true active=false farm=TOWN rawFarm=TOWN farmOffsetX=0.0 duel=UNKNOWN quiz=false confidence=0.0 tickets=UNKNOWN
+[1200971768] duel2: owner=farm
+[1200971768] action2: screen=TOWN kind=SWIPE target=town_scroll x=384.0 y=177.5 x2=637.44 y2=177.5 farmOffsetX=0.0 message=포포 탐색 · 마을 왼쪽 확인
+[1200971768] action2: status=포포 탐색 · 마을 왼쪽 확인
+[1200971769] broker: source=1 slot=2 queued repeat=false duration=1200 strokes=1 generation=45
+[1200971779] gesture: dispatch accepted=true strokes=1
+[1200971779] broker: source=1 slot=2 accepted batch=1
+[1200971904] broker: source=1 slot=2 cancelled reason=pane-cancel
+[1200971905] action2: status=선택한 게임 창 대기 · 자동 입력 보류
+[1200971915] action2: status=게임 화면 확인 중
+[1200972087] action2: screen=TOWN kind=SWIPE target=town_scroll x=384.0 y=177.5 x2=637.44 y2=177.5 farmOffsetX=0.0 message=포포 탐색 · 마을 왼쪽 확인
+[1200972087] action2: status=포포 탐색 · 마을 왼쪽 확인
+[1200972088] broker: source=2 slot=2 queued repeat=false duration=1200 strokes=1 generation=48
+[1200972141] gesture: cleanup accepted=true
+[1200972141] broker: batch=2 accepted=true cleanup=true strokes=1 sources=1/2
+[1200972153] gesture: dispatch accepted=true strokes=1
+[1200972153] broker: source=2 slot=2 accepted batch=3
+[1200972515] gesture: dispatch accepted=true strokes=1
+[1200972843] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200972878] gesture: dispatch accepted=true strokes=1
+[1200973239] gesture: dispatch accepted=true strokes=1
+[1200973317] action1: status=선택한 게임 창 대기 · 자동 입력 보류
+[1200973322] action1: status=게임 화면 확인 중
+[1200973360] broker: source=2 slot=2 completed reason=completed
+[1200973895] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200973895] action1: status=현재 화면 확인 중 · 자동 재시도
+[1200974964] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200975273] action2: screen=TOWN kind=SWIPE target=town_scroll x=384.0 y=177.5 x2=130.56 y2=177.5 farmOffsetX=0.0 message=포포 탐색 · 마을 오른쪽 확인
+[1200975273] action2: status=포포 탐색 · 마을 오른쪽 확인
+[1200975274] broker: source=3 slot=2 queued repeat=false duration=1200 strokes=1 generation=48
+[1200975283] gesture: dispatch accepted=true strokes=1
+[1200975283] broker: source=3 slot=2 accepted batch=7
+[1200975407] broker: source=3 slot=2 cancelled reason=pane-cancel
+[1200975407] action2: status=선택한 게임 창 대기 · 자동 입력 보류
+[1200975414] action2: status=게임 화면 확인 중
+[1200975630] action2: screen=TOWN kind=SWIPE target=town_scroll x=384.0 y=177.5 x2=130.56 y2=177.5 farmOffsetX=0.0 message=포포 탐색 · 마을 오른쪽 확인
+[1200975630] action2: status=포포 탐색 · 마을 오른쪽 확인
+[1200975631] broker: source=4 slot=2 queued repeat=false duration=1200 strokes=1 generation=51
+[1200975647] gesture: cleanup accepted=true
+[1200975647] broker: batch=8 accepted=true cleanup=true strokes=1 sources=3/2
+[1200975660] gesture: dispatch accepted=true strokes=1
+[1200975660] broker: source=4 slot=2 accepted batch=9
+[1200976021] gesture: dispatch accepted=true strokes=1
+[1200976023] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200976383] gesture: dispatch accepted=true strokes=1
+[1200976746] gesture: dispatch accepted=true strokes=1
+[1200976867] broker: source=4 slot=2 completed reason=completed
+[1200977431] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200978799] action2: screen=TOWN kind=SWIPE target=town_scroll x=384.0 y=177.5 x2=130.56 y2=177.5 farmOffsetX=0.0 message=포포 탐색 · 마을 오른쪽 확인
+[1200978799] broker: source=5 slot=2 queued repeat=false duration=1200 strokes=1 generation=51
+[1200978814] gesture: dispatch accepted=true strokes=1
+[1200978814] broker: source=5 slot=2 accepted batch=13
+[1200978834] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+
+Events (400)
+[1200953810] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200953812] frame1: window=27438 pkg=com.nhnent.SKQUEST generation=41 token=4 current=true application=Rect(104, 84 - 1147, 1080) content=Rect(104, 289 - 1147, 875) controls=Rect(0, 0 - 0, 0) capturedAt=1200953664 age=145 screen=UNKNOWN itemType= products=0 rawFarm=UNKNOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=true
+[1200954739] capture: screenshot=2340x1080 capturedAt=1200954727 age=0 requests=1
+[1200954877] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200956147] capture: screenshot=2340x1080 capturedAt=1200956133 age=0 requests=1
+[1200956284] input1: panel interaction hold window=27438
+[1200956284] unavailable1: 창 상태 재확인 중 · 자동 재시도 visible=true generation=41
+[1200956284] action1: status=창 상태 재확인 중 · 자동 재시도
+[1200956286] frame1: window=27438 pkg=com.nhnent.SKQUEST generation=41 token=4 current=true application=Rect(104, 84 - 1147, 1080) content=Rect(104, 289 - 1147, 875) controls=Rect(0, 0 - 0, 0) capturedAt=1200956133 age=151 screen=UNKNOWN itemType= products=0 rawFarm=UNKNOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=false
+[1200956482] windows: snapshot panel=27434 overlay=Rect(996, 24 - 1621, 125) clear=[] windows=27434/4/7///Rect(801, 25 - 1420, 120)/SkRegion((801,25,1420,120));211/3/6//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/5///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/4///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/3///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));215/7/2///Rect(1621, 84 - 1888, 154)/SkRegion((1621,84,1888,154));27439/1/1/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));27438/1/0/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));panel=27434/Rect(996, 24 - 1621, 125) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200956482] window27434: id=27434 type=4 layer=7 pkg= title= outer=Rect(801, 25 - 1420, 120) region=SkRegion((801,25,1420,120))
+[1200956482] window211: id=211 type=3 layer=6 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200956482] window8827: id=8827 type=3 layer=5 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200956482] window217: id=217 type=3 layer=4 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200956482] window27441: id=27441 type=5 layer=3 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200956482] window215: id=215 type=7 layer=2 pkg= title= outer=Rect(1621, 84 - 1888, 154) region=SkRegion((1621,84,1888,154))
+[1200956482] window27439: id=27439 type=1 layer=1 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200956482] window27438: id=27438 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200956482] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200956482] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200956482] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200956482] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200956840] windows: snapshot panel=27434 overlay=Rect(1281, 28 - 1906, 129) clear=[] windows=27434/4/7///Rect(801, 25 - 1420, 120)/SkRegion((801,25,1420,120));211/3/6//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/5///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/4///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/3///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));215/7/2///Rect(1621, 84 - 1888, 154)/SkRegion((1621,84,1888,154));27439/1/1/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));27438/1/0/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));panel=27434/Rect(1281, 28 - 1906, 129) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200956840] window27434: id=27434 type=4 layer=7 pkg= title= outer=Rect(801, 25 - 1420, 120) region=SkRegion((801,25,1420,120))
+[1200956840] window211: id=211 type=3 layer=6 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200956840] window8827: id=8827 type=3 layer=5 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200956840] window217: id=217 type=3 layer=4 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200956840] window27441: id=27441 type=5 layer=3 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200956840] window215: id=215 type=7 layer=2 pkg= title= outer=Rect(1621, 84 - 1888, 154) region=SkRegion((1621,84,1888,154))
+[1200956840] window27439: id=27439 type=1 layer=1 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200956840] window27438: id=27438 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200956840] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200956840] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200956840] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200956840] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200956858] capture: screenshot=2340x1080 capturedAt=1200956848 age=1 requests=1
+[1200956888] event: type=4194304 window=27434 changes=8
+[1200956890] windows: snapshot panel=27434 overlay=Rect(1284, 28 - 1909, 129) clear=[] windows=27434/4/7///Rect(1211, 30 - 1830, 125)/SkRegion((1211,30,1830,125));211/3/6//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/5///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/4///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/3///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));215/7/2///Rect(1621, 84 - 1888, 154)/SkRegion((1621,84,1888,154));27439/1/1/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));27438/1/0/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));panel=27434/Rect(1284, 28 - 1909, 129) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200956890] window27434: id=27434 type=4 layer=7 pkg= title= outer=Rect(1211, 30 - 1830, 125) region=SkRegion((1211,30,1830,125))
+[1200956890] window211: id=211 type=3 layer=6 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200956890] window8827: id=8827 type=3 layer=5 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200956890] window217: id=217 type=3 layer=4 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200956890] window27441: id=27441 type=5 layer=3 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200956890] window215: id=215 type=7 layer=2 pkg= title= outer=Rect(1621, 84 - 1888, 154) region=SkRegion((1621,84,1888,154))
+[1200956890] window27439: id=27439 type=1 layer=1 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200956890] window27438: id=27438 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200956890] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200956890] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200956890] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200956890] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200956996] unavailable1: 창 상태 재확인 중 · 자동 재시도 visible=true generation=41
+[1200957005] event: type=4194304 window=27434 changes=8
+[1200957006] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/7///Rect(1287, 31 - 1906, 126)/SkRegion((1287,31,1906,126));211/3/6//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/5///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/4///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/3///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));215/7/2///Rect(1621, 84 - 1888, 154)/SkRegion((1621,84,1888,154));27439/1/1/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));27438/1/0/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200957006] window27434: id=27434 type=4 layer=7 pkg= title= outer=Rect(1287, 31 - 1906, 126) region=SkRegion((1287,31,1906,126))
+[1200957006] window211: id=211 type=3 layer=6 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200957006] window8827: id=8827 type=3 layer=5 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200957006] window217: id=217 type=3 layer=4 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200957006] window27441: id=27441 type=5 layer=3 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200957006] window215: id=215 type=7 layer=2 pkg= title= outer=Rect(1621, 84 - 1888, 154) region=SkRegion((1621,84,1888,154))
+[1200957006] window27439: id=27439 type=1 layer=1 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200957006] window27438: id=27438 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200957006] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200957006] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200957006] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200957006] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200957337] event: type=4194304 window=27434 changes=8
+[1200957338] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/7///Rect(1281, 28 - 1900, 123)/SkRegion((1281,28,1900,123));211/3/6//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/5///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/4///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/3///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));215/7/2///Rect(1621, 84 - 1888, 154)/SkRegion((1621,84,1888,154));27439/1/1/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));27438/1/0/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200957338] window27434: id=27434 type=4 layer=7 pkg= title= outer=Rect(1281, 28 - 1900, 123) region=SkRegion((1281,28,1900,123))
+[1200957338] window211: id=211 type=3 layer=6 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200957339] window8827: id=8827 type=3 layer=5 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200957339] window217: id=217 type=3 layer=4 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200957339] window27441: id=27441 type=5 layer=3 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200957339] window215: id=215 type=7 layer=2 pkg= title= outer=Rect(1621, 84 - 1888, 154) region=SkRegion((1621,84,1888,154))
+[1200957339] window27439: id=27439 type=1 layer=1 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200957339] window27438: id=27438 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200957339] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200957339] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200957339] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200957339] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200957563] capture: screenshot=2340x1080 capturedAt=1200957551 age=1 requests=1
+[1200957698] input1: visible portion allowed window=27438
+[1200957699] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200957699] action1: status=현재 화면 확인 중 · 자동 재시도
+[1200957709] event: type=4194304 window=27441 changes=16
+[1200957710] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/6///Rect(1281, 28 - 1900, 123)/SkRegion((1281,28,1900,123));211/3/5//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/4///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/3///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/2///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));27439/1/1/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));27438/1/0/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200957710] window27434: id=27434 type=4 layer=6 pkg= title= outer=Rect(1281, 28 - 1900, 123) region=SkRegion((1281,28,1900,123))
+[1200957710] window211: id=211 type=3 layer=5 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200957710] window8827: id=8827 type=3 layer=4 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200957710] window217: id=217 type=3 layer=3 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200957710] window27441: id=27441 type=5 layer=2 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200957710] window27439: id=27439 type=1 layer=1 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200957710] window27438: id=27438 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200957710] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200957710] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=2 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200957710] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200957710] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=2 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200958975] capture: screenshot=2340x1080 capturedAt=1200958960 age=1 requests=1
+[1200959113] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200959115] frame1: window=27438 pkg=com.nhnent.SKQUEST generation=41 token=4 current=true application=Rect(104, 84 - 1147, 1080) content=Rect(104, 289 - 1147, 875) controls=Rect(0, 0 - 0, 0) capturedAt=1200958960 age=152 screen=UNKNOWN itemType= products=0 rawFarm=UNKNOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=true
+[1200960381] capture: screenshot=2340x1080 capturedAt=1200960367 age=0 requests=1
+[1200960517] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200960539] event: type=32 window=27450 changes=0
+[1200961787] capture: screenshot=2340x1080 capturedAt=1200961775 age=1 requests=1
+[1200961925] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200961928] frame1: window=27438 pkg=com.nhnent.SKQUEST generation=41 token=4 current=true application=Rect(104, 84 - 1147, 1080) content=Rect(104, 289 - 1147, 875) controls=Rect(0, 0 - 0, 0) capturedAt=1200961775 age=150 screen=UNKNOWN itemType= products=0 rawFarm=UNKNOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=true
+[1200961997] event: type=32 window=27438 changes=0
+[1200961998] identity27438: requested window=27438 type=1 outer=0,0,1147,1080
+[1200961998] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/7///Rect(1281, 28 - 1900, 123)/SkRegion((1281,28,1900,123));211/3/6//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/5///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/4///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/3///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));210/7/2///Rect(440, 84 - 707, 154)/SkRegion((440,84,707,154));27438/1/1///Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));27439/1/0/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200961998] window27434: id=27434 type=4 layer=7 pkg= title= outer=Rect(1281, 28 - 1900, 123) region=SkRegion((1281,28,1900,123))
+[1200961998] identity27438: started window=27438 at=1200961998
+[1200961998] window211: id=211 type=3 layer=6 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200961998] window8827: id=8827 type=3 layer=5 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200961998] window217: id=217 type=3 layer=4 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200961998] window27441: id=27441 type=5 layer=3 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200961998] window210: id=210 type=7 layer=2 pkg= title= outer=Rect(440, 84 - 707, 154) region=SkRegion((440,84,707,154))
+[1200961998] window27438: id=27438 type=1 layer=1 pkg= title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200961998] window27439: id=27439 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200961998] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200961998] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200961998] slot1: selected=27438 pkg=com.nhnent.SKQUEST candidate=false visible=false running=true bounds=missing
+[1200961998] action1: status=선택한 게임 창 대기 · 자동 입력 보류
+[1200961999] root27438: completed window=27438 ms=1 accepted=true result=com.nhnent.SKQUEST root=Rect(0, 0 - 1147, 1080) manual=true
+[1200962013] event: type=4194304 window=27439 changes=16
+[1200962014] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/7///Rect(1281, 28 - 1900, 123)/SkRegion((1281,28,1900,123));211/3/6//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/5///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/4///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/3///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));210/7/2///Rect(440, 84 - 707, 154)/SkRegion((440,84,707,154));27438/1/1/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));27439/1/0/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200962015] window27434: id=27434 type=4 layer=7 pkg= title= outer=Rect(1281, 28 - 1900, 123) region=SkRegion((1281,28,1900,123))
+[1200962015] window211: id=211 type=3 layer=6 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200962015] window8827: id=8827 type=3 layer=5 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200962015] window217: id=217 type=3 layer=4 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200962015] window27441: id=27441 type=5 layer=3 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200962015] window210: id=210 type=7 layer=2 pkg= title= outer=Rect(440, 84 - 707, 154) region=SkRegion((440,84,707,154))
+[1200962015] window27438: id=27438 type=1 layer=1 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200962015] window27439: id=27439 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200962015] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200962015] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200962015] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200962015] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200962015] metadata: published=false age=2 requestEpoch=110 currentEpoch=111
+[1200962015] slot1: selected=27438 pkg=com.nhnent.SKQUEST candidate=true visible=true running=true bounds=104,84,1147,1080
+[1200962015] action1: status=게임 화면 확인 중
+[1200963191] capture: screenshot=2340x1080 capturedAt=1200963181 age=0 requests=1
+[1200963327] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200963327] action1: status=현재 화면 확인 중 · 자동 재시도
+[1200964250] capture: screenshot=2340x1080 capturedAt=1200964237 age=0 requests=1
+[1200964384] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200964386] frame1: window=27438 pkg=com.nhnent.SKQUEST generation=44 token=4 current=true application=Rect(104, 84 - 1147, 1080) content=Rect(104, 289 - 1147, 875) controls=Rect(0, 0 - 0, 0) capturedAt=1200964237 age=147 screen=UNKNOWN itemType= products=0 rawFarm=UNKNOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=true
+[1200965305] capture: screenshot=2340x1080 capturedAt=1200965293 age=0 requests=1
+[1200965439] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200965447] event: type=4194304 window=27441 changes=16
+[1200965447] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/6///Rect(1281, 28 - 1900, 123)/SkRegion((1281,28,1900,123));211/3/5//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/4///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/3///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/2///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));27438/1/1/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));27439/1/0/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200965447] window27434: id=27434 type=4 layer=6 pkg= title= outer=Rect(1281, 28 - 1900, 123) region=SkRegion((1281,28,1900,123))
+[1200965447] window211: id=211 type=3 layer=5 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200965447] window8827: id=8827 type=3 layer=4 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200965447] window217: id=217 type=3 layer=3 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200965447] window27441: id=27441 type=5 layer=2 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200965447] window27438: id=27438 type=1 layer=1 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200965447] window27439: id=27439 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200965447] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200965447] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=2 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200965448] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200965448] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=2 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200965762] event: type=4194304 window=27434 changes=8
+[1200965763] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 456) clear=[] windows=27434/4/6///Rect(1281, 28 - 1900, 453)/SkRegion((1281,28,1900,453));211/3/5//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/4///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/3///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/2///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));27438/1/1/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));27439/1/0/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));panel=27434/Rect(1278, 25 - 1903, 456) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200965763] window27434: id=27434 type=4 layer=6 pkg= title= outer=Rect(1281, 28 - 1900, 453) region=SkRegion((1281,28,1900,453))
+[1200965763] window211: id=211 type=3 layer=5 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200965763] window8827: id=8827 type=3 layer=4 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200965763] window217: id=217 type=3 layer=3 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200965763] window27441: id=27441 type=5 layer=2 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200965763] window27438: id=27438 type=1 layer=1 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200965763] window27439: id=27439 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200965764] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200965764] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=2 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200965764] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200965764] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=2 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200966364] capture: screenshot=2340x1080 capturedAt=1200966351 age=0 requests=1
+[1200966500] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200966502] frame1: window=27438 pkg=com.nhnent.SKQUEST generation=44 token=4 current=true application=Rect(104, 84 - 1147, 1080) content=Rect(104, 289 - 1147, 875) controls=Rect(0, 0 - 0, 0) capturedAt=1200966351 age=149 screen=UNKNOWN itemType= products=0 rawFarm=UNKNOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=true
+[1200967772] capture: screenshot=2340x1080 capturedAt=1200967758 age=0 requests=1
+[1200967916] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200969177] capture: screenshot=2340x1080 capturedAt=1200969165 age=0 requests=1
+[1200969313] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200969315] frame1: window=27438 pkg=com.nhnent.SKQUEST generation=44 token=4 current=true application=Rect(104, 84 - 1147, 1080) content=Rect(104, 289 - 1147, 875) controls=Rect(0, 0 - 0, 0) capturedAt=1200969165 age=148 screen=UNKNOWN itemType= products=0 rawFarm=UNKNOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=true
+[1200970239] capture: screenshot=2340x1080 capturedAt=1200970229 age=0 requests=1
+[1200970372] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200970928] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/6///Rect(1281, 28 - 1900, 453)/SkRegion((1281,28,1900,453));211/3/5//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/4///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/3///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/2///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));27438/1/1/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));27439/1/0/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200970928] window27434: id=27434 type=4 layer=6 pkg= title= outer=Rect(1281, 28 - 1900, 453) region=SkRegion((1281,28,1900,453))
+[1200970928] window211: id=211 type=3 layer=5 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200970928] window8827: id=8827 type=3 layer=4 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200970928] window217: id=217 type=3 layer=3 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200970928] window27441: id=27441 type=5 layer=2 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200970928] window27438: id=27438 type=1 layer=1 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200970928] window27439: id=27439 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200970928] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200970928] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=2 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200970928] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200970928] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=2 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200971014] event: type=4194304 window=27434 changes=8
+[1200971016] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/6///Rect(1281, 28 - 1900, 123)/SkRegion((1281,28,1900,123));211/3/5//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/4///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/3///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/2///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));27438/1/1/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));27439/1/0/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200971016] window27434: id=27434 type=4 layer=6 pkg= title= outer=Rect(1281, 28 - 1900, 123) region=SkRegion((1281,28,1900,123))
+[1200971016] window211: id=211 type=3 layer=5 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200971016] window8827: id=8827 type=3 layer=4 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200971016] window217: id=217 type=3 layer=3 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200971016] window27441: id=27441 type=5 layer=2 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200971016] window27438: id=27438 type=1 layer=1 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200971016] window27439: id=27439 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200971016] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200971016] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=2 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200971016] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200971016] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=2 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200971304] capture: screenshot=2340x1080 capturedAt=1200971290 age=0 requests=1
+[1200971439] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200971442] frame1: window=27438 pkg=com.nhnent.SKQUEST generation=44 token=4 current=true application=Rect(104, 84 - 1147, 1080) content=Rect(104, 289 - 1147, 875) controls=Rect(0, 0 - 0, 0) capturedAt=1200971290 age=149 screen=UNKNOWN itemType= products=0 rawFarm=UNKNOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=true
+[1200971517] run2: start window=27439 pkg=com.nhnent.SKQUEST visible=true
+[1200971517] action2: status=게임 화면 확인 중
+[1200971657] capture: screenshot=2340x1080 capturedAt=1200971642 age=1 requests=1
+[1200971767] input2: visible portion allowed window=27439
+[1200971767] duel2: enabled=true active=false farm=TOWN rawFarm=TOWN farmOffsetX=0.0 duel=UNKNOWN quiz=false confidence=0.0 tickets=UNKNOWN
+[1200971768] duel2: owner=farm
+[1200971768] action2: screen=TOWN kind=SWIPE target=town_scroll x=384.0 y=177.5 x2=637.44 y2=177.5 farmOffsetX=0.0 message=포포 탐색 · 마을 왼쪽 확인
+[1200971768] action2: status=포포 탐색 · 마을 왼쪽 확인
+[1200971769] frame2: window=27439 pkg=com.nhnent.SKQUEST generation=45 token=4 current=true application=Rect(1170, 84 - 2205, 1080) content=Rect(1170, 291 - 2205, 873) controls=Rect(0, 0 - 0, 0) capturedAt=1200971642 age=125 screen=TOWN itemType= products=0 rawFarm=TOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=true
+[1200971769] broker: source=1 slot=2 queued repeat=false duration=1200 strokes=1 generation=45
+[1200971772] slot2: selected=27439 pkg=com.nhnent.SKQUEST candidate=true visible=true running=true bounds=1170,84,2205,1080
+[1200971779] gesture: dispatch accepted=true strokes=1
+[1200971779] broker: source=1 slot=2 accepted batch=1
+[1200971903] event: type=32 window=27439 changes=0
+[1200971904] identity27439: requested window=27439 type=1 outer=1170,0,2340,1080
+[1200971904] identity27439: started window=27439 at=1200971904
+[1200971904] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/7///Rect(1281, 28 - 1900, 123)/SkRegion((1281,28,1900,123));211/3/6//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/5///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/4///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/3///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));215/7/2///Rect(1621, 84 - 1888, 154)/SkRegion((1621,84,1888,154));27439/1/1///Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));27438/1/0/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080
+[1200971904] window27434: id=27434 type=4 layer=7 pkg= title= outer=Rect(1281, 28 - 1900, 123) region=SkRegion((1281,28,1900,123))
+[1200971904] window211: id=211 type=3 layer=6 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200971904] window8827: id=8827 type=3 layer=5 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200971904] window217: id=217 type=3 layer=4 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200971904] window27441: id=27441 type=5 layer=3 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200971904] window215: id=215 type=7 layer=2 pkg= title= outer=Rect(1621, 84 - 1888, 154) region=SkRegion((1621,84,1888,154))
+[1200971904] window27439: id=27439 type=1 layer=1 pkg= title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200971904] window27438: id=27438 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200971904] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200971904] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200971904] slot2: selected=27439 pkg=com.nhnent.SKQUEST candidate=false visible=false running=true bounds=missing
+[1200971904] broker: source=1 slot=2 cancelled reason=pane-cancel
+[1200971905] action2: status=선택한 게임 창 대기 · 자동 입력 보류
+[1200971905] root27439: completed window=27439 ms=1 accepted=true result=com.nhnent.SKQUEST root=Rect(1170, 0 - 2340, 1080) manual=true
+[1200971913] event: type=4194304 window=215 changes=1
+[1200971914] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/7///Rect(1281, 28 - 1900, 123)/SkRegion((1281,28,1900,123));211/3/6//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/5///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/4///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/3///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));215/7/2///Rect(1621, 84 - 1888, 154)/SkRegion((1621,84,1888,154));27439/1/1/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));27438/1/0/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200971914] window27434: id=27434 type=4 layer=7 pkg= title= outer=Rect(1281, 28 - 1900, 123) region=SkRegion((1281,28,1900,123))
+[1200971914] window211: id=211 type=3 layer=6 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200971914] window8827: id=8827 type=3 layer=5 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200971914] window217: id=217 type=3 layer=4 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200971914] window27441: id=27441 type=5 layer=3 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200971914] window215: id=215 type=7 layer=2 pkg= title= outer=Rect(1621, 84 - 1888, 154) region=SkRegion((1621,84,1888,154))
+[1200971914] window27439: id=27439 type=1 layer=1 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200971914] window27438: id=27438 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200971914] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200971914] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200971914] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200971914] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200971914] metadata: published=false age=1 requestEpoch=115 currentEpoch=116
+[1200971915] slot2: selected=27439 pkg=com.nhnent.SKQUEST candidate=true visible=true running=true bounds=1170,84,2205,1080
+[1200971915] action2: status=게임 화면 확인 중
+[1200971998] capture: screenshot=2340x1080 capturedAt=1200971989 age=1 requests=1
+[1200972087] action2: screen=TOWN kind=SWIPE target=town_scroll x=384.0 y=177.5 x2=637.44 y2=177.5 farmOffsetX=0.0 message=포포 탐색 · 마을 왼쪽 확인
+[1200972087] action2: status=포포 탐색 · 마을 왼쪽 확인
+[1200972088] broker: source=2 slot=2 queued repeat=false duration=1200 strokes=1 generation=48
+[1200972141] gesture: cleanup accepted=true
+[1200972141] broker: batch=2 accepted=true cleanup=true strokes=1 sources=1/2
+[1200972153] gesture: dispatch accepted=true strokes=1
+[1200972153] broker: source=2 slot=2 accepted batch=3
+[1200972357] capture: screenshot=2340x1080 capturedAt=1200972344 age=1 requests=1
+[1200972515] gesture: dispatch accepted=true strokes=1
+[1200972711] capture: screenshot=2340x1080 capturedAt=1200972700 age=0 requests=1
+[1200972843] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200972878] gesture: dispatch accepted=true strokes=1
+[1200973065] capture: screenshot=2340x1080 capturedAt=1200973051 age=0 requests=1
+[1200973239] gesture: dispatch accepted=true strokes=1
+[1200973316] event: type=32 window=27438 changes=0
+[1200973317] identity27438: requested window=27438 type=1 outer=0,0,1147,1080
+[1200973317] identity27438: started window=27438 at=1200973317
+[1200973317] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/8///Rect(1281, 28 - 1900, 123)/SkRegion((1281,28,1900,123));211/3/7//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/6///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/5///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/4///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));210/7/3///Rect(440, 84 - 707, 154)/SkRegion((440,84,707,154));27438/1/2///Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));215/7/1///Rect(1621, 84 - 1888, 154)/SkRegion((1621,84,1888,154));27439/1/0/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200973317] window27434: id=27434 type=4 layer=8 pkg= title= outer=Rect(1281, 28 - 1900, 123) region=SkRegion((1281,28,1900,123))
+[1200973317] window211: id=211 type=3 layer=7 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200973317] window8827: id=8827 type=3 layer=6 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200973317] window217: id=217 type=3 layer=5 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200973317] window27441: id=27441 type=5 layer=4 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200973317] window210: id=210 type=7 layer=3 pkg= title= outer=Rect(440, 84 - 707, 154) region=SkRegion((440,84,707,154))
+[1200973317] window27438: id=27438 type=1 layer=2 pkg= title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200973317] window215: id=215 type=7 layer=1 pkg= title= outer=Rect(1621, 84 - 1888, 154) region=SkRegion((1621,84,1888,154))
+[1200973317] window27439: id=27439 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200973317] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200973317] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=4 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200973317] slot1: selected=27438 pkg=com.nhnent.SKQUEST candidate=false visible=false running=true bounds=missing
+[1200973317] action1: status=선택한 게임 창 대기 · 자동 입력 보류
+[1200973318] root27438: completed window=27438 ms=1 accepted=true result=com.nhnent.SKQUEST root=Rect(0, 0 - 1147, 1080) manual=true
+[1200973322] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/8///Rect(1281, 28 - 1900, 123)/SkRegion((1281,28,1900,123));211/3/7//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/6///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/5///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/4///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));210/7/3///Rect(440, 84 - 707, 154)/SkRegion((440,84,707,154));27438/1/2/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));215/7/1///Rect(1621, 84 - 1888, 154)/SkRegion((1621,84,1888,154));27439/1/0/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200973322] window27434: id=27434 type=4 layer=8 pkg= title= outer=Rect(1281, 28 - 1900, 123) region=SkRegion((1281,28,1900,123))
+[1200973322] window211: id=211 type=3 layer=7 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200973322] window8827: id=8827 type=3 layer=6 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200973322] window217: id=217 type=3 layer=5 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200973322] window27441: id=27441 type=5 layer=4 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200973322] window210: id=210 type=7 layer=3 pkg= title= outer=Rect(440, 84 - 707, 154) region=SkRegion((440,84,707,154))
+[1200973322] window27438: id=27438 type=1 layer=2 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200973322] window215: id=215 type=7 layer=1 pkg= title= outer=Rect(1621, 84 - 1888, 154) region=SkRegion((1621,84,1888,154))
+[1200973322] window27439: id=27439 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200973322] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200973322] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=4 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200973322] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200973322] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=4 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200973322] slot1: selected=27438 pkg=com.nhnent.SKQUEST candidate=true visible=true running=true bounds=104,84,1147,1080
+[1200973322] action1: status=게임 화면 확인 중
+[1200973331] event: type=4194304 window=27439 changes=16
+[1200973360] broker: source=2 slot=2 completed reason=completed
+[1200973762] capture: screenshot=2340x1080 capturedAt=1200973751 age=0 requests=1
+[1200973895] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200973895] action1: status=현재 화면 확인 중 · 자동 재시도
+[1200973900] frame1: window=27438 pkg=com.nhnent.SKQUEST generation=47 token=4 current=true application=Rect(104, 84 - 1147, 1080) content=Rect(104, 289 - 1147, 875) controls=Rect(0, 0 - 0, 0) capturedAt=1200973751 age=144 screen=UNKNOWN itemType= products=0 rawFarm=UNKNOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=true
+[1200974829] capture: screenshot=2340x1080 capturedAt=1200974815 age=1 requests=1
+[1200974964] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200975179] capture: screenshot=2340x1080 capturedAt=1200975168 age=0 requests=1
+[1200975273] action2: screen=TOWN kind=SWIPE target=town_scroll x=384.0 y=177.5 x2=130.56 y2=177.5 farmOffsetX=0.0 message=포포 탐색 · 마을 오른쪽 확인
+[1200975273] action2: status=포포 탐색 · 마을 오른쪽 확인
+[1200975274] broker: source=3 slot=2 queued repeat=false duration=1200 strokes=1 generation=48
+[1200975275] frame2: window=27439 pkg=com.nhnent.SKQUEST generation=48 token=4 current=true application=Rect(1170, 84 - 2205, 1080) content=Rect(1170, 291 - 2205, 873) controls=Rect(0, 0 - 0, 0) capturedAt=1200975168 age=105 screen=TOWN itemType= products=0 rawFarm=TOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=true
+[1200975283] gesture: dispatch accepted=true strokes=1
+[1200975283] broker: source=3 slot=2 accepted batch=7
+[1200975404] event: type=4194304 window=27438 changes=16
+[1200975405] event: type=32 window=27439 changes=0
+[1200975406] identity27439: requested window=27439 type=1 outer=1170,0,2340,1080
+[1200975406] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/8///Rect(1281, 28 - 1900, 123)/SkRegion((1281,28,1900,123));211/3/7//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/6///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/5///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/4///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));215/7/3///Rect(1621, 84 - 1888, 154)/SkRegion((1621,84,1888,154));27439/1/2///Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));210/7/1///Rect(440, 84 - 707, 154)/SkRegion((440,84,707,154));27438/1/0/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080
+[1200975406] window27434: id=27434 type=4 layer=8 pkg= title= outer=Rect(1281, 28 - 1900, 123) region=SkRegion((1281,28,1900,123))
+[1200975406] identity27439: started window=27439 at=1200975406
+[1200975406] window211: id=211 type=3 layer=7 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200975406] window8827: id=8827 type=3 layer=6 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200975406] window217: id=217 type=3 layer=5 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200975406] window27441: id=27441 type=5 layer=4 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200975406] window215: id=215 type=7 layer=3 pkg= title= outer=Rect(1621, 84 - 1888, 154) region=SkRegion((1621,84,1888,154))
+[1200975406] window27439: id=27439 type=1 layer=2 pkg= title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200975406] window210: id=210 type=7 layer=1 pkg= title= outer=Rect(440, 84 - 707, 154) region=SkRegion((440,84,707,154))
+[1200975406] window27438: id=27438 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200975406] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200975406] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=4 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200975406] metadata: published=false age=2 requestEpoch=119 currentEpoch=120
+[1200975407] slot2: selected=27439 pkg=com.nhnent.SKQUEST candidate=false visible=false running=true bounds=missing
+[1200975407] broker: source=3 slot=2 cancelled reason=pane-cancel
+[1200975407] action2: status=선택한 게임 창 대기 · 자동 입력 보류
+[1200975407] root27439: completed window=27439 ms=1 accepted=true result=com.nhnent.SKQUEST root=Rect(1170, 0 - 2340, 1080) manual=true
+[1200975414] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/8///Rect(1281, 28 - 1900, 123)/SkRegion((1281,28,1900,123));211/3/7//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/6///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/5///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/4///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));215/7/3///Rect(1621, 84 - 1888, 154)/SkRegion((1621,84,1888,154));27439/1/2/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));210/7/1///Rect(440, 84 - 707, 154)/SkRegion((440,84,707,154));27438/1/0/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200975414] window27434: id=27434 type=4 layer=8 pkg= title= outer=Rect(1281, 28 - 1900, 123) region=SkRegion((1281,28,1900,123))
+[1200975414] window211: id=211 type=3 layer=7 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200975414] window8827: id=8827 type=3 layer=6 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200975414] window217: id=217 type=3 layer=5 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200975414] window27441: id=27441 type=5 layer=4 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200975414] window215: id=215 type=7 layer=3 pkg= title= outer=Rect(1621, 84 - 1888, 154) region=SkRegion((1621,84,1888,154))
+[1200975414] window27439: id=27439 type=1 layer=2 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200975414] window210: id=210 type=7 layer=1 pkg= title= outer=Rect(440, 84 - 707, 154) region=SkRegion((440,84,707,154))
+[1200975414] window27438: id=27438 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200975414] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200975414] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=4 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200975414] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200975414] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=4 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200975414] slot2: selected=27439 pkg=com.nhnent.SKQUEST candidate=true visible=true running=true bounds=1170,84,2205,1080
+[1200975414] action2: status=게임 화면 확인 중
+[1200975536] capture: screenshot=2340x1080 capturedAt=1200975521 age=1 requests=1
+[1200975630] action2: screen=TOWN kind=SWIPE target=town_scroll x=384.0 y=177.5 x2=130.56 y2=177.5 farmOffsetX=0.0 message=포포 탐색 · 마을 오른쪽 확인
+[1200975630] action2: status=포포 탐색 · 마을 오른쪽 확인
+[1200975631] broker: source=4 slot=2 queued repeat=false duration=1200 strokes=1 generation=51
+[1200975647] gesture: cleanup accepted=true
+[1200975647] broker: batch=8 accepted=true cleanup=true strokes=1 sources=3/2
+[1200975660] gesture: dispatch accepted=true strokes=1
+[1200975660] broker: source=4 slot=2 accepted batch=9
+[1200975889] capture: screenshot=2340x1080 capturedAt=1200975876 age=0 requests=2
+[1200976021] gesture: dispatch accepted=true strokes=1
+[1200976023] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200976028] frame1: window=27438 pkg=com.nhnent.SKQUEST generation=47 token=4 current=true application=Rect(104, 84 - 1147, 1080) content=Rect(104, 289 - 1147, 875) controls=Rect(0, 0 - 0, 0) capturedAt=1200975876 age=147 screen=UNKNOWN itemType= products=0 rawFarm=UNKNOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=true
+[1200976383] gesture: dispatch accepted=true strokes=1
+[1200976591] capture: screenshot=2340x1080 capturedAt=1200976578 age=0 requests=1
+[1200976746] gesture: dispatch accepted=true strokes=1
+[1200976782] event: type=4194304 window=27439 changes=16
+[1200976783] windows: snapshot panel=27434 overlay=Rect(1278, 25 - 1903, 126) clear=[] windows=27434/4/7///Rect(1281, 28 - 1900, 123)/SkRegion((1281,28,1900,123));211/3/6//내비게이션 바/Rect(2205, 0 - 2340, 1080)/SkRegion((2205,0,2340,1080));8827/3/5///Rect(0, 84 - 47, 285)/SkRegion((0,84,47,285));217/3/4///Rect(0, 0 - 2205, 84)/SkRegion((0,0,2205,84));27441/5/3///Rect(1116, 402 - 1200, 678)/SkRegion((1116,402,1200,678));215/7/2///Rect(1621, 84 - 1888, 154)/SkRegion((1621,84,1888,154));27439/1/1/com.nhnent.SKQUEST//Rect(1170, 0 - 2340, 1080)/SkRegion((1170,0,2340,1080));27438/1/0/com.nhnent.SKQUEST//Rect(0, 0 - 1147, 1080)/SkRegion((0,0,1147,1080));panel=27434/Rect(1278, 25 - 1903, 126) clear=[] game=27438/com.nhnent.SKQUEST/104,84,1147,1080 game=27439/com.nhnent.SKQUEST/1170,84,2205,1080
+[1200976783] window27434: id=27434 type=4 layer=7 pkg= title= outer=Rect(1281, 28 - 1900, 123) region=SkRegion((1281,28,1900,123))
+[1200976783] window211: id=211 type=3 layer=6 pkg= title=내비게이션 바 outer=Rect(2205, 0 - 2340, 1080) region=SkRegion((2205,0,2340,1080))
+[1200976783] window8827: id=8827 type=3 layer=5 pkg= title= outer=Rect(0, 84 - 47, 285) region=SkRegion((0,84,47,285))
+[1200976783] window217: id=217 type=3 layer=4 pkg= title= outer=Rect(0, 0 - 2205, 84) region=SkRegion((0,0,2205,84))
+[1200976783] window27441: id=27441 type=5 layer=3 pkg= title= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678))
+[1200976783] window215: id=215 type=7 layer=2 pkg= title= outer=Rect(1621, 84 - 1888, 154) region=SkRegion((1621,84,1888,154))
+[1200976783] window27439: id=27439 type=1 layer=1 pkg=com.nhnent.SKQUEST title= outer=Rect(1170, 0 - 2340, 1080) region=SkRegion((1170,0,2340,1080))
+[1200976783] window27438: id=27438 type=1 layer=0 pkg=com.nhnent.SKQUEST title= outer=Rect(0, 0 - 1147, 1080) region=SkRegion((0,0,1147,1080))
+[1200976783] candidate27438: id=27438 pkg=com.nhnent.SKQUEST application=104,84,1147,1080 content=Rect(104, 289 - 1147, 875) clear=false visible=true mask=SkRegion((1116,402,1147,678))
+[1200976783] eligibility27438: game=27438 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200976783] candidate27439: id=27439 pkg=com.nhnent.SKQUEST application=1170,84,2205,1080 content=Rect(1170, 291 - 2205, 873) clear=false visible=true mask=SkRegion((1170,402,1200,678))
+[1200976783] eligibility27439: game=27439 clear=false blockers=id=27441 type=5 layer=3 pkg= outer=Rect(1116, 402 - 1200, 678) region=SkRegion((1116,402,1200,678));
+[1200976867] broker: source=4 slot=2 completed reason=completed
+[1200977296] capture: screenshot=2340x1080 capturedAt=1200977283 age=0 requests=1
+[1200977431] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200978700] capture: screenshot=2340x1080 capturedAt=1200978688 age=0 requests=2
+[1200978799] action2: screen=TOWN kind=SWIPE target=town_scroll x=384.0 y=177.5 x2=130.56 y2=177.5 farmOffsetX=0.0 message=포포 탐색 · 마을 오른쪽 확인
+[1200978799] broker: source=5 slot=2 queued repeat=false duration=1200 strokes=1 generation=51
+[1200978801] frame2: window=27439 pkg=com.nhnent.SKQUEST generation=51 token=4 current=true application=Rect(1170, 84 - 2205, 1080) content=Rect(1170, 291 - 2205, 873) controls=Rect(0, 0 - 0, 0) capturedAt=1200978688 age=110 screen=TOWN itemType= products=0 rawFarm=TOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=true
+[1200978814] gesture: dispatch accepted=true strokes=1
+[1200978814] broker: source=5 slot=2 accepted batch=13
+[1200978834] action1: screen=UNKNOWN kind=NONE target= x=0.0 y=0.0 x2=0.0 y2=0.0 farmOffsetX=0.0 message=현재 화면 확인 중 · 자동 재시도
+[1200978837] frame1: window=27438 pkg=com.nhnent.SKQUEST generation=47 token=4 current=true application=Rect(104, 84 - 1147, 1080) content=Rect(104, 289 - 1147, 875) controls=Rect(0, 0 - 0, 0) capturedAt=1200978688 age=146 screen=UNKNOWN itemType= products=0 rawFarm=UNKNOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=true
+
+Frames
+slot-1 1170x540: window=27438 pkg=com.nhnent.SKQUEST generation=47 token=4 current=true application=Rect(104, 84 - 1147, 1080) content=Rect(104, 289 - 1147, 875) controls=Rect(0, 0 - 0, 0) capturedAt=1200978688 age=146 screen=UNKNOWN itemType= products=0 rawFarm=UNKNOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=true
+slot-2 1170x540: window=27439 pkg=com.nhnent.SKQUEST generation=51 token=4 current=true application=Rect(1170, 84 - 2205, 1080) content=Rect(1170, 291 - 2205, 873) controls=Rect(0, 0 - 0, 0) capturedAt=1200978688 age=110 screen=TOWN itemType= products=0 rawFarm=TOWN farmOffsetX=0.0 duelEnabled=true duelActive=false duelScreen=UNKNOWN duelConfidence=0.0 duelTickets=UNKNOWN quizPresent=false quizCurrent=true

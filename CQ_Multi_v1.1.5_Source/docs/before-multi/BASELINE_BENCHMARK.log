@@ -1,0 +1,4 @@
+SYNTHETIC matcher fixtures: 15/24 ranked correctly; accepted=12 accepted_correct=12; median_ms=91.019372 max_ms=302.306114
+Exception in thread "main" java.lang.AssertionError: synthetic transformed/color fixture regression: 15/24
+	at kr.cq.common.quiz.QuizImprovementTest.check(QuizImprovementTest.java:61)
+	at kr.cq.common.quiz.QuizImprovementTest.main(QuizImprovementTest.java:85)

@@ -1,0 +1,170 @@
+[
+  {
+    "file": "boost_label.png",
+    "sha256": "89dde15a73dea7973bfb3818443fed447b5fc831255f3dd7d7db7dec23d4acac"
+  },
+  {
+    "file": "boost_on.png",
+    "sha256": "0036c2d6b9f2994e161a23fc5d72b3641f1ff9fde5cb4c4e1b92430712f151b2"
+  },
+  {
+    "file": "buy_key_icon.png",
+    "sha256": "02f6f99c2002aebf650c71eb06ba6615aeb0c155a5716895fa911a6bce245937"
+  },
+  {
+    "file": "buy_key_word.png",
+    "sha256": "47eff483a9df2094c6ac5e97ac76db52d33eb0f41411b747630b393fa756f2c5"
+  },
+  {
+    "file": "buy_ticket_icon.png",
+    "sha256": "469fe6f25c9a02a932271548a844864c6e9e0d46647aa640e5d8db9f39fa4f44"
+  },
+  {
+    "file": "buy_ticket_word.png",
+    "sha256": "9a585fdb1256deec8ab639d1f3f2b0f4f135e0be08bd992438d554bb8ceae1ac"
+  },
+  {
+    "file": "buy_title.png",
+    "sha256": "1cedd3d2b57ccccce6587e27b5f62ad4583b6ec0cf0fb27eeed9169ec8cf83ae"
+  },
+  {
+    "file": "catalog.txt",
+    "sha256": "cc7b44eed3dd038ad13fc95addec5022659f0b5fd0cbed504eedab189e3d223a"
+  },
+  {
+    "file": "challenge_city.png",
+    "sha256": "19ffc8abea767b7081c86cabee1009e79cc11fffef67c0b236d3979718475d4f"
+  },
+  {
+    "file": "challenge_east.png",
+    "sha256": "d22f6304e18cff48e042969a9a1ddbf358feab87c48661e30bd0824048dc194a"
+  },
+  {
+    "file": "challenge_footer.png",
+    "sha256": "657456fe807d61fd739bbec72131dfcfb28b9ef36b5139794c5d7438fee61b97"
+  },
+  {
+    "file": "challenge_title.png",
+    "sha256": "cbfc0938f7f35afb02011d5925d4e2bc1618122f792be4ab370fb693ed8791a2"
+  },
+  {
+    "file": "close.png",
+    "sha256": "cc0d5e542bbf59ac8cb026371f414a12e4333056cba52e054c27930f568742e0"
+  },
+  {
+    "file": "delegate_start.png",
+    "sha256": "49545b351d6f613479254b4b2086b52942fb675907a918786256a097067e2d8a"
+  },
+  {
+    "file": "delegate_title.png",
+    "sha256": "2bc46011064001732abf4884273e11f609ec2c5d2593f8300ba01782537d150b"
+  },
+  {
+    "file": "judgement_card.png",
+    "sha256": "166e40409651bc77777e0d2398e4f75cfd1dc93adc3df536b3192d63fcf0d3dd"
+  },
+  {
+    "file": "key_icon.png",
+    "sha256": "d7dc7bce32cc8a5617d7f4ef6e4fac08293c724f1c789f2632e4e1c19dd5d7ab"
+  },
+  {
+    "file": "key_word.png",
+    "sha256": "16cd43f5913ba30593462618b34e83470f57621400ad022641293c7833cc9b59"
+  },
+  {
+    "file": "merchant_label.png",
+    "sha256": "e8b2f410056a279e55c4aa243e608050a0bba840c2f2ed4ed52f8e532a4176c3"
+  },
+  {
+    "file": "prepare.png",
+    "sha256": "446bb91748477ab819e8a923e415c8789708c59507cb45441ad15ea9626408aa"
+  },
+  {
+    "file": "prepare_on.png",
+    "sha256": "eec52634bb57e70ddaf72dde65b21fac38076b568d4f919512d56e6a7ee39625"
+  },
+  {
+    "file": "result_confirm.png",
+    "sha256": "dacb6184eb218be69171f097937e04b63091e7ed709f7f406317e8e38bb81ff7"
+  },
+  {
+    "file": "result_title.png",
+    "sha256": "e8fecca12bcb2e99d2293208ad398fab2260b23568c6d37cb4c468f6f15eaa83"
+  },
+  {
+    "file": "shop_title.png",
+    "sha256": "489d7460a2a4a6567d3ddd8414bd8fb116e1f691a233539b072ba610da6e24de"
+  },
+  {
+    "file": "shop_title_tail.png",
+    "sha256": "b810cec6a321dfea23385f39c17d810b449b0504e2d9290c78bf040c8bb31966"
+  },
+  {
+    "file": "stage1_name.png",
+    "sha256": "969327a59163f4c9cc34ae78700e1aeb4fb261a6920b6e52e3e12a06f630ec46"
+  },
+  {
+    "file": "stage2_name.png",
+    "sha256": "3d8297a98c85f4bbf69e775cf2b03f72090beec7ff50f6e854fddd5f67bbf8ae"
+  },
+  {
+    "file": "stage3_name.png",
+    "sha256": "e88bdfe611a4ea1444b037d541a94d52eaf219d3b8845c28875b67c63405ada0"
+  },
+  {
+    "file": "stage_boss_info.png",
+    "sha256": "afaf361b4783ed7e2ab5995e795a5be570ceef104557d6466b86aaf0dcdaabeb"
+  },
+  {
+    "file": "stage_clear.png",
+    "sha256": "13cec5ed3d5ef2ff61da2b3e7cc1427e65dc33946ed0506533d7af2489c5767d"
+  },
+  {
+    "file": "stage_popo.png",
+    "sha256": "f8110855c7a29d9e56e0bd8b53d1f4d194f6bbff6c40bfc6f5785bd49678c4b5"
+  },
+  {
+    "file": "stage_title.png",
+    "sha256": "4ebd647183943f6a5079b99bf57df3b07af86511e7fcc97a902163f6a97ef02e"
+  },
+  {
+    "file": "stopped.png",
+    "sha256": "ef7f93d6ca7399a8f57a7b9dfbbde87ad31640e655162a90bd957ae7e6006d10"
+  },
+  {
+    "file": "team_delegate.png",
+    "sha256": "2fc29ee639cb141fe44add6b2e7d20f0c1f01222062fd46ac0ac359f464b4c9e"
+  },
+  {
+    "file": "ticket_icon.png",
+    "sha256": "82778ec4d30a8c478258eb03875d69d3ca86282583a516926b1a583b44d55fe9"
+  },
+  {
+    "file": "ticket_word.png",
+    "sha256": "670b3e44284e59586272881f424bdd799210ec2b654426af248003940856fb47"
+  },
+  {
+    "file": "town_left_roof.png",
+    "sha256": "1acb10d5686f9107d2dba69c97e58fedbe7f45d6e2719d16b16ae1c9aabb8958"
+  },
+  {
+    "file": "town_popo_face.png",
+    "sha256": "6c4178a6fb4dbe449a024abdaeabebe2cc9f1d067226fd141da952f2b7d4a370"
+  },
+  {
+    "file": "town_popo_pack.png",
+    "sha256": "b91a5566bfa0a41d94a0751e30c973d383645e1a481b3b8af94dbbcb466103d1"
+  },
+  {
+    "file": "town_return.png",
+    "sha256": "16b23120480f245bdcb8e862e5eaaf28cecf1eb4aa47f134c000e84c6f211150"
+  },
+  {
+    "file": "town_right_trophy.png",
+    "sha256": "27d5e610d354dd3a6bf9e503d6894ad73b620f1dc29e3cae725d59d99787f220"
+  },
+  {
+    "file": "town_start.png",
+    "sha256": "6ca6476a31bb157daa2937ec329d8d6211894eee320100b6ec8932c16abaca91"
+  }
+]

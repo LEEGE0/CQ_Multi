@@ -1,0 +1,27 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS AOSP stationary90ms tap: exact DOWN-to-UP duration despite immediate first callback
+PASS AOSP stationary1200ms hold: idle slices keep the accepted contact without empty dispatch
+PASS unequal stationary peers: independent actual UP times and accepted IDs
+PASS late peer after virtual waits: physical overlap, held1200ms and peer90ms
+PASS STOP inside virtual hold: immediate owner cancellation and independent peer UP
+PASS callback timing: early, declared-duration, late, and duplicate results remain bounded
+PASS virtual wait telemetry: accepted shared batches describe only physical dispatches
+PASS MultiRuntimeTest 117 checks
+PASS BrokerDiagnosticsTest 4 scenarios
+PASS production broker: 16 continuously backlogged pairs per pane, 16 shared batches, 32 independent accepted/completed sources
+PASS production broker: peer stop during merged town/A-B preserves the full 1200ms swipe and cancels only peer
+PASS staggered live A/B clocks (10ms): 8 shared physical batches, pane completions=7/7
+PASS staggered live A/B clocks (60ms): 8 shared physical batches, pane completions=7/7
+PASS staggered live A/B clocks (100ms): 8 shared physical batches, pane completions=7/7
+PASS late farm drag: full 1200ms continuation with live combat in every chunk
+PASS shared peer stop: stopped source cancels once, other live clock continues
+PASS pane restart at Android stroke cap: release reservation preserves the peer
+PASS staggered nonrepeat taps: 6 simultaneous physical batches of 19 in1000ms, accepted=7/6
+PASS short tap/long press/swipe overlap: original paths, durations, and contact counts preserved
+PASS nonrepeat peer STOP: isolated cancellation, full peer swipe, all contacts released
+PASS delayed source: no empty physical dispatch or unbounded scheduling loop
+PASS unequal source timing: short peer cannot advance a delayed contact early
+PASS contact-free tail: peer STOP, duplicate results, and watchdog remain isolated

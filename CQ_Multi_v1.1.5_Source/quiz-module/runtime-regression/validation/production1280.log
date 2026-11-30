@@ -1,0 +1,117 @@
+Note: /workspace/scratch/e8478b897470/quiz-runtime-update/app/quiz-module/quiz-core/src/main/java/kr/cq/common/quiz/QuizVision.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+original-synthetic box=[280, 260, 300, 300] centers=[300.0, 340.0, 380.0, 420.0] scores=[0.41986720311311004, 0.9999999999999999, 0.4530858461372292, 0.36689115177591647] consistent=true calls=26 max_slice_ms=7.657721 total_slice_ms=132.995011 baseline_unbounded_ms=189.388972 create_ms=1.747685
+4601.jpg box=[265, 269, 318, 337] centers=[279.0, 313.0, 347.0, 382.0] scores=[0.26388726439502086, 0.6559336790645304, 0.4169132081627963, 0.25992010251238323] consistent=true calls=27 max_slice_ms=12.094212 total_slice_ms=140.262037 baseline_unbounded_ms=131.313541 create_ms=1.400358
+aura-2.jpeg box=[274, 261, 318, 334] centers=[201.0, 234.0, 270.0, 301.0] scores=[0.6602600269492895, 0.3147183502563777, 0.23711887801881462, 0.3343751808686498] consistent=true calls=23 max_slice_ms=6.311103 total_slice_ms=113.611294 baseline_unbounded_ms=101.271336 create_ms=0.479062
+4588.jpg box=[272, 273, 319, 335] centers=[296.0, 328.0, 362.0, 410.0] scores=[0.7590666993100006, 0.44130950761054355, 0.39898825890763456, 0.24425745733476567] consistent=true calls=19 max_slice_ms=7.177092 total_slice_ms=97.695695 baseline_unbounded_ms=101.375077 create_ms=0.99864
+ResumableMatcherRegression: 101 checks passed
+QuizQueuedIdentityTest: 13 checks passed
+QuizElapsedHostTest: fresh=5 stale=0 correctanswer=3
+QuizWorkerSessionTest: 23 checks passed
+QuizResumableVisionTest: 14 checks passed
+001.png age_ms=43 rank=0 reason=위 용사 4명 분리 중
+002.png age_ms=19 rank=0 reason=위 용사 4명 분리 중
+003.png age_ms=9 rank=0 reason=위 용사 4명 분리 중
+004.png age_ms=180 rank=0 reason=용사 색상 재확인 중
+005.png age_ms=142 rank=3 reason=후보 3등
+006.png age_ms=4 rank=0 reason=위 용사 4명 분리 중
+007.png age_ms=7 rank=0 reason=위 용사 4명 분리 중
+008.png age_ms=9 rank=0 reason=위 용사 4명 분리 중
+009.png age_ms=4 rank=0 reason=위 용사 4명 분리 중
+010.png age_ms=3 rank=0 reason=위 용사 4명 분리 중
+011.png age_ms=138 rank=0 reason=용사 비교 중
+012.png age_ms=3 rank=0 reason=위 용사 4명 분리 중
+013.png age_ms=3 rank=0 reason=위 용사 4명 분리 중
+014.png age_ms=109 rank=3 reason=후보 3등
+015.png age_ms=13 rank=3 reason=후보 3등
+016.png age_ms=3 rank=3 reason=후보 3등
+017.png age_ms=4 rank=3 reason=후보 3등
+018.png age_ms=3 rank=3 reason=후보 3등
+019.png age_ms=5 rank=0 reason=위 용사 순서 재확인 중
+020.png age_ms=2 rank=0 reason=위 용사 순서 재확인 중
+021.png age_ms=4 rank=0 reason=아래 용사 움직임 재확인 중
+022.png age_ms=4 rank=0 reason=위 용사 순서 재확인 중
+023.png age_ms=5 rank=0 reason=위 용사 순서 재확인 중
+024.png age_ms=2 rank=0 reason=위 용사 순서 재확인 중
+025.png age_ms=6 rank=0 reason=위 용사 순서 재확인 중
+026.png age_ms=2 rank=0 reason=위 용사 순서 재확인 중
+027.png age_ms=4 rank=0 reason=위 용사 순서 재확인 중
+028.png age_ms=2 rank=0 reason=아래 용사 움직임 재확인 중
+029.png age_ms=3 rank=0 reason=위 용사 순서 재확인 중
+030.png age_ms=4 rank=3 reason=후보 3등
+031.png age_ms=3 rank=3 reason=후보 3등
+032.png age_ms=5 rank=3 reason=후보 3등
+033.png age_ms=7 rank=3 reason=후보 3등
+034.png age_ms=2 rank=3 reason=후보 3등
+035.png age_ms=3 rank=3 reason=후보 3등
+036.png age_ms=2 rank=0 reason=아래 용사 움직임 재확인 중
+037.png age_ms=3 rank=3 reason=후보 3등
+038.png age_ms=2 rank=3 reason=후보 3등
+039.png age_ms=7 rank=3 reason=후보 3등
+040.png age_ms=3 rank=3 reason=후보 3등
+041.png age_ms=2 rank=3 reason=후보 3등
+042.png age_ms=3 rank=3 reason=후보 3등
+043.png age_ms=2 rank=0 reason=아래 용사 움직임 재확인 중
+044.png age_ms=2 rank=3 reason=후보 3등
+045.png age_ms=2 rank=3 reason=후보 3등
+046.png age_ms=5 rank=3 reason=후보 3등
+047.png age_ms=2 rank=3 reason=후보 3등
+048.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+049.png age_ms=91 rank=0 reason=용사 비교 중
+050.png age_ms=78 rank=0 reason=용사 비교 중
+051.png age_ms=95 rank=0 reason=용사 비교 중
+052.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+053.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+054.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+055.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+056.png age_ms=90 rank=0 reason=용사 비교 중
+057.png age_ms=100 rank=3 reason=후보 3등
+058.png age_ms=3 rank=0 reason=위 용사 4명 분리 중
+059.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+060.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+061.png age_ms=3 rank=0 reason=위 용사 4명 분리 중
+062.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+063.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+064.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+065.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+066.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+067.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+068.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+069.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+070.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+071.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+072.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+073.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+074.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+075.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+076.png age_ms=77 rank=3 reason=후보 3등
+077.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+078.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+079.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+080.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+081.png age_ms=84 rank=0 reason=용사 비교 중
+082.png age_ms=92 rank=0 reason=용사 비교 중
+083.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+084.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+085.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+086.png age_ms=5 rank=0 reason=위 용사 4명 분리 중
+087.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+088.png age_ms=3 rank=0 reason=위 용사 4명 분리 중
+089.png age_ms=81 rank=0 reason=용사 비교 중
+090.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+091.png age_ms=3 rank=0 reason=위 용사 4명 분리 중
+092.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+093.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+094.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+095.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+096.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+097.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+098.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+099.png age_ms=79 rank=3 reason=후보 3등
+100.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+101.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+102.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+103.png age_ms=0 rank=0 reason=퀴즈 성공 · 확인
+104.png age_ms=0 rank=0 reason=퀴즈 성공 · 확인
+105.png age_ms=0 rank=0 reason=퀴즈 성공 · 확인
+QuizVideoRuntimeTest: 30 checks passed

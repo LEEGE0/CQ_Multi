@@ -1,0 +1,13 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+bilinear recorded left=UNKNOWN town_start=0.75687635 right=TOWN town_start=0.94769883 retained reprojection=UNKNOWN town_start=0.8752859 at 619,312
+nearest recorded left=UNKNOWN town_start=0.7589325 right=TOWN town_start=0.9218273 retained reprojection=UNKNOWN town_start=0.847903 at 619,312
+1310 bilinear recorded left=UNKNOWN town_start=0.75691724 retained reprojection=TOWN town_start=0.89690906 at 619,312; offline retained pixels only, not fresh capture/device proof
+1310 nearest recorded left=UNKNOWN town_start=0.7522603 retained reprojection=UNKNOWN town_start=0.8699755 at 619,312; offline retained pixels only, not fresh capture/device proof
+PASS LeftDiagnosticTest 76 checks; actual original core and retained user pixels

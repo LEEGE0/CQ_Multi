@@ -1,0 +1,22 @@
+{
+  "origin": "Exact user-supplied CQ Multi 1.0.8 Build 20261029-L2 canonical shop recognition inputs recorded Thu Oct29 13:32:59 GMT+09:00 2026 on Samsung SM-S948N SDK37. Real retained screenshots; host replay is not device performance proof.",
+  "files": {
+    "slot-1.png": "2f9408ac1c98487c2292e0e627abb748a01ff6b7e99dc25771700361d61d9e07",
+    "slot-2.png": "d4f2f8ff933877e9ded98865d3da767f14c73b064cffd3d8ef640e06e69b79c9",
+    "afterbuy-slot-1.png": "eeec89f936495f2657a8b8962e78cbced7d38e66efb4fed78c57e9930c4de96b",
+    "afterbuy-slot-2.png": "7e14db93756f821bd6f3685d549dd5f31f6dcf831f21168d3ae65a4d03ca89bb",
+    "ShopItemMatcher-S1.java.txt": "e66af91ac847f3bf988149ad60fd61fc274da41f14c777fca716ea91406ed17e"
+  },
+  "report_sha256": "5a8a5858339a5f9a95cc3ad7626978d8a9076280eae1af617d37b9b9ac41a2d7",
+  "canonical_dimensions": [
+    1170,
+    540
+  ],
+  "farm_dimensions": [
+    768,
+    355
+  ],
+  "original_core_jar_sha256": "4825417b920666c2908019a44318b54ff4f6253fdcaa495888ddf3793a7c69a7",
+  "afterbuy_origin": "Exact user-supplied Build20261029-S1 canonical shop frames after purchases; latest retained frame ages left1926ms/right110ms; host mutations of real first-card ROI explicitly simulate changing animation, not a recorded video sequence.",
+  "afterbuy_report_sha256": "165789dc89fb5aefb104272840da798dacb100946ae82c734bdd81510e37cc0d"
+}

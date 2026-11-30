@@ -1,0 +1,14 @@
+[
+  {
+    "version": "baseline-1.1.2",
+    "exit_code": 0,
+    "seconds": 29.87,
+    "log": "shop-cache-isolated-baseline-1.1.2.log"
+  },
+  {
+    "version": "current-1.1.3",
+    "exit_code": 0,
+    "seconds": 27.68,
+    "log": "shop-cache-isolated-current-1.1.3.log"
+  }
+]

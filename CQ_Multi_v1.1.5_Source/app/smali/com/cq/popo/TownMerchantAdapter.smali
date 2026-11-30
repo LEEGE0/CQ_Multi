@@ -1,0 +1,2090 @@
+.class public final Lcom/cq/popo/TownMerchantAdapter;
+.super Ljava/lang/Object;
+.source "TownMerchantAdapter.java"
+
+
+# static fields
+.field private static final DIGIT_SLOTS:[[F
+
+
+# instance fields
+.field private final townProbe:Lcom/cq/popo/core/Recognizer;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    .line 12
+    const/4 v0, 0x2
+
+    new-array v1, v0, [F
+
+    fill-array-data v1, :array_0
+
+    new-array v2, v0, [F
+
+    fill-array-data v2, :array_1
+
+    new-array v3, v0, [F
+
+    fill-array-data v3, :array_2
+
+    new-array v0, v0, [F
+
+    fill-array-data v0, :array_3
+
+    filled-new-array {v1, v2, v3, v0}, [[F
+
+    move-result-object v0
+
+    sput-object v0, Lcom/cq/popo/TownMerchantAdapter;->DIGIT_SLOTS:[[F
+
+    return-void
+
+    :array_0
+    .array-data 4
+        0x3e2e147b    # 0.17f
+        0x3e8a3d71    # 0.27f
+    .end array-data
+
+    :array_1
+    .array-data 4
+        0x3e8f5c29    # 0.28f
+        0x3edc28f6    # 0.43f
+    .end array-data
+
+    :array_2
+    .array-data 4
+        0x3f000000    # 0.5f
+        0x3f23d70a    # 0.64f
+    .end array-data
+
+    :array_3
+    .array-data 4
+        0x3f2b851f    # 0.67f
+        0x3f51eb85    # 0.82f
+    .end array-data
+.end method
+
+.method public constructor <init>(Ljava/util/Map;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Lcom/cq/popo/core/RgbImage;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 14
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 15
+    new-instance v0, Lcom/cq/popo/core/Recognizer;
+
+    new-instance v1, Ljava/util/HashMap;
+
+    invoke-direct {v1, p1}, Ljava/util/HashMap;-><init>(Ljava/util/Map;)V
+
+    invoke-direct {v0, v1}, Lcom/cq/popo/core/Recognizer;-><init>(Ljava/util/Map;)V
+
+    iput-object v0, p0, Lcom/cq/popo/TownMerchantAdapter;->townProbe:Lcom/cq/popo/core/Recognizer;
+
+    .line 16
+    return-void
+.end method
+
+.method private static blackMargins(Lcom/cq/popo/core/RgbImage;I)Z
+    .locals 10
+
+    .line 58
+    nop
+
+    .line 59
+    const/4 v0, 0x0
+
+    move v1, v0
+
+    move v2, v1
+
+    move v3, v2
+
+    :goto_0
+    iget v4, p0, Lcom/cq/popo/core/RgbImage;->height:I
+
+    const/4 v5, 0x1
+
+    if-ge v1, v4, :cond_2
+
+    const/4 v4, 0x2
+
+    div-int/lit8 v6, p1, 0x2
+
+    iget v7, p0, Lcom/cq/popo/core/RgbImage;->width:I
+
+    sub-int/2addr v7, v5
+
+    sub-int/2addr v7, v6
+
+    filled-new-array {v6, v7}, [I
+
+    move-result-object v5
+
+    move v6, v0
+
+    :goto_1
+    if-ge v6, v4, :cond_1
+
+    aget v7, v5, v6
+
+    .line 60
+    iget-object v8, p0, Lcom/cq/popo/core/RgbImage;->pixels:[I
+
+    iget v9, p0, Lcom/cq/popo/core/RgbImage;->width:I
+
+    mul-int/2addr v9, v1
+
+    add-int/2addr v9, v7
+
+    aget v7, v8, v9
+
+    add-int/lit8 v3, v3, 0x1
+
+    .line 61
+    shr-int/lit8 v8, v7, 0x10
+
+    and-int/lit16 v8, v8, 0xff
+
+    const/16 v9, 0x12
+
+    if-ge v8, v9, :cond_0
+
+    shr-int/lit8 v8, v7, 0x8
+
+    and-int/lit16 v8, v8, 0xff
+
+    if-ge v8, v9, :cond_0
+
+    and-int/lit16 v7, v7, 0xff
+
+    if-ge v7, v9, :cond_0
+
+    add-int/lit8 v2, v2, 0x1
+
+    .line 59
+    :cond_0
+    add-int/lit8 v6, v6, 0x1
+
+    goto :goto_1
+
+    :cond_1
+    add-int/lit8 v1, v1, 0x4
+
+    goto :goto_0
+
+    .line 63
+    :cond_2
+    mul-int/lit8 v2, v2, 0xa
+
+    mul-int/lit8 v3, v3, 0x9
+
+    if-lt v2, v3, :cond_3
+
+    move v0, v5
+
+    :cond_3
+    return v0
+.end method
+
+.method private static blend(IIF)I
+    .locals 4
+
+    .line 66
+    shr-int/lit8 v0, p0, 0x10
+
+    and-int/lit16 v0, v0, 0xff
+
+    int-to-float v0, v0
+
+    const/high16 v1, 0x3f800000    # 1.0f
+
+    sub-float/2addr v1, p2
+
+    mul-float/2addr v0, v1
+
+    shr-int/lit8 v2, p1, 0x10
+
+    and-int/lit16 v2, v2, 0xff
+
+    int-to-float v2, v2
+
+    mul-float/2addr v2, p2
+
+    add-float/2addr v0, v2
+
+    invoke-static {v0}, Ljava/lang/Math;->round(F)I
+
+    move-result v0
+
+    .line 67
+    shr-int/lit8 v2, p0, 0x8
+
+    and-int/lit16 v2, v2, 0xff
+
+    int-to-float v2, v2
+
+    mul-float/2addr v2, v1
+
+    shr-int/lit8 v3, p1, 0x8
+
+    and-int/lit16 v3, v3, 0xff
+
+    int-to-float v3, v3
+
+    mul-float/2addr v3, p2
+
+    add-float/2addr v2, v3
+
+    invoke-static {v2}, Ljava/lang/Math;->round(F)I
+
+    move-result v2
+
+    .line 68
+    and-int/lit16 p0, p0, 0xff
+
+    int-to-float p0, p0
+
+    mul-float/2addr p0, v1
+
+    and-int/lit16 p1, p1, 0xff
+
+    int-to-float p1, p1
+
+    mul-float/2addr p1, p2
+
+    add-float/2addr p0, p1
+
+    invoke-static {p0}, Ljava/lang/Math;->round(F)I
+
+    move-result p0
+
+    .line 69
+    const/high16 p1, -0x1000000
+
+    shl-int/lit8 p2, v0, 0x10
+
+    or-int/2addr p1, p2
+
+    shl-int/lit8 p2, v2, 0x8
+
+    or-int/2addr p1, p2
+
+    or-int/2addr p0, p1
+
+    return p0
+.end method
+
+.method private static clockText(Lcom/cq/popo/core/RgbImage;IIII)Z
+    .locals 15
+
+    .line 104
+    invoke-static/range {p0 .. p4}, Lcom/cq/popo/TownMerchantAdapter;->colon(Lcom/cq/popo/core/RgbImage;IIII)Z
+
+    move-result v0
+
+    .line 106
+    sget-object v1, Lcom/cq/popo/TownMerchantAdapter;->DIGIT_SLOTS:[[F
+
+    const/4 v2, 0x0
+
+    aget-object v8, v1, v2
+
+    move-object v3, p0
+
+    move/from16 v4, p1
+
+    move/from16 v5, p2
+
+    move/from16 v6, p3
+
+    move/from16 v7, p4
+
+    invoke-static/range {v3 .. v8}, Lcom/cq/popo/TownMerchantAdapter;->digit(Lcom/cq/popo/core/RgbImage;IIII[F)Z
+
+    move-result v1
+
+    .line 107
+    const/4 v3, 0x1
+
+    if-nez v1, :cond_0
+
+    sget-object v1, Lcom/cq/popo/TownMerchantAdapter;->DIGIT_SLOTS:[[F
+
+    aget-object v9, v1, v2
+
+    move-object v4, p0
+
+    move/from16 v5, p1
+
+    move/from16 v6, p2
+
+    move/from16 v7, p3
+
+    move/from16 v8, p4
+
+    invoke-static/range {v4 .. v9}, Lcom/cq/popo/TownMerchantAdapter;->ink(Lcom/cq/popo/core/RgbImage;IIII[F)I
+
+    move-result v1
+
+    if-le v1, v3, :cond_0
+
+    move v0, v2
+
+    .line 108
+    :cond_0
+    move v1, v3
+
+    :goto_0
+    sget-object v4, Lcom/cq/popo/TownMerchantAdapter;->DIGIT_SLOTS:[[F
+
+    array-length v4, v4
+
+    if-ge v1, v4, :cond_2
+
+    sget-object v4, Lcom/cq/popo/TownMerchantAdapter;->DIGIT_SLOTS:[[F
+
+    aget-object v10, v4, v1
+
+    move-object v5, p0
+
+    move/from16 v6, p1
+
+    move/from16 v7, p2
+
+    move/from16 v8, p3
+
+    move/from16 v9, p4
+
+    invoke-static/range {v5 .. v10}, Lcom/cq/popo/TownMerchantAdapter;->digit(Lcom/cq/popo/core/RgbImage;IIII[F)Z
+
+    move-result v4
+
+    if-nez v4, :cond_1
+
+    move v0, v2
+
+    :cond_1
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    .line 109
+    :cond_2
+    if-eqz v0, :cond_3
+
+    return v3
+
+    .line 112
+    :cond_3
+    move/from16 v0, p3
+
+    int-to-float v1, v0
+
+    const v4, 0x3e99999a    # 0.3f
+
+    mul-float/2addr v4, v1
+
+    float-to-int v4, v4
+
+    move v10, v4
+
+    :goto_1
+    const/high16 v4, 0x3f000000    # 0.5f
+
+    mul-float/2addr v4, v1
+
+    float-to-int v4, v4
+
+    if-gt v10, v4, :cond_6
+
+    .line 113
+    move-object v4, p0
+
+    move/from16 v5, p1
+
+    move/from16 v6, p2
+
+    move/from16 v7, p3
+
+    move/from16 v8, p4
+
+    move v9, v10
+
+    invoke-static/range {v4 .. v9}, Lcom/cq/popo/TownMerchantAdapter;->colonAt(Lcom/cq/popo/core/RgbImage;IIIII)Z
+
+    move-result v4
+
+    if-nez v4, :cond_4
+
+    goto :goto_2
+
+    .line 114
+    :cond_4
+    int-to-float v4, v10
+
+    div-float v11, v4, v1
+
+    .line 115
+    const v12, 0x3e75c28f    # 0.24f
+
+    sub-float v4, v11, v12
+
+    const v13, 0x3d23d70a    # 0.04f
+
+    sub-float v5, v11, v13
+
+    const/4 v14, 0x2
+
+    new-array v9, v14, [F
+
+    aput v4, v9, v2
+
+    aput v5, v9, v3
+
+    move-object v4, p0
+
+    move/from16 v5, p1
+
+    move/from16 v6, p2
+
+    move/from16 v7, p3
+
+    move/from16 v8, p4
+
+    invoke-static/range {v4 .. v9}, Lcom/cq/popo/TownMerchantAdapter;->digit(Lcom/cq/popo/core/RgbImage;IIII[F)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_5
+
+    add-float/2addr v13, v11
+
+    add-float/2addr v12, v11
+
+    new-array v9, v14, [F
+
+    aput v13, v9, v2
+
+    aput v12, v9, v3
+
+    .line 116
+    move-object v4, p0
+
+    move/from16 v5, p1
+
+    move/from16 v6, p2
+
+    move/from16 v7, p3
+
+    move/from16 v8, p4
+
+    invoke-static/range {v4 .. v9}, Lcom/cq/popo/TownMerchantAdapter;->digit(Lcom/cq/popo/core/RgbImage;IIII[F)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_5
+
+    const v4, 0x3ee66666    # 0.45f
+
+    add-float/2addr v11, v4
+
+    new-array v9, v14, [F
+
+    aput v12, v9, v2
+
+    aput v11, v9, v3
+
+    .line 117
+    move-object v4, p0
+
+    move/from16 v5, p1
+
+    move/from16 v6, p2
+
+    move/from16 v7, p3
+
+    move/from16 v8, p4
+
+    invoke-static/range {v4 .. v9}, Lcom/cq/popo/TownMerchantAdapter;->digit(Lcom/cq/popo/core/RgbImage;IIII[F)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_5
+
+    return v3
+
+    .line 112
+    :cond_5
+    :goto_2
+    add-int/lit8 v10, v10, 0x1
+
+    goto :goto_1
+
+    .line 119
+    :cond_6
+    return v2
+.end method
+
+.method private static colon(Lcom/cq/popo/core/RgbImage;IIII)Z
+    .locals 8
+
+    .line 134
+    int-to-float v0, p3
+
+    const v1, 0x3ed70a3d    # 0.42f
+
+    mul-float/2addr v1, v0
+
+    float-to-int v1, v1
+
+    :goto_0
+    const/high16 v2, 0x3f000000    # 0.5f
+
+    mul-float/2addr v2, v0
+
+    float-to-int v2, v2
+
+    if-gt v1, v2, :cond_1
+
+    move-object v2, p0
+
+    move v3, p1
+
+    move v4, p2
+
+    move v5, p3
+
+    move v6, p4
+
+    move v7, v1
+
+    invoke-static/range {v2 .. v7}, Lcom/cq/popo/TownMerchantAdapter;->colonAt(Lcom/cq/popo/core/RgbImage;IIIII)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    .line 135
+    :cond_1
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method private static colonAt(Lcom/cq/popo/core/RgbImage;IIIII)Z
+    .locals 4
+
+    .line 138
+    int-to-float p3, p4
+
+    const/high16 p4, 0x3f000000    # 0.5f
+
+    mul-float/2addr p4, p3
+
+    invoke-static {p4}, Ljava/lang/Math;->round(F)I
+
+    move-result p4
+
+    .line 139
+    add-int v0, p1, p5
+
+    const v1, 0x3e8f5c29    # 0.28f
+
+    mul-float/2addr v1, p3
+
+    float-to-double v1, v1
+
+    invoke-static {v1, v2}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v1
+
+    double-to-int v1, v1
+
+    add-int/2addr v1, p2
+
+    add-int/2addr p4, p2
+
+    add-int/lit8 v2, p4, -0x1
+
+    invoke-static {p0, v0, v1, v2}, Lcom/cq/popo/TownMerchantAdapter;->dot(Lcom/cq/popo/core/RgbImage;III)I
+
+    move-result v1
+
+    .line 140
+    add-int/lit8 v2, p4, 0x1
+
+    const/high16 v3, 0x3f400000    # 0.75f
+
+    mul-float/2addr p3, v3
+
+    float-to-int p3, p3
+
+    add-int/2addr p2, p3
+
+    invoke-static {p0, v0, v2, p2}, Lcom/cq/popo/TownMerchantAdapter;->dot(Lcom/cq/popo/core/RgbImage;III)I
+
+    move-result p2
+
+    .line 141
+    iget-object p3, p0, Lcom/cq/popo/core/RgbImage;->pixels:[I
+
+    iget p0, p0, Lcom/cq/popo/core/RgbImage;->width:I
+
+    mul-int/2addr p4, p0
+
+    add-int/2addr p4, p1
+
+    add-int/2addr p4, p5
+
+    aget p0, p3, p4
+
+    shr-int/lit8 p0, p0, 0x8
+
+    and-int/lit16 p0, p0, 0xff
+
+    .line 142
+    add-int/lit8 p0, p0, 0x14
+
+    if-lt v1, p0, :cond_0
+
+    if-lt p2, p0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return p0
+.end method
+
+.method private static copy(Lcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Observation;
+    .locals 3
+
+    .line 156
+    new-instance v0, Lcom/cq/popo/core/Observation;
+
+    iget-object v1, p0, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
+
+    invoke-direct {v0, v1}, Lcom/cq/popo/core/Observation;-><init>(Lcom/cq/popo/core/Observation$Screen;)V
+
+    iget v1, p0, Lcom/cq/popo/core/Observation;->width:F
+
+    iput v1, v0, Lcom/cq/popo/core/Observation;->width:F
+
+    iget v1, p0, Lcom/cq/popo/core/Observation;->height:F
+
+    iput v1, v0, Lcom/cq/popo/core/Observation;->height:F
+
+    iget-object v1, p0, Lcom/cq/popo/core/Observation;->itemType:Ljava/lang/String;
+
+    iput-object v1, v0, Lcom/cq/popo/core/Observation;->itemType:Ljava/lang/String;
+
+    .line 157
+    iget-object v1, v0, Lcom/cq/popo/core/Observation;->points:Ljava/util/Map;
+
+    iget-object v2, p0, Lcom/cq/popo/core/Observation;->points:Ljava/util/Map;
+
+    invoke-interface {v1, v2}, Ljava/util/Map;->putAll(Ljava/util/Map;)V
+
+    iget-object v1, v0, Lcom/cq/popo/core/Observation;->flags:Ljava/util/Set;
+
+    iget-object v2, p0, Lcom/cq/popo/core/Observation;->flags:Ljava/util/Set;
+
+    invoke-interface {v1, v2}, Ljava/util/Set;->addAll(Ljava/util/Collection;)Z
+
+    iget-object v1, v0, Lcom/cq/popo/core/Observation;->products:Ljava/util/List;
+
+    iget-object v2, p0, Lcom/cq/popo/core/Observation;->products:Ljava/util/List;
+
+    invoke-interface {v1, v2}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
+
+    .line 158
+    iget-object v1, p0, Lcom/cq/popo/core/Observation;->railPixels:[I
+
+    iput-object v1, v0, Lcom/cq/popo/core/Observation;->railPixels:[I
+
+    iget-wide v1, p0, Lcom/cq/popo/core/Observation;->railSignature:J
+
+    iput-wide v1, v0, Lcom/cq/popo/core/Observation;->railSignature:J
+
+    iget-object v1, p0, Lcom/cq/popo/core/Observation;->quiz:Lcom/cq/popo/QuizSnapshot;
+
+    iput-object v1, v0, Lcom/cq/popo/core/Observation;->quiz:Lcom/cq/popo/QuizSnapshot;
+
+    iget-object p0, p0, Lcom/cq/popo/core/Observation;->duel:Lcom/cq/popo/DuelSnapshot;
+
+    iput-object p0, v0, Lcom/cq/popo/core/Observation;->duel:Lcom/cq/popo/DuelSnapshot;
+
+    .line 159
+    return-object v0
+.end method
+
+.method private static countdown(Lcom/cq/popo/core/RgbImage;)Lcom/cq/popo/core/Observation$Point;
+    .locals 27
+
+    .line 74
+    move-object/from16 v0, p0
+
+    iget v1, v0, Lcom/cq/popo/core/RgbImage;->width:I
+
+    iget v2, v0, Lcom/cq/popo/core/RgbImage;->height:I
+
+    .line 75
+    int-to-float v2, v2
+
+    const v3, 0x3e947ae1    # 0.29f
+
+    mul-float/2addr v3, v2
+
+    float-to-int v3, v3
+
+    const v4, 0x3f07ae14    # 0.53f
+
+    mul-float/2addr v4, v2
+
+    float-to-int v4, v4
+
+    int-to-float v5, v1
+
+    const v6, 0x3d8f5c29    # 0.07f
+
+    mul-float/2addr v6, v5
+
+    float-to-int v6, v6
+
+    const v7, 0x3f7ae148    # 0.98f
+
+    mul-float/2addr v7, v5
+
+    float-to-int v7, v7
+
+    .line 76
+    iget-object v8, v0, Lcom/cq/popo/core/RgbImage;->pixels:[I
+
+    array-length v8, v8
+
+    new-array v8, v8, [Z
+
+    iget-object v9, v0, Lcom/cq/popo/core/RgbImage;->pixels:[I
+
+    array-length v9, v9
+
+    new-array v9, v9, [I
+
+    .line 77
+    nop
+
+    .line 78
+    move v11, v3
+
+    const/4 v12, 0x0
+
+    :goto_0
+    if-ge v11, v4, :cond_11
+
+    move v13, v6
+
+    :goto_1
+    if-ge v13, v7, :cond_10
+
+    .line 79
+    mul-int v14, v11, v1
+
+    add-int/2addr v14, v13
+
+    aget-boolean v15, v8, v14
+
+    if-nez v15, :cond_f
+
+    iget-object v15, v0, Lcom/cq/popo/core/RgbImage;->pixels:[I
+
+    aget v15, v15, v14
+
+    invoke-static {v15}, Lcom/cq/popo/TownMerchantAdapter;->red(I)Z
+
+    move-result v15
+
+    if-nez v15, :cond_0
+
+    move/from16 v21, v1
+
+    move/from16 v16, v2
+
+    move/from16 v17, v3
+
+    move/from16 v18, v11
+
+    move-object/from16 v20, v12
+
+    move/from16 v19, v13
+
+    const/4 v1, 0x0
+
+    goto/16 :goto_7
+
+    .line 80
+    :cond_0
+    const/4 v15, 0x0
+
+    aput v14, v9, v15
+
+    const/4 v15, 0x1
+
+    aput-boolean v15, v8, v14
+
+    move/from16 v18, v11
+
+    move-object/from16 v20, v12
+
+    move/from16 v19, v13
+
+    move v10, v15
+
+    const/4 v14, 0x0
+
+    move/from16 v12, v18
+
+    move/from16 v11, v19
+
+    move v15, v11
+
+    move v13, v12
+
+    .line 81
+    :goto_2
+    if-ge v14, v10, :cond_8
+
+    .line 82
+    add-int/lit8 v21, v14, 0x1
+
+    aget v14, v9, v14
+
+    move/from16 v22, v10
+
+    rem-int v10, v14, v1
+
+    div-int/2addr v14, v1
+
+    .line 83
+    invoke-static {v11, v10}, Ljava/lang/Math;->min(II)I
+
+    move-result v11
+
+    invoke-static {v15, v10}, Ljava/lang/Math;->max(II)I
+
+    move-result v15
+
+    invoke-static {v12, v14}, Ljava/lang/Math;->min(II)I
+
+    move-result v12
+
+    invoke-static {v13, v14}, Ljava/lang/Math;->max(II)I
+
+    move-result v13
+
+    .line 84
+    move/from16 v23, v11
+
+    const/4 v11, 0x0
+
+    :goto_3
+    move/from16 v24, v12
+
+    const/4 v12, 0x4
+
+    if-ge v11, v12, :cond_7
+
+    .line 85
+    if-nez v11, :cond_1
+
+    const/4 v12, -0x1
+
+    goto :goto_4
+
+    :cond_1
+    const/4 v12, 0x1
+
+    if-ne v11, v12, :cond_2
+
+    const/4 v12, 0x1
+
+    goto :goto_4
+
+    :cond_2
+    const/4 v12, 0x0
+
+    :goto_4
+    add-int/2addr v12, v10
+
+    move/from16 v26, v10
+
+    const/4 v10, 0x2
+
+    if-ne v11, v10, :cond_3
+
+    const/16 v25, -0x1
+
+    goto :goto_5
+
+    :cond_3
+    const/4 v10, 0x3
+
+    if-ne v11, v10, :cond_4
+
+    const/16 v25, 0x1
+
+    goto :goto_5
+
+    :cond_4
+    const/16 v25, 0x0
+
+    :goto_5
+    add-int v10, v14, v25
+
+    .line 86
+    if-lt v12, v6, :cond_6
+
+    if-ge v12, v7, :cond_6
+
+    if-lt v10, v3, :cond_6
+
+    if-lt v10, v4, :cond_5
+
+    goto :goto_6
+
+    .line 87
+    :cond_5
+    mul-int/2addr v10, v1
+
+    add-int/2addr v10, v12
+
+    .line 88
+    aget-boolean v12, v8, v10
+
+    if-nez v12, :cond_6
+
+    iget-object v12, v0, Lcom/cq/popo/core/RgbImage;->pixels:[I
+
+    aget v12, v12, v10
+
+    invoke-static {v12}, Lcom/cq/popo/TownMerchantAdapter;->red(I)Z
+
+    move-result v12
+
+    if-eqz v12, :cond_6
+
+    const/4 v12, 0x1
+
+    aput-boolean v12, v8, v10
+
+    add-int/lit8 v12, v22, 0x1
+
+    aput v10, v9, v22
+
+    move/from16 v22, v12
+
+    .line 84
+    :cond_6
+    :goto_6
+    add-int/lit8 v11, v11, 0x1
+
+    move/from16 v12, v24
+
+    move/from16 v10, v26
+
+    goto :goto_3
+
+    .line 90
+    :cond_7
+    move/from16 v14, v21
+
+    move/from16 v10, v22
+
+    move/from16 v11, v23
+
+    move/from16 v12, v24
+
+    goto :goto_2
+
+    .line 91
+    :cond_8
+    move/from16 v22, v10
+
+    sub-int v10, v15, v11
+
+    const/4 v14, 0x1
+
+    add-int/2addr v10, v14
+
+    sub-int v16, v13, v12
+
+    add-int/lit8 v14, v16, 0x1
+
+    const/high16 v16, 0x44400000    # 768.0f
+
+    div-float v16, v5, v16
+
+    const v17, 0x43b18000    # 355.0f
+
+    div-float v17, v2, v17
+
+    .line 92
+    move/from16 v21, v1
+
+    int-to-float v1, v10
+
+    const/high16 v23, 0x41d00000    # 26.0f
+
+    mul-float v23, v23, v16
+
+    cmpg-float v23, v1, v23
+
+    if-ltz v23, :cond_c
+
+    const/high16 v23, 0x42a00000    # 80.0f
+
+    mul-float v16, v16, v23
+
+    cmpl-float v16, v1, v16
+
+    if-gtz v16, :cond_c
+
+    move/from16 v16, v2
+
+    int-to-float v2, v14
+
+    const/high16 v23, 0x40e00000    # 7.0f
+
+    mul-float v23, v23, v17
+
+    cmpg-float v23, v2, v23
+
+    if-ltz v23, :cond_d
+
+    const/high16 v23, 0x41800000    # 16.0f
+
+    mul-float v17, v17, v23
+
+    cmpl-float v17, v2, v17
+
+    if-gtz v17, :cond_d
+
+    const v17, 0x40266666    # 2.6f
+
+    mul-float v17, v17, v2
+
+    cmpg-float v17, v1, v17
+
+    if-ltz v17, :cond_d
+
+    move/from16 v17, v3
+
+    mul-int/lit8 v3, v14, 0x6
+
+    if-gt v10, v3, :cond_e
+
+    move/from16 v3, v22
+
+    int-to-float v3, v3
+
+    const v22, 0x3e8f5c29    # 0.28f
+
+    mul-float v1, v1, v22
+
+    mul-float/2addr v1, v2
+
+    cmpg-float v1, v3, v1
+
+    if-gez v1, :cond_9
+
+    const/4 v1, 0x0
+
+    goto :goto_7
+
+    .line 93
+    :cond_9
+    invoke-static {v0, v11, v12, v10, v14}, Lcom/cq/popo/TownMerchantAdapter;->clockText(Lcom/cq/popo/core/RgbImage;IIII)Z
+
+    move-result v1
+
+    if-nez v1, :cond_a
+
+    const/4 v1, 0x0
+
+    goto :goto_7
+
+    .line 95
+    :cond_a
+    if-eqz v20, :cond_b
+
+    const/4 v1, 0x0
+
+    return-object v1
+
+    .line 96
+    :cond_b
+    const/4 v1, 0x0
+
+    new-instance v2, Lcom/cq/popo/core/Observation$Point;
+
+    add-int/2addr v11, v15
+
+    int-to-float v3, v11
+
+    const/high16 v10, 0x40000000    # 2.0f
+
+    div-float/2addr v3, v10
+
+    add-int/2addr v12, v13
+
+    int-to-float v11, v12
+
+    div-float/2addr v11, v10
+
+    invoke-direct {v2, v3, v11}, Lcom/cq/popo/core/Observation$Point;-><init>(FF)V
+
+    move-object v12, v2
+
+    goto :goto_8
+
+    .line 92
+    :cond_c
+    move/from16 v16, v2
+
+    :cond_d
+    move/from16 v17, v3
+
+    :cond_e
+    const/4 v1, 0x0
+
+    goto :goto_7
+
+    .line 79
+    :cond_f
+    move/from16 v21, v1
+
+    move/from16 v16, v2
+
+    move/from16 v17, v3
+
+    move/from16 v18, v11
+
+    move-object/from16 v20, v12
+
+    move/from16 v19, v13
+
+    const/4 v1, 0x0
+
+    .line 78
+    :goto_7
+    move-object/from16 v12, v20
+
+    :goto_8
+    add-int/lit8 v13, v19, 0x1
+
+    move/from16 v2, v16
+
+    move/from16 v3, v17
+
+    move/from16 v11, v18
+
+    move/from16 v1, v21
+
+    goto/16 :goto_1
+
+    :cond_10
+    move/from16 v21, v1
+
+    move/from16 v16, v2
+
+    move/from16 v17, v3
+
+    move/from16 v18, v11
+
+    move-object/from16 v20, v12
+
+    const/4 v1, 0x0
+
+    add-int/lit8 v11, v18, 0x1
+
+    move/from16 v1, v21
+
+    goto/16 :goto_0
+
+    .line 98
+    :cond_11
+    return-object v12
+.end method
+
+.method private static digit(Lcom/cq/popo/core/RgbImage;IIII[F)Z
+    .locals 16
+
+    .line 127
+    move-object/from16 v0, p0
+
+    move/from16 v1, p3
+
+    move/from16 v2, p4
+
+    .line 128
+    int-to-float v3, v2
+
+    const/high16 v4, 0x3e800000    # 0.25f
+
+    mul-float/2addr v4, v3
+
+    float-to-int v4, v4
+
+    const/4 v5, -0x1
+
+    const/4 v6, 0x0
+
+    move v8, v2
+
+    move v7, v6
+
+    move v9, v7
+
+    :goto_0
+    const v10, 0x3f4ccccd    # 0.8f
+
+    mul-float/2addr v10, v3
+
+    float-to-int v10, v10
+
+    const/4 v11, 0x1
+
+    if-gt v4, v10, :cond_2
+
+    int-to-float v10, v1
+
+    aget v12, p5, v6
+
+    mul-float/2addr v12, v10
+
+    float-to-int v12, v12
+
+    :goto_1
+    aget v13, p5, v11
+
+    mul-float/2addr v13, v10
+
+    float-to-int v13, v13
+
+    if-gt v12, v13, :cond_1
+
+    .line 129
+    add-int/lit8 v9, v9, 0x1
+
+    iget-object v13, v0, Lcom/cq/popo/core/RgbImage;->pixels:[I
+
+    add-int v14, p2, v4
+
+    iget v15, v0, Lcom/cq/popo/core/RgbImage;->width:I
+
+    mul-int/2addr v14, v15
+
+    add-int v14, v14, p1
+
+    add-int/2addr v14, v12
+
+    aget v13, v13, v14
+
+    invoke-static {v13}, Lcom/cq/popo/TownMerchantAdapter;->pale(I)Z
+
+    move-result v13
+
+    if-eqz v13, :cond_0
+
+    add-int/lit8 v7, v7, 0x1
+
+    invoke-static {v8, v4}, Ljava/lang/Math;->min(II)I
+
+    move-result v8
+
+    invoke-static {v5, v4}, Ljava/lang/Math;->max(II)I
+
+    move-result v5
+
+    .line 128
+    :cond_0
+    add-int/lit8 v12, v12, 0x1
+
+    goto :goto_1
+
+    :cond_1
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_0
+
+    .line 131
+    :cond_2
+    mul-int v0, v1, v2
+
+    int-to-float v0, v0
+
+    const v1, 0x3c75c28f    # 0.015f
+
+    mul-float/2addr v0, v1
+
+    float-to-int v0, v0
+
+    const/4 v1, 0x4
+
+    invoke-static {v1, v0}, Ljava/lang/Math;->max(II)I
+
+    move-result v0
+
+    if-lt v7, v0, :cond_3
+
+    sub-int/2addr v5, v8
+
+    add-int/2addr v5, v11
+
+    int-to-double v0, v5
+
+    const/high16 v2, 0x3f000000    # 0.5f
+
+    mul-float/2addr v3, v2
+
+    float-to-double v2, v3
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v2
+
+    cmpl-double v0, v0, v2
+
+    if-ltz v0, :cond_3
+
+    int-to-float v0, v7
+
+    int-to-float v1, v9
+
+    const v2, 0x3f666666    # 0.9f
+
+    mul-float/2addr v1, v2
+
+    cmpg-float v0, v0, v1
+
+    if-gez v0, :cond_3
+
+    move v6, v11
+
+    :cond_3
+    return v6
+.end method
+
+.method private static dot(Lcom/cq/popo/core/RgbImage;III)I
+    .locals 6
+
+    .line 145
+    nop
+
+    .line 146
+    const/16 v0, -0x100
+
+    :goto_0
+    if-gt p2, p3, :cond_1
+
+    .line 147
+    iget v1, p0, Lcom/cq/popo/core/RgbImage;->width:I
+
+    mul-int/2addr v1, p2
+
+    add-int/2addr v1, p1
+
+    iget-object v2, p0, Lcom/cq/popo/core/RgbImage;->pixels:[I
+
+    aget v2, v2, v1
+
+    shr-int/lit8 v3, v2, 0x8
+
+    and-int/lit16 v3, v3, 0xff
+
+    .line 148
+    iget-object v4, p0, Lcom/cq/popo/core/RgbImage;->pixels:[I
+
+    add-int/lit8 v5, v1, -0x1
+
+    aget v4, v4, v5
+
+    shr-int/lit8 v4, v4, 0x8
+
+    and-int/lit16 v4, v4, 0xff
+
+    iget-object v5, p0, Lcom/cq/popo/core/RgbImage;->pixels:[I
+
+    add-int/lit8 v1, v1, 0x1
+
+    aget v1, v5, v1
+
+    shr-int/lit8 v1, v1, 0x8
+
+    and-int/lit16 v1, v1, 0xff
+
+    .line 151
+    invoke-static {v2}, Lcom/cq/popo/TownMerchantAdapter;->pale(I)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    add-int/lit8 v2, v4, 0x4
+
+    if-lt v3, v2, :cond_0
+
+    add-int/lit8 v2, v1, 0x4
+
+    if-lt v3, v2, :cond_0
+
+    mul-int/lit8 v2, v3, 0x2
+
+    sub-int/2addr v2, v4
+
+    sub-int/2addr v2, v1
+
+    const/16 v1, 0x1e
+
+    if-lt v2, v1, :cond_0
+
+    invoke-static {v0, v3}, Ljava/lang/Math;->max(II)I
+
+    move-result v0
+
+    .line 146
+    :cond_0
+    add-int/lit8 p2, p2, 0x1
+
+    goto :goto_0
+
+    .line 153
+    :cond_1
+    return v0
+.end method
+
+.method private static ink(Lcom/cq/popo/core/RgbImage;IIII[F)I
+    .locals 8
+
+    .line 122
+    nop
+
+    .line 123
+    int-to-float p4, p4
+
+    const/high16 v0, 0x3e800000    # 0.25f
+
+    mul-float/2addr v0, p4
+
+    float-to-int v0, v0
+
+    const/4 v1, 0x0
+
+    move v2, v1
+
+    :goto_0
+    const v3, 0x3f4ccccd    # 0.8f
+
+    mul-float/2addr v3, p4
+
+    float-to-int v3, v3
+
+    if-gt v0, v3, :cond_2
+
+    int-to-float v3, p3
+
+    aget v4, p5, v1
+
+    mul-float/2addr v4, v3
+
+    float-to-int v4, v4
+
+    :goto_1
+    const/4 v5, 0x1
+
+    aget v5, p5, v5
+
+    mul-float/2addr v5, v3
+
+    float-to-int v5, v5
+
+    if-gt v4, v5, :cond_1
+
+    iget-object v5, p0, Lcom/cq/popo/core/RgbImage;->pixels:[I
+
+    add-int v6, p2, v0
+
+    iget v7, p0, Lcom/cq/popo/core/RgbImage;->width:I
+
+    mul-int/2addr v6, v7
+
+    add-int/2addr v6, p1
+
+    add-int/2addr v6, v4
+
+    aget v5, v5, v6
+
+    invoke-static {v5}, Lcom/cq/popo/TownMerchantAdapter;->pale(I)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_0
+
+    add-int/lit8 v2, v2, 0x1
+
+    :cond_0
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_1
+
+    :cond_1
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    .line 124
+    :cond_2
+    return v2
+.end method
+
+.method private static pale(I)Z
+    .locals 3
+
+    .line 101
+    shr-int/lit8 v0, p0, 0x10
+
+    and-int/lit16 v0, v0, 0xff
+
+    shr-int/lit8 v1, p0, 0x8
+
+    and-int/lit16 v1, v1, 0xff
+
+    and-int/lit16 p0, p0, 0xff
+
+    const/16 v2, 0xb9
+
+    if-lt v0, v2, :cond_0
+
+    const/16 v2, 0x82
+
+    if-lt v1, v2, :cond_0
+
+    const/16 v2, 0x73
+
+    if-lt p0, v2, :cond_0
+
+    sub-int/2addr v0, v1
+
+    const/16 p0, 0x6e
+
+    if-gt v0, p0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return p0
+.end method
+
+.method private recoverTown(Lcom/cq/popo/core/RgbImage;)Lcom/cq/popo/core/Observation;
+    .locals 16
+
+    .line 34
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p1
+
+    iget v2, v1, Lcom/cq/popo/core/RgbImage;->width:I
+
+    int-to-float v2, v2
+
+    const/high16 v3, 0x42d20000    # 105.0f
+
+    mul-float/2addr v2, v3
+
+    const v3, 0x44924000    # 1170.0f
+
+    div-float/2addr v2, v3
+
+    invoke-static {v2}, Ljava/lang/Math;->round(F)I
+
+    move-result v2
+
+    iget v3, v1, Lcom/cq/popo/core/RgbImage;->width:I
+
+    mul-int/lit8 v4, v2, 0x2
+
+    sub-int/2addr v3, v4
+
+    .line 35
+    const/4 v4, 0x0
+
+    const/4 v5, 0x1
+
+    if-lt v2, v5, :cond_7
+
+    if-lt v3, v5, :cond_7
+
+    invoke-static {v1, v2}, Lcom/cq/popo/TownMerchantAdapter;->blackMargins(Lcom/cq/popo/core/RgbImage;I)Z
+
+    move-result v6
+
+    if-nez v6, :cond_0
+
+    goto/16 :goto_3
+
+    .line 36
+    :cond_0
+    iget-object v6, v1, Lcom/cq/popo/core/RgbImage;->pixels:[I
+
+    array-length v6, v6
+
+    new-array v6, v6, [I
+
+    .line 37
+    const/4 v7, 0x0
+
+    move v8, v7
+
+    :goto_0
+    iget v9, v1, Lcom/cq/popo/core/RgbImage;->width:I
+
+    if-ge v8, v9, :cond_2
+
+    .line 38
+    int-to-float v9, v2
+
+    int-to-float v10, v8
+
+    const/high16 v11, 0x3f000000    # 0.5f
+
+    add-float/2addr v10, v11
+
+    int-to-float v12, v3
+
+    mul-float/2addr v10, v12
+
+    iget v12, v1, Lcom/cq/popo/core/RgbImage;->width:I
+
+    int-to-float v12, v12
+
+    div-float/2addr v10, v12
+
+    add-float/2addr v9, v10
+
+    sub-float/2addr v9, v11
+
+    .line 39
+    iget v10, v1, Lcom/cq/popo/core/RgbImage;->width:I
+
+    sub-int/2addr v10, v2
+
+    sub-int/2addr v10, v5
+
+    float-to-double v11, v9
+
+    invoke-static {v11, v12}, Ljava/lang/Math;->floor(D)D
+
+    move-result-wide v11
+
+    double-to-int v11, v11
+
+    invoke-static {v10, v11}, Ljava/lang/Math;->min(II)I
+
+    move-result v10
+
+    invoke-static {v2, v10}, Ljava/lang/Math;->max(II)I
+
+    move-result v10
+
+    .line 40
+    iget v11, v1, Lcom/cq/popo/core/RgbImage;->width:I
+
+    sub-int/2addr v11, v2
+
+    sub-int/2addr v11, v5
+
+    add-int/lit8 v12, v10, 0x1
+
+    invoke-static {v11, v12}, Ljava/lang/Math;->min(II)I
+
+    move-result v11
+
+    .line 41
+    int-to-float v12, v10
+
+    sub-float/2addr v9, v12
+
+    const/high16 v12, 0x3f800000    # 1.0f
+
+    invoke-static {v12, v9}, Ljava/lang/Math;->min(FF)F
+
+    move-result v9
+
+    const/4 v12, 0x0
+
+    invoke-static {v12, v9}, Ljava/lang/Math;->max(FF)F
+
+    move-result v9
+
+    .line 42
+    move v12, v7
+
+    :goto_1
+    iget v13, v1, Lcom/cq/popo/core/RgbImage;->height:I
+
+    if-ge v12, v13, :cond_1
+
+    iget v13, v1, Lcom/cq/popo/core/RgbImage;->width:I
+
+    mul-int/2addr v13, v12
+
+    add-int/2addr v13, v8
+
+    iget-object v14, v1, Lcom/cq/popo/core/RgbImage;->pixels:[I
+
+    iget v15, v1, Lcom/cq/popo/core/RgbImage;->width:I
+
+    mul-int/2addr v15, v12
+
+    add-int/2addr v15, v10
+
+    aget v14, v14, v15
+
+    iget-object v15, v1, Lcom/cq/popo/core/RgbImage;->pixels:[I
+
+    iget v5, v1, Lcom/cq/popo/core/RgbImage;->width:I
+
+    mul-int/2addr v5, v12
+
+    add-int/2addr v5, v11
+
+    aget v5, v15, v5
+
+    invoke-static {v14, v5, v9}, Lcom/cq/popo/TownMerchantAdapter;->blend(IIF)I
+
+    move-result v5
+
+    aput v5, v6, v13
+
+    add-int/lit8 v12, v12, 0x1
+
+    const/4 v5, 0x1
+
+    goto :goto_1
+
+    .line 37
+    :cond_1
+    add-int/lit8 v8, v8, 0x1
+
+    const/4 v5, 0x1
+
+    goto :goto_0
+
+    .line 45
+    :cond_2
+    iget-object v5, v0, Lcom/cq/popo/TownMerchantAdapter;->townProbe:Lcom/cq/popo/core/Recognizer;
+
+    invoke-virtual {v5}, Lcom/cq/popo/core/Recognizer;->resetTracking()V
+
+    .line 46
+    iget-object v0, v0, Lcom/cq/popo/TownMerchantAdapter;->townProbe:Lcom/cq/popo/core/Recognizer;
+
+    new-instance v5, Lcom/cq/popo/core/RgbImage;
+
+    iget v7, v1, Lcom/cq/popo/core/RgbImage;->width:I
+
+    iget v8, v1, Lcom/cq/popo/core/RgbImage;->height:I
+
+    invoke-direct {v5, v7, v8, v6}, Lcom/cq/popo/core/RgbImage;-><init>(II[I)V
+
+    invoke-virtual {v0, v5}, Lcom/cq/popo/core/Recognizer;->inspect(Lcom/cq/popo/core/RgbImage;)Lcom/cq/popo/core/Observation;
+
+    move-result-object v0
+
+    .line 47
+    iget-object v5, v0, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
+
+    sget-object v6, Lcom/cq/popo/core/Observation$Screen;->TOWN:Lcom/cq/popo/core/Observation$Screen;
+
+    if-ne v5, v6, :cond_6
+
+    const-string v5, "townStart"
+
+    invoke-virtual {v0, v5}, Lcom/cq/popo/core/Observation;->p(Ljava/lang/String;)Lcom/cq/popo/core/Observation$Point;
+
+    move-result-object v6
+
+    if-nez v6, :cond_3
+
+    goto :goto_2
+
+    .line 48
+    :cond_3
+    new-instance v4, Lcom/cq/popo/core/Observation;
+
+    sget-object v6, Lcom/cq/popo/core/Observation$Screen;->TOWN:Lcom/cq/popo/core/Observation$Screen;
+
+    invoke-direct {v4, v6}, Lcom/cq/popo/core/Observation;-><init>(Lcom/cq/popo/core/Observation$Screen;)V
+
+    .line 49
+    iget v6, v1, Lcom/cq/popo/core/RgbImage;->width:I
+
+    int-to-float v6, v6
+
+    iput v6, v4, Lcom/cq/popo/core/Observation;->width:F
+
+    iget v6, v1, Lcom/cq/popo/core/RgbImage;->height:I
+
+    int-to-float v6, v6
+
+    iput v6, v4, Lcom/cq/popo/core/Observation;->height:F
+
+    .line 50
+    invoke-virtual {v0, v5}, Lcom/cq/popo/core/Observation;->p(Ljava/lang/String;)Lcom/cq/popo/core/Observation$Point;
+
+    move-result-object v6
+
+    .line 51
+    int-to-float v2, v2
+
+    iget v7, v6, Lcom/cq/popo/core/Observation$Point;->x:F
+
+    int-to-float v3, v3
+
+    mul-float/2addr v7, v3
+
+    iget v1, v1, Lcom/cq/popo/core/RgbImage;->width:I
+
+    int-to-float v1, v1
+
+    div-float/2addr v7, v1
+
+    add-float/2addr v2, v7
+
+    iget v1, v6, Lcom/cq/popo/core/Observation$Point;->y:F
+
+    invoke-virtual {v4, v5, v2, v1}, Lcom/cq/popo/core/Observation;->at(Ljava/lang/String;FF)Lcom/cq/popo/core/Observation;
+
+    .line 52
+    const-string v1, "leftEnd"
+
+    invoke-virtual {v0, v1}, Lcom/cq/popo/core/Observation;->has(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_4
+
+    invoke-virtual {v4, v1}, Lcom/cq/popo/core/Observation;->flag(Ljava/lang/String;)Lcom/cq/popo/core/Observation;
+
+    .line 53
+    :cond_4
+    const-string v1, "rightEnd"
+
+    invoke-virtual {v0, v1}, Lcom/cq/popo/core/Observation;->has(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_5
+
+    invoke-virtual {v4, v1}, Lcom/cq/popo/core/Observation;->flag(Ljava/lang/String;)Lcom/cq/popo/core/Observation;
+
+    .line 54
+    :cond_5
+    return-object v4
+
+    .line 47
+    :cond_6
+    :goto_2
+    return-object v4
+
+    .line 35
+    :cond_7
+    :goto_3
+    return-object v4
+.end method
+
+.method private static red(I)Z
+    .locals 3
+
+    .line 100
+    shr-int/lit8 v0, p0, 0x10
+
+    and-int/lit16 v0, v0, 0xff
+
+    shr-int/lit8 v1, p0, 0x8
+
+    and-int/lit16 v1, v1, 0xff
+
+    and-int/lit16 p0, p0, 0xff
+
+    const/16 v2, 0xaa
+
+    if-le v0, v2, :cond_0
+
+    const/16 v2, 0x7d
+
+    if-ge v1, v2, :cond_0
+
+    if-ge p0, v2, :cond_0
+
+    int-to-float p0, v0
+
+    const v0, 0x3fc66666    # 1.55f
+
+    int-to-float v1, v1
+
+    mul-float/2addr v1, v0
+
+    cmpl-float p0, p0, v1
+
+    if-lez p0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return p0
+.end method
+
+
+# virtual methods
+.method public refine(Lcom/cq/popo/core/RgbImage;Lcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Observation;
+    .locals 4
+
+    .line 19
+    if-eqz p1, :cond_4
+
+    if-eqz p2, :cond_4
+
+    iget-object v0, p2, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
+
+    sget-object v1, Lcom/cq/popo/core/Observation$Screen;->TOWN:Lcom/cq/popo/core/Observation$Screen;
+
+    if-eq v0, v1, :cond_0
+
+    iget-object v0, p2, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
+
+    sget-object v1, Lcom/cq/popo/core/Observation$Screen;->UNKNOWN:Lcom/cq/popo/core/Observation$Screen;
+
+    if-eq v0, v1, :cond_0
+
+    goto :goto_0
+
+    .line 20
+    :cond_0
+    nop
+
+    .line 21
+    iget-object v0, p2, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
+
+    sget-object v1, Lcom/cq/popo/core/Observation$Screen;->UNKNOWN:Lcom/cq/popo/core/Observation$Screen;
+
+    if-ne v0, v1, :cond_2
+
+    .line 22
+    invoke-direct {p0, p1}, Lcom/cq/popo/TownMerchantAdapter;->recoverTown(Lcom/cq/popo/core/RgbImage;)Lcom/cq/popo/core/Observation;
+
+    move-result-object v0
+
+    .line 23
+    if-nez v0, :cond_1
+
+    return-object p2
+
+    :cond_1
+    move-object p2, v0
+
+    .line 25
+    :cond_2
+    invoke-static {p1}, Lcom/cq/popo/TownMerchantAdapter;->countdown(Lcom/cq/popo/core/RgbImage;)Lcom/cq/popo/core/Observation$Point;
+
+    move-result-object v0
+
+    .line 26
+    if-nez v0, :cond_3
+
+    return-object p2
+
+    .line 27
+    :cond_3
+    invoke-static {p2}, Lcom/cq/popo/TownMerchantAdapter;->copy(Lcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Observation;
+
+    move-result-object p2
+
+    .line 28
+    const-string v1, "timer"
+
+    invoke-virtual {p2, v1}, Lcom/cq/popo/core/Observation;->flag(Ljava/lang/String;)Lcom/cq/popo/core/Observation;
+
+    move-result-object v1
+
+    const-string v2, "merchantTimer"
+
+    invoke-virtual {v1, v2}, Lcom/cq/popo/core/Observation;->flag(Ljava/lang/String;)Lcom/cq/popo/core/Observation;
+
+    move-result-object v1
+
+    iget v2, v0, Lcom/cq/popo/core/Observation$Point;->x:F
+
+    iget v0, v0, Lcom/cq/popo/core/Observation$Point;->y:F
+
+    iget p1, p1, Lcom/cq/popo/core/RgbImage;->height:I
+
+    int-to-float p1, p1
+
+    const/high16 v3, 0x42820000    # 65.0f
+
+    mul-float/2addr p1, v3
+
+    const v3, 0x43b18000    # 355.0f
+
+    div-float/2addr p1, v3
+
+    add-float/2addr v0, p1
+
+    const-string p1, "popo"
+
+    invoke-virtual {v1, p1, v2, v0}, Lcom/cq/popo/core/Observation;->at(Ljava/lang/String;FF)Lcom/cq/popo/core/Observation;
+
+    .line 29
+    return-object p2
+
+    .line 19
+    :cond_4
+    :goto_0
+    return-object p2
+.end method

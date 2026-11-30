@@ -1,0 +1,17 @@
+Note: /workspace/scratch/e8478b897470/quiz-recognition-update/app/quiz-module/quiz-core/src/main/java/kr/cq/common/quiz/QuizVision.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+PASS QuizEvidence ambiguity, animation identity and thresholds
+PASS FishingQuizAdapter freshness and replay liveness
+PASS QuizIntegration600ms input guard and replay liveness
+FAIL QuizEvidence cadence independence
+FAIL QuizEvidence retains the80ms qualifying anchor
+FAIL FishingQuizAdapter real33ms medium stream
+FAIL QuizIntegration real33ms medium stream
+ASSERTION: QuizEvidence starves at 33ms cadence: stable rank2/.65/.20 for >=500ms never accepted
+ASSERTION: QuizEvidence starves at 50ms cadence: stable rank2/.65/.20 for >=500ms never accepted
+ASSERTION: QuizEvidence starves at 66ms cadence: stable rank2/.65/.20 for >=500ms never accepted
+ASSERTION: QuizEvidence starves at 79ms cadence: stable rank2/.65/.20 for >=500ms never accepted
+ASSERTION: 80ms agreement accepts despite intermediate fresh frames
+ASSERTION: FishingQuizAdapter never answers stable rank2/.65/.20 at 33ms cadence (1000..1990)
+ASSERTION: QuizIntegration never answers stable rank2/.65/.20 at 33ms cadence (1000..1990)
+QuizTemporalRegression: 64 checks, 7 failures

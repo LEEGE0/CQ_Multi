@@ -1,0 +1,6 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+Output calls: singles=114 bulks=406 bytes=200729
+MultiExportTest: visible-lifetime leases, per-slot archive merge, both refresh orders, stopped/empty peers, live current frames, rotation/picker/background, late capture, reconnect, restart, export failures and bulk forwarding passed

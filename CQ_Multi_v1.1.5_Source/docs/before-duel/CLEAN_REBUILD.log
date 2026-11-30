@@ -1,0 +1,221 @@
+Note: /workspace/scratch/8ff9739d860a/work/merge202/source-clean-check/CQ_Popo_v2.0.0_Quiz202_Source/quiz-module/quiz-core/src/main/java/kr/cq/common/quiz/QuizVision.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+QuizModuleTest: 66 checks passed (synthetic/state tests)
+SYNTHETIC matcher fixtures: 24/24 ranked correctly; accepted=24 accepted_correct=24; median_ms=55.059231 max_ms=62.951466
+QuizImprovementTest: 100 checks passed; synthetic only, real-game accuracy unknown
+QuizDeadlineTest: 3 checks passed
+QuizFrameCacheTest: 7 checks passed
+QuizBudgetTest: 7 checks passed; maximum-size stress_ms=137.983786
+original: present=true rank=4 result=false confirm=false scores=[0.7678542433318737, 0.45771809815029285, 0.4085488866610542, 0.29920629208596666] centers=[296.0, 328.0, 362.0, 410.0] reason=후보 4등 ms=175.922611
+upper mirrored: present=true rank=1 result=false confirm=false scores=[0.29920629208596666, 0.4085488866610542, 0.45771809815029285, 0.7678542433318737] centers=[350.0, 398.0, 432.0, 464.0] reason=후보 1등 ms=65.293766
+brightness 0.75: present=true rank=4 result=false confirm=false scores=[0.7639929351588044, 0.5206298682011479, 0.38077188870381784, 0.29249295858441865] centers=[297.0, 327.0, 362.0, 408.0] reason=후보 4등 ms=69.407377
+brightness 1.15: present=true rank=4 result=false confirm=false scores=[0.7418234153061919, 0.43259195572341624, 0.3177858759294076, 0.287633992875322] centers=[296.0, 328.0, 362.0, 411.0] reason=후보 4등 ms=53.983381
+outside scenery: present=true rank=4 result=false confirm=false scores=[0.7678542433318737, 0.45771809815029285, 0.4085488866610542, 0.29920629208596666] centers=[296.0, 328.0, 362.0, 410.0] reason=후보 4등 ms=51.271438
+one-pixel shift -1: present=true rank=4 result=false confirm=false scores=[0.7678542433318737, 0.45771809815029285, 0.4085488866610542, 0.29920629208596666] centers=[295.0, 327.0, 361.0, 409.0] reason=후보 4등 ms=50.135496
+one-pixel shift 1: present=true rank=4 result=false confirm=false scores=[0.7678542433318737, 0.45771809815029285, 0.4085488866610542, 0.29920629208596666] centers=[297.0, 329.0, 363.0, 411.0] reason=후보 4등 ms=54.597976
+QuizRealScreenTest: 30 checks; failures=0 (1 real screenshot + derived variants)
+IntegrationTest: 18 checks passed (synthetic host/mapping)
+PopoQuizIntegrationTest: 45 checks passed
+QuizConfidenceTest: 15 checks passed
+QuizFreshnessDeadlineTest: 3 checks passed
+QuizRealScreenIntegrationTest: 7 checks passed (desktop simulated host, not Android)
+Note: /workspace/scratch/8ff9739d860a/work/merge202/source-clean-check/CQ_Popo_v2.0.0_Quiz202_Source/quiz-module/quiz-core/src/main/java/kr/cq/common/quiz/QuizVision.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+4588.jpg original: present=true rank=4 result=false confirm=false scores=[0.7678542433318737, 0.45771809815029285, 0.4085488866610542, 0.29920629208596666] centers=[296.0, 328.0, 362.0, 410.0] reason=후보 4등 ms=157.827
+4588.jpg capture1280: present=true rank=4 result=false confirm=false scores=[0.7788244602492596, 0.4727910657336135, 0.4113842564435304, 0.320537999757226] centers=[296.0, 328.0, 362.0, 410.0] reason=후보 4등 ms=77.398385
+4588.jpg brightness=0.9: present=true rank=4 result=false confirm=false scores=[0.7710941658951463, 0.4845905263207346, 0.39641802186111524, 0.31175170800230884] centers=[297.0, 328.0, 362.0, 409.0] reason=후보 4등 ms=75.140004
+4588.jpg capture1280 brightness=0.9: present=true rank=4 result=false confirm=false scores=[0.7786208001843896, 0.49666627447377903, 0.42553126151091025, 0.29477922865576905] centers=[297.0, 328.0, 362.0, 408.0] reason=후보 4등 ms=55.31351
+4588.jpg brightness=1.1: present=true rank=4 result=false confirm=false scores=[0.7457344261439555, 0.4311711770025465, 0.38093958436501535, 0.2921637178723654] centers=[296.0, 328.0, 362.0, 411.0] reason=후보 4등 ms=54.328749
+4588.jpg capture1280 brightness=1.1: present=true rank=4 result=false confirm=false scores=[0.7607972552962257, 0.4651220239729717, 0.39735788979618014, 0.30389381514857805] centers=[296.0, 328.0, 362.0, 411.0] reason=후보 4등 ms=77.492167
+4588.jpg shift=-1: present=true rank=4 result=false confirm=false scores=[0.7678542433318737, 0.45771809815029285, 0.4085488866610542, 0.29920629208596666] centers=[295.0, 327.0, 361.0, 409.0] reason=후보 4등 ms=74.075681
+4588.jpg shift=1: present=true rank=4 result=false confirm=false scores=[0.7678542433318737, 0.45771809815029285, 0.4085488866610542, 0.29920629208596666] centers=[297.0, 329.0, 363.0, 411.0] reason=후보 4등 ms=66.047842
+4588.jpg upper mirror: present=true rank=1 result=false confirm=false scores=[0.29920629208596666, 0.4085488866610542, 0.45771809815029285, 0.7678542433318737] centers=[350.0, 398.0, 432.0, 464.0] reason=후보 1등 ms=55.031934
+4588.jpg missingtarget: present=true rank=0 result=false confirm=false scores=[] centers=[296.0, 328.0, 362.0, 410.0] reason=아래 용사 확인 중 answers=0,0
+4588.jpg missingallupperportraits: present=true rank=0 result=false confirm=false scores=[] centers=[] reason=위 용사 4명 분리 중 answers=0,0
+4588.jpg duplicatedupperportrait: present=true rank=0 result=false confirm=false scores=[0.7224921706557104, 0.674790355832181, 0.4085488866610542, 0.29920629208596666] centers=[296.0, 328.0, 362.0, 410.0] reason=용사 비교 중 answers=0,0
+4601.jpg original: present=true rank=3 result=false confirm=false scores=[0.2896556320001387, 0.6632152448902386, 0.41703839900725326, 0.26919420739591093] centers=[279.0, 313.0, 347.0, 382.0] reason=후보 3등 ms=52.23699
+4601.jpg capture1280: present=true rank=3 result=false confirm=false scores=[0.3713258727904245, 0.6668840037653982, 0.4132227193971799, 0.2688142207773511] centers=[283.0, 313.0, 347.0, 382.0] reason=후보 3등 ms=46.256861
+4601.jpg brightness=0.9: present=true rank=3 result=false confirm=false scores=[0.3525589641095586, 0.6609111911859136, 0.4034987079856839, 0.2558975420093512] centers=[283.0, 309.0, 349.0, 379.0] reason=후보 3등 ms=45.360022
+4601.jpg capture1280 brightness=0.9: present=true rank=3 result=false confirm=false scores=[0.35981481588417574, 0.6663733747596988, 0.4129097436406528, 0.27099775822331523] centers=[283.0, 309.0, 347.0, 382.0] reason=후보 3등 ms=47.712607
+4601.jpg brightness=1.1: present=true rank=3 result=false confirm=false scores=[0.29497255642046694, 0.6425068555698453, 0.36057956379953676, 0.2668226434809992] centers=[279.0, 311.0, 351.0, 379.0] reason=후보 3등 ms=55.000146
+4601.jpg capture1280 brightness=1.1: present=true rank=3 result=false confirm=false scores=[0.35177231215519467, 0.6531546055141102, 0.3803228568766287, 0.2638930141191681] centers=[279.0, 313.0, 347.0, 379.0] reason=후보 3등 ms=55.39323
+4601.jpg shift=-1: present=true rank=3 result=false confirm=false scores=[0.2896556320001387, 0.6632152448902386, 0.41703839900725326, 0.26919420739591093] centers=[278.0, 312.0, 346.0, 381.0] reason=후보 3등 ms=68.094831
+4601.jpg shift=1: present=true rank=3 result=false confirm=false scores=[0.2896556320001387, 0.6632152448902386, 0.41703839900725326, 0.26919420739591093] centers=[280.0, 314.0, 348.0, 383.0] reason=후보 3등 ms=53.483018
+4601.jpg upper mirror: present=true rank=2 result=false confirm=false scores=[0.2728349402962362, 0.41703839900725326, 0.6632152448902386, 0.2896556320001387] centers=[378.0, 413.0, 447.0, 481.0] reason=후보 2등 ms=52.134875
+4601.jpg missingtarget: present=true rank=0 result=false confirm=false scores=[] centers=[279.0, 313.0, 347.0, 382.0] reason=아래 용사 확인 중 answers=0,0
+4601.jpg missingallupperportraits: present=true rank=0 result=false confirm=false scores=[] centers=[] reason=위 용사 4명 분리 중 answers=0,0
+4601.jpg duplicatedupperportrait: present=true rank=0 result=false confirm=false scores=[] centers=[] reason=위 용사 4명 분리 중 answers=0,0
+aura-2.jpeg original: present=true rank=4 result=false confirm=false scores=[0.6740647503983995, 0.3465001661755269, 0.24851048769893275, 0.29874351499729057] centers=[201.0, 234.0, 270.0, 301.0] reason=후보 4등 ms=47.383197
+aura-2.jpeg capture1280: present=true rank=4 result=false confirm=false scores=[0.6408185698451424, 0.24242909959465953, 0.2905228830704706, 0.30594397785859095] centers=[201.0, 234.0, 270.0, 302.0] reason=후보 4등 ms=48.028155
+aura-2.jpeg brightness=0.9: present=true rank=4 result=false confirm=false scores=[0.6134355954878608, 0.2845781871045342, 0.2314719041827608, 0.3011527899983286] centers=[198.0, 232.0, 271.0, 302.0] reason=후보 4등 ms=47.773298
+aura-2.jpeg capture1280 brightness=0.9: present=true rank=4 result=false confirm=false scores=[0.6407488560124768, 0.3150516267599581, 0.3024722412605948, 0.2851052900843291] centers=[201.0, 232.0, 270.0, 302.0] reason=후보 4등 ms=45.514196
+aura-2.jpeg brightness=1.1: present=true rank=4 result=false confirm=false scores=[0.5997965625832129, 0.4416443271130855, 0.2694374616293246, 0.2921996970655217] centers=[199.0, 233.0, 270.0, 301.0] reason=후보 4등 ms=48.455782
+aura-2.jpeg capture1280 brightness=1.1: present=true rank=4 result=false confirm=false scores=[0.6757941058736258, 0.34993966860345577, 0.2943327049292732, 0.306124604274272] centers=[201.0, 234.0, 269.0, 301.0] reason=후보 4등 ms=51.205607
+aura-2.jpeg shift=-1: present=true rank=4 result=false confirm=false scores=[0.6740647503983995, 0.3465001661755269, 0.24851048769893275, 0.29874351499729057] centers=[200.0, 233.0, 269.0, 300.0] reason=후보 4등 ms=46.549344
+aura-2.jpeg shift=1: present=true rank=4 result=false confirm=false scores=[0.6740647503983995, 0.3465001661755269, 0.24851048769893275, 0.29874351499729057] centers=[202.0, 235.0, 271.0, 302.0] reason=후보 4등 ms=45.628369
+aura-2.jpeg upper mirror: present=true rank=1 result=false confirm=false scores=[0.29874351499729057, 0.24851048769893275, 0.3465001661755269, 0.6740647503983995] centers=[459.0, 490.0, 526.0, 559.0] reason=후보 1등 ms=46.155597
+aura-2.jpeg missingtarget: present=true rank=0 result=false confirm=false scores=[] centers=[201.0, 234.0, 270.0, 301.0] reason=아래 용사 확인 중 answers=0,0
+aura-2.jpeg missingallupperportraits: present=true rank=0 result=false confirm=false scores=[] centers=[] reason=위 용사 4명 분리 중 answers=0,0
+aura-2.jpeg duplicatedupperportrait: present=true rank=0 result=false confirm=false scores=[0.6243082329083707, 0.6161707312167256, 0.3534757717297924, 0.29874351499729057] centers=[201.0, 234.0, 270.0, 301.0] reason=용사 비교 중 answers=0,0
+QuizLightingRegression: 360 checks, 27 positive cases, 0 failures (3 real images + derived variants; visual labels)
+Note: /workspace/scratch/8ff9739d860a/work/merge202/source-clean-check/CQ_Popo_v2.0.0_Quiz202_Source/quiz-module/quiz-core/src/main/java/kr/cq/common/quiz/QuizVision.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+PASS QuizEvidence ambiguity, animation identity and thresholds
+PASS FishingQuizAdapter freshness and replay liveness
+PASS QuizIntegration600ms input guard and replay liveness
+PASS QuizEvidence cadence independence
+PASS QuizEvidence retains the80ms qualifying anchor
+PASS FishingQuizAdapter real33ms medium stream
+PASS QuizIntegration real33ms medium stream
+QuizTemporalRegression: 65 checks, 0 failures
+Note: /workspace/scratch/8ff9739d860a/work/merge202/source-clean-check/CQ_Popo_v2.0.0_Quiz202_Source/quiz-module/quiz-core/src/main/java/kr/cq/common/quiz/QuizVision.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+original-synthetic box=[280, 260, 300, 300] centers=[300.0, 340.0, 380.0, 420.0] scores=[0.41986720311311004, 0.9999999999999999, 0.4530858461372292, 0.36689115177591647] consistent=true calls=16 max_slice_ms=6.79267 total_slice_ms=78.057242 baseline_unbounded_ms=75.62609 create_ms=0.781254
+4601.jpg box=[265, 269, 318, 337] centers=[279.0, 313.0, 347.0, 382.0] scores=[0.26388726439502086, 0.6559336790645304, 0.4169132081627963, 0.25992010251238323] consistent=true calls=16 max_slice_ms=6.406325 total_slice_ms=77.132963 baseline_unbounded_ms=72.889295 create_ms=0.560249
+aura-2.jpeg box=[274, 261, 318, 334] centers=[201.0, 234.0, 270.0, 301.0] scores=[0.6602600269492895, 0.3147183502563777, 0.23711887801881462, 0.3343751808686498] consistent=true calls=12 max_slice_ms=5.854559 total_slice_ms=58.488077 baseline_unbounded_ms=39.755272 create_ms=0.19149
+4588.jpg box=[272, 273, 319, 335] centers=[296.0, 328.0, 362.0, 410.0] scores=[0.7590666993100006, 0.44130950761054355, 0.39898825890763456, 0.24425745733476567] consistent=true calls=11 max_slice_ms=5.007525 total_slice_ms=53.423819 baseline_unbounded_ms=46.204732 create_ms=0.527109
+ResumableMatcherRegression: 101 checks passed
+QuizQueuedIdentityTest: 18 checks passed
+QuizElapsedHostTest: fresh=2 stale=0 correctanswer=3
+QuizWorkerSessionTest: 30 checks passed
+QuizResumableVisionTest: 15 checks passed
+001.png age_ms=29 rank=0 reason=위 용사 4명 분리 중
+002.png age_ms=7 rank=0 reason=위 용사 4명 분리 중
+003.png age_ms=6 rank=0 reason=위 용사 4명 분리 중
+004.png age_ms=89 rank=0 reason=용사 색상 재확인 중
+005.png age_ms=57 rank=3 reason=후보 3등
+006.png age_ms=3 rank=0 reason=위 용사 4명 분리 중
+007.png age_ms=3 rank=0 reason=위 용사 4명 분리 중
+008.png age_ms=51 rank=3 reason=후보 3등
+009.png age_ms=3 rank=0 reason=위 용사 4명 분리 중
+010.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+011.png age_ms=45 rank=0 reason=용사 비교 중
+012.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+013.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+014.png age_ms=45 rank=3 reason=후보 3등
+015.png age_ms=13 rank=3 reason=후보 3등
+016.png age_ms=2 rank=3 reason=후보 3등
+017.png age_ms=2 rank=3 reason=후보 3등
+018.png age_ms=2 rank=0 reason=위 용사 순서 재확인 중
+019.png age_ms=2 rank=0 reason=위 용사 순서 재확인 중
+020.png age_ms=1 rank=0 reason=위 용사 순서 재확인 중
+021.png age_ms=1 rank=0 reason=아래 용사 움직임 재확인 중
+022.png age_ms=1 rank=0 reason=위 용사 순서 재확인 중
+023.png age_ms=1 rank=0 reason=위 용사 순서 재확인 중
+024.png age_ms=1 rank=0 reason=위 용사 순서 재확인 중
+025.png age_ms=1 rank=0 reason=위 용사 순서 재확인 중
+026.png age_ms=2 rank=0 reason=위 용사 순서 재확인 중
+027.png age_ms=1 rank=0 reason=위 용사 순서 재확인 중
+028.png age_ms=1 rank=0 reason=아래 용사 움직임 재확인 중
+029.png age_ms=1 rank=0 reason=위 용사 순서 재확인 중
+030.png age_ms=2 rank=3 reason=후보 3등
+031.png age_ms=1 rank=3 reason=후보 3등
+032.png age_ms=1 rank=3 reason=후보 3등
+033.png age_ms=3 rank=3 reason=후보 3등
+034.png age_ms=1 rank=3 reason=후보 3등
+035.png age_ms=1 rank=3 reason=후보 3등
+036.png age_ms=1 rank=0 reason=아래 용사 움직임 재확인 중
+037.png age_ms=1 rank=3 reason=후보 3등
+038.png age_ms=1 rank=3 reason=후보 3등
+039.png age_ms=1 rank=3 reason=후보 3등
+040.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+041.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+042.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+043.png age_ms=6 rank=0 reason=위 용사 4명 분리 중
+044.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+045.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+046.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+047.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+048.png age_ms=2 rank=0 reason=위 용사 4명 분리 중
+049.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+050.png age_ms=54 rank=0 reason=용사 색상 재확인 중
+051.png age_ms=50 rank=0 reason=용사 비교 중
+052.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+053.png age_ms=52 rank=0 reason=용사 색상 재확인 중
+054.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+055.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+056.png age_ms=43 rank=0 reason=용사 색상 재확인 중
+057.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+058.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+059.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+060.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+061.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+062.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+063.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+064.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+065.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+066.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+067.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+068.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+069.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+070.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+071.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+072.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+073.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+074.png age_ms=41 rank=4 reason=후보 4등
+075.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+076.png age_ms=42 rank=3 reason=후보 3등
+077.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+078.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+079.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+080.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+081.png age_ms=48 rank=0 reason=용사 비교 중
+082.png age_ms=51 rank=0 reason=용사 비교 중
+083.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+084.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+085.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+086.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+087.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+088.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+089.png age_ms=43 rank=0 reason=용사 비교 중
+090.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+091.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+092.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+093.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+094.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+095.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+096.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+097.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+098.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+099.png age_ms=42 rank=0 reason=용사 색상 재확인 중
+100.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+101.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+102.png age_ms=1 rank=0 reason=위 용사 4명 분리 중
+103.png age_ms=0 rank=0 reason=퀴즈 성공 · 확인
+104.png age_ms=0 rank=0 reason=퀴즈 성공 · 확인
+105.png age_ms=0 rank=0 reason=퀴즈 성공 · 확인
+QuizVideoRuntimeTest: 22 checks passed
+014.png age_ms=144 rank=3 reason=후보 3등
+015.png age_ms=29 rank=3 reason=후보 3등
+016.png age_ms=17 rank=3 reason=후보 3등
+017.png age_ms=8 rank=3 reason=후보 3등
+019.png age_ms=7 rank=0 reason=위 용사 순서 재확인 중
+103.png age_ms=0 rank=0 reason=퀴즈 성공 · 확인
+QuizVideoRuntimeTest: 11 checks passed
+Built and tested: /workspace/scratch/8ff9739d860a/work/merge202/source-clean-check/CQ_Popo_v2.0.0_Quiz202_Source/quiz-module/dist/cq-quiz-core-2.0.2.jar
+Built and tested: /workspace/scratch/8ff9739d860a/work/merge202/source-clean-check/CQ_Popo_v2.0.0_Quiz202_Source/quiz-module/dist/cq-quiz-integration-2.0.2.jar
+PopoQuizIntegrationTest: 45 checks passed
+QuizConfidenceTest: 15 checks passed
+QuizFreshnessDeadlineTest: 3 checks passed
+QuizRealScreenIntegrationTest: 7 checks passed (desktop simulated host, not Android)
+IntegrationTest: 18 checks passed (synthetic host/mapping)
+QuizCaptureSessionTest: 13 checks passed
+QuizCaptureConcurrencyTest: 96 checks passed (24 service-recreation overlaps)
+QuizRecognitionResetTest: 6 checks passed
+QuizQueuedIdentityTest: 18 checks passed
+I: Using Apktool 2.11.1 on CQ_Popo_v2.0.0-unsigned.apk with 8 threads
+I: Smaling smali folder into classes.dex...
+I: Building resources with aapt2...
+I: Building apk file...
+I: Importing assets...
+I: Built apk into: /workspace/scratch/8ff9739d860a/work/merge202/source-clean-check/CQ_Popo_v2.0.0_Quiz202_Source/build/CQ_Popo_v2.0.0-unsigned.apk
+Note: /workspace/scratch/8ff9739d860a/work/merge202/source-clean-check/CQ_Popo_v2.0.0_Quiz202_Source/SignApk.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Verified APK: /workspace/scratch/8ff9739d860a/work/merge202/clean-rebuilt.apk
+v1=false v2=false v3=true
+Signer certificate SHA-256: b710507fb15bbe2dfb1f7a7f171e4c597f3529666a0dded98a30cbadffe01480
+Signature check API 18-23: v1=true v2=false v3=false
+Signature check API 24-27: v1=false v2=true v3=false
+Signature check API 28-34: v1=false v2=false v3=true
+Built: /workspace/scratch/8ff9739d860a/work/merge202/clean-rebuilt.apk
+SHA-256: acc838cc946e83d133d1d428aee9a865632359967e04f1ad418dd6e95a12bac1

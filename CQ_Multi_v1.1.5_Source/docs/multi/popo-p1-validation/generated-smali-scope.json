@@ -1,0 +1,45 @@
+{
+  "restored": [
+    "app/smali/com/cq/duel/TouchController$1.smali",
+    "app/smali/com/cq/duel/TouchController$2.smali",
+    "app/smali/com/cq/duel/core/CombatInputGate$Foreground.smali",
+    "app/smali/com/cq/duel/core/DuelEngine$1.smali",
+    "app/smali/com/cq/duel/core/DuelEngine$Action.smali",
+    "app/smali/com/cq/duel/core/DuelEngine$Screen.smali",
+    "app/smali/com/cq/duel/core/DuelEngine.smali",
+    "app/smali/com/cq/duel/core/ForegroundPolicy$Kind.smali",
+    "app/smali/com/cq/duel/core/ResultButtons$State.smali",
+    "app/smali/com/cq/duel/core/TicketState.smali",
+    "app/smali/com/cq/popo/DuelWaitPolicy$Phase.smali",
+    "app/smali/com/cq/popo/GameWindowPolicy$1.smali",
+    "app/smali/com/cq/popo/MultiGestureBroker$1.smali",
+    "app/smali/com/cq/popo/PaneFrameWorkers$1.smali",
+    "app/smali/com/cq/popo/PaneFrameWorkers$Job.smali",
+    "app/smali/com/cq/popo/PopoCaptureWatchdog$Request.smali",
+    "app/smali/com/cq/popo/PopoDuelBridge$1.smali",
+    "app/smali/com/cq/popo/PopoQuizBridge$2.smali",
+    "app/smali/com/cq/popo/PopoQuizBridge$PendingTap$1.smali",
+    "app/smali/com/cq/popo/PopoQuizBridge$PendingTap$2.smali",
+    "app/smali/com/cq/popo/PopoQuizBridge$PendingTap.smali",
+    "app/smali/com/cq/popo/PopoTownGesture$Pending$1.smali",
+    "app/smali/com/cq/popo/PopoTownGesture$Pending$2.smali",
+    "app/smali/com/cq/popo/PopoTownGesture$Pending.smali",
+    "app/smali/com/cq/popo/ShopItemMatcher$1.smali",
+    "app/smali/com/cq/popo/ShopItemMatcher$2.smali",
+    "app/smali/com/cq/popo/ShopItemMatcher$Variant$1.smali",
+    "app/smali/example/quiz/QuizIntegration$1.smali",
+    "app/smali/example/quiz/QuizIntegration$2.smali"
+  ],
+  "removed": [],
+  "changed": [
+    "app/smali/com/cq/popo/MultiActivity.smali",
+    "app/smali/com/cq/popo/MultiDiagnostics.smali",
+    "app/smali/com/cq/popo/PopoService$FrameRequest.smali",
+    "app/smali/com/cq/popo/PopoService$PendingFarm$1.smali",
+    "app/smali/com/cq/popo/PopoService$PendingFarm.smali",
+    "app/smali/com/cq/popo/PopoService.smali"
+  ],
+  "added": [
+    "app/smali/com/cq/popo/TownMerchantAdapter.smali"
+  ]
+}

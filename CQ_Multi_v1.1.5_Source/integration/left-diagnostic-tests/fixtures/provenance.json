@@ -1,0 +1,98 @@
+{
+  "origin": "User-supplied CQ Multi1.0.8 game-record recorded Thu Oct29 12:51:18 GMT+09:00 2026; exact retained canonical recognition inputs, not full screenshots.",
+  "device": "samsung SM-S948N SDK37",
+  "files": {
+    "report.txt": "5facef6f2345fe4801af189e1f9374d1e4c5d38d7d702b1af878d622f07c73d2",
+    "slot-1.png": "5b934cc71347c5c0ee92ef362b75bed3c0522bf5e741544929dce390e59acee0",
+    "slot-2.png": "c2a182b817a9aaf65d5bccd2072d5921208660e0fc1efc68bb4288a9c10b6ba8",
+    "1310-slot-1.png": "8b47399cb439a146858e57108341308cfa1c277256ea2b46c1409f74f1e0c2c9"
+  },
+  "canonical_dimensions": [
+    1170,
+    540
+  ],
+  "recorded_left_application": [
+    104,
+    84,
+    1147,
+    1080
+  ],
+  "recorded_left_crop": [
+    104,
+    289,
+    1147,
+    875
+  ],
+  "candidate_left_application": [
+    0,
+    84,
+    1147,
+    1080
+  ],
+  "candidate_left_crop": [
+    0,
+    259,
+    1147,
+    904
+  ],
+  "right_application": [
+    1170,
+    84,
+    2205,
+    1080
+  ],
+  "right_crop": [
+    1170,
+    291,
+    2205,
+    873
+  ],
+  "retained_divider_mask_left": [
+    1116,
+    402,
+    1147,
+    678
+  ],
+  "retained_divider_mask_right": [
+    1170,
+    402,
+    1200,
+    678
+  ],
+  "reprojection": "For each new canonical content pixel center, map through candidate physical crop to recorded physical crop and sample only retained old canonical pixels. Unknown physical source is black; no template pasting or missing-pixel synthesis.",
+  "latest_1310": {
+    "origin": "User-supplied CQ Multi1.0.8 game-record recorded Thu Oct29 13:08:27 GMT+09:00 2026; exact latest canonical slot-1 recognition input, not a full physical screenshot.",
+    "source_report_sha256": "6e1deedfcfe4583159b55f8a2aeb6062e253d10148a2df87ae4cd55cef658392",
+    "left_task_and_root": [
+      0,
+      0,
+      1121,
+      1080
+    ],
+    "recorded_left_application": [
+      104,
+      84,
+      1121,
+      1080
+    ],
+    "recorded_left_crop": [
+      104,
+      296,
+      1121,
+      868
+    ],
+    "candidate_left_application": [
+      0,
+      84,
+      1121,
+      1080
+    ],
+    "candidate_left_crop": [
+      0,
+      267,
+      1121,
+      897
+    ],
+    "limitation": "Offline retained-pixel reprojection only; unseen source strips remain black. Bilinear TOWN and nearest UNKNOWN are sampling trials, not fresh capture or on-device recovery proof."
+  }
+}

@@ -1,0 +1,1 @@
+package android.view.accessibility; public class AccessibilityNodeInfo {public String pkg;public AccessibilityWindowInfo owner;public AccessibilityNodeInfo(String p){pkg=p;}public CharSequence getPackageName(){return pkg;}public int getWindowId(){return owner==null?-1:owner.id;}public AccessibilityWindowInfo getWindow(){return owner;} }

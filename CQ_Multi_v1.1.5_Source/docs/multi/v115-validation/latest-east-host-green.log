@@ -1,0 +1,17 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+pane=1 stage_id=4 raw=RECOVERY refined=STAGE
+PASS pane=1 stage_id=4 target=prepare xy=625.5,301.0
+pane=2 stage_id=4 raw=RECOVERY refined=STAGE
+PASS pane=2 stage_id=4 target=prepare xy=625.5,301.0
+pane=1 stage_id=5 raw=RECOVERY refined=STAGE
+PASS pane=1 stage_id=5 target=stage2 xy=183.0,162.5
+pane=2 stage_id=5 raw=RECOVERY refined=STAGE
+PASS pane=2 stage_id=5 target=stage2 xy=183.0,162.5
+pane=1 stage_id=6 raw=RECOVERY refined=STAGE
+PASS pane=1 stage_id=6 target=stage3 xy=183.0,211.5
+pane=2 stage_id=6 raw=RECOVERY refined=STAGE
+PASS pane=2 stage_id=6 target=stage3 xy=183.0,211.5
+PASS latest actual eastern stage through production inspect/frameReady/PendingFarm in both panes, all3 saved choices; simulated transport is not physical-device verification.

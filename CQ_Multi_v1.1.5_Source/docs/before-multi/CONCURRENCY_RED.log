@@ -1,0 +1,9 @@
+Exception in thread "main" java.lang.AssertionError: concurrent old/new service recognition corrupted state at trial 0
+	at com.cq.popo.QuizCaptureConcurrencyTest.main(QuizCaptureConcurrencyTest.java:35)
+Caused by: java.lang.NullPointerException: Cannot invoke "[D.clone()" because "<parameter4>" is null
+	at kr.cq.common.quiz.QuizVision$Observation.<init>(QuizVision.java:60)
+	at kr.cq.common.quiz.QuizVision$Observation.<init>(QuizVision.java:46)
+	at kr.cq.common.quiz.QuizVision.inspect(QuizVision.java:180)
+	at com.cq.popo.QuizCaptureSession.inspect(QuizCaptureSession.java:50)
+	at com.cq.popo.QuizCaptureConcurrencyTest$1.run(QuizCaptureConcurrencyTest.java:24)
+	at java.base/java.lang.Thread.run(Thread.java:840)

@@ -1,0 +1,36 @@
+{
+  "version": "2.0.2",
+  "java8_source_build": true,
+  "fresh_full_build_exit_code": 0,
+  "canonical_video_frames": 105,
+  "production_capture_full_video_frames": 105,
+  "production_capture_packaged_holdout_frames": 6,
+  "actual_elapsed_host_freshness_ms": 600,
+  "input_score_threshold": 0.58,
+  "input_margin_threshold": 0.1,
+  "confidence_thresholds_lowered": false,
+  "physical_device_tested": false,
+  "tv4617_forced_answer": false,
+  "new_quiz_product_java_files": 10,
+  "product_source_sha256": {
+    "quiz-core/src/main/java/kr/cq/common/quiz/QuizFrameCache.java": "2c282b31909914689b5bb1c866f31ec9ed858a0498f9bb1d4df112d8146eb53d",
+    "quiz-core/src/main/java/kr/cq/common/quiz/QuizTemplates.java": "d534c096f1734315a47cbac6c002cc82b5e44e427f06e792f98023ab08332391",
+    "quiz-core/src/main/java/kr/cq/common/quiz/QuizVision.java": "d6bdde90086f7c8b28c445de0fc905fea09b496426c6e12a5f8b866fe14f6ca1",
+    "quiz-core/src/main/java/kr/cq/common/quiz/PortraitMatcher.java": "6e823f2ad8c76c7d0274e9c84f32cee2629f471be80797cdd07a16ed85d01062",
+    "quiz-core/src/main/java/kr/cq/common/quiz/QuizGate.java": "cae0c5c7f07ee787093de983a8036f0bb8e98677a2bdb970216dce5620fb544c",
+    "quiz-core/src/main/java/kr/cq/common/quiz/Frame.java": "d8c4cf8ede47b98f20d7b3c96b221f8a66d1a0dfe700647af4b226f114ebb113",
+    "integration-example/src/main/java/example/quiz/QuizIntegration.java": "323b6cfb0199b13e16dac17d3d1e4ab322c14ec9099bbd7a90e2ddd3419f478c",
+    "integration-example/src/main/java/example/quiz/QuizEvidence.java": "2c8597371a766fb34f957d811c93583caa027a75a6e9ed52cce1d6aa23051f67",
+    "integration-example/src/main/java/example/quiz/CenteredCropCoordinates.java": "00828d84944d248a4e3159f0308711fab49d0db8c45761dca67ffcf101c52c2e",
+    "compatibility/src/main/java/example/quiz/FishingQuizAdapter.java": "354a36aa4bf68efaec6a34017a7078a6230a2beb265062aa47f3cbc65e5dabda"
+  },
+  "dist_sha256": {
+    "cq-quiz-integration-2.0.2.jar": "ebef5e897373d2a84cf9044bfe728506b420012859ee0bcafa9baf4be57682f0",
+    "cq-quiz-core-2.0.2.jar": "77eeb91ccd3ddd0e08a5e6f0e976ff409d26d1de3ad8f1de42816f2c9f19e313"
+  },
+  "limitations": [
+    "Desktop Java and recorded frames only; no Android device test.",
+    "TV4617 localization/low confidence is not forced into an answer.",
+    "Whole-frame preprocessing wall time can exceed comparison slice; input freshness still checked."
+  ]
+}

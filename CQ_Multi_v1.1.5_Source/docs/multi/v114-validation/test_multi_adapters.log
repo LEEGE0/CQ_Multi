@@ -1,0 +1,38 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS TouchQueueAcceptanceTest: 11 assertions
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS RecognitionIsolationTest: 4 assertions
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS QuizQueueFreshnessTest: 12 assertions
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS DuelOverlayEvidenceTest: 30 assertions
+PASS multi-binding: 23 assertions
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS QuizHostDeliveryTest: 68 assertions
+PASS DuelBridgeRuntimeTest: 756 assertions
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS TouchDeliveryTest: 25 assertions
+PASS TouchRuntimeTest: 19 assertions
+PASS TouchClockTest: 91 assertions
+PASS TouchOrderingTest: 25 assertions
+PASS TapRandomizationTest: 230 assertions
+PASS DelayedFlowTest: 51 assertions
+PASS StartCompletionTest: 227 assertions

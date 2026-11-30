@@ -1,0 +1,1 @@
+package android.content; import android.content.res.AssetManager; public class Context { public Object getSystemService(String name){return null;} public SharedPreferences getSharedPreferences(String n,int m){return null;} public AssetManager getAssets(){return new AssetManager();} public String getPackageName(){return "com.cq.popo";} }

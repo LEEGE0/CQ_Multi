@@ -1,0 +1,20 @@
+{
+  "source_sha256": {
+    "integration/shop-item-integration-tests/tests/com/cq/popo/ShopItemIntegrationTest.java": "d8bf62355ca54b6e184846462f1795fad501d927ee8cd355e676a1311f345322",
+    "integration/java/com/cq/popo/ShopViewportAdapter.java": "84f2640ebc9533009db5a18fc9f50fde947aba5d1b42a313ad5433c416b52a39",
+    "integration/java/com/cq/popo/ShopItemMatcher.java": "d12edd18db85473043e4ba98ea5487f44cc0380f8854885e93a9fd08b3a5ddb4"
+  },
+  "class_sha256": {
+    "com/cq/popo/ShopItemMatcher$Variant.class": "c8dfd10936a241b3136bb6afdd8c29222318e625d78510d4d11b9d785eb8b32f",
+    "com/cq/popo/ShopItemMatcher$1.class": "6c7149d7f54790b9b4fe39f0afaf9b95527cdce004e4fae3cf861d440546de30",
+    "com/cq/popo/ShopItemMatcher$2.class": "87f72ce3c0d70a48b5e4126a74e1af0055cfc67b182adc2617942f157124dfc4",
+    "com/cq/popo/ShopItemMatcher$Pattern.class": "e88afda01933d3b13d4cb39bacf440b84c776b9407e39e3432b2713277bf27fd",
+    "com/cq/popo/ShopItemMatcher$FrameStats.class": "4f8e9f9863e0d3b5e2f1bf010ce2c9147110a19e60e2bbe3e11d8df9dac663b0",
+    "com/cq/popo/ShopViewportAdapter$1.class": "d1146103734d34f6438b899aac408cbd37ccf31048551854f1bc01dc5b7a5ba4",
+    "com/cq/popo/ShopItemIntegrationTest.class": "e943c64b124db178e207579cbb6cae895918c349da9eabf101cd99d308d9ae9f",
+    "com/cq/popo/ShopItemMatcher$Detection.class": "0ad844eae27f9e80689864d7fda19887b53c9dc0580d45d1862816c68edd9d09",
+    "com/cq/popo/ShopItemMatcher.class": "7687c2d542be0d9790f919d3ff40cdb8fd485e586825a7a8d511fb51ba877c7b",
+    "com/cq/popo/ShopViewportAdapter.class": "db069622ad5cd9d235e5d5c7c6c1363011fdcfa0142a1305ed912f90a80e49f7",
+    "com/cq/popo/ShopViewportAdapter$Result.class": "c49a33b1785d4b6e4c28ad26e68a8e7401ab328ba9f9514f8be6ef5e9ac92305"
+  }
+}

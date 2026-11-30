@@ -1,0 +1,181 @@
+{
+  "version": "1.0.8",
+  "version_code": 10010,
+  "package": "com.cq.popo.multi",
+  "date": "2026-10-29",
+  "standard_test_command": "python3 build.py --tests-only",
+  "standard_test_exit": 0,
+  "test_launchers": [
+    "test_multi_adapters.py",
+    "test_multi_capture_dispatch.py",
+    "test_multi_core.py",
+    "test_multi_delegate_count.py",
+    "test_multi_diagnostics.py",
+    "test_multi_duel_menu_protection.py",
+    "test_multi_duel_tickets.py",
+    "test_multi_export.py",
+    "test_multi_farm_host.py",
+    "test_multi_frame_workers.py",
+    "test_multi_geometry_broker.py",
+    "test_multi_host.py",
+    "test_multi_identity.py",
+    "test_multi_left_diagnostic.py",
+    "test_multi_mask_host.py",
+    "test_multi_metadata.py",
+    "test_multi_occlusion.py",
+    "test_multi_panel.py",
+    "test_multi_panel_controls.py",
+    "test_multi_regions.py",
+    "test_multi_screen_crop.py",
+    "test_multi_shop_item_integration.py",
+    "test_multi_shop_matching.py",
+    "test_multi_shop_viewport.py",
+    "test_multi_town.py",
+    "test_multi_visible_packages.py",
+    "test_multi_window_capture.py"
+  ],
+  "production_compile": "Android API 35 / Java 8 bytecode; generated Smali source fingerprints match",
+  "package_build": "python3 build.py --skip-tests --aapt /path/to/aapt2",
+  "packaging_environment_note": "Bundled aapt extraction lacked execute permission in this environment; extracted same bundled aapt2_64 with mode0755 and passed explicit --aapt.",
+  "landscape": {
+    "source": "provided 4949.jpg; pixels match included regression fixture",
+    "stage_clear_score_before": 0.556481,
+    "stage_clear_score_after": 0.945234,
+    "town_start_score_before": 0.812337,
+    "town_start_score_after": 0.918696,
+    "metadata": "Synthetic missing-overlay-inset and explicit visible bar inputs; no device metadata supplied",
+    "screenshot_assertions": 101,
+    "host_checks": 182
+  },
+  "tickets": {
+    "policy_assertions": 110,
+    "runtime_assertions": 101,
+    "behavior": "Canceled/refused admission followed by confirmed zero returns ENTRY -> MODE -> MAIN -> town; already accepted/admitted last-ticket bouts retained"
+  },
+  "shop": {
+    "farm_host_assertions": 262,
+    "viewport_assertions": 106,
+    "behavior": "Accepted gestures survive source aging/expected transitions; pre-settle captures cannot erase selected product state"
+  },
+  "concurrency": {
+    "new_scenarios": 6,
+    "broker_checks": 116,
+    "offset_60ms_one_second_before": {
+      "shared_batches": 0,
+      "physical_batches": 10
+    },
+    "offset_60ms_one_second_after": {
+      "shared_batches": 8,
+      "completed_sources_each_pane": 7
+    },
+    "stop_restart": "held release strokes reserve Android capacity; active peer retained"
+  },
+  "preserved_original_farm_core_files": 13,
+  "independent_review": "No unresolved findings after atomic metrics fix; isolated host199,mask124,metadata1019,crop101 checks passed",
+  "legacy_standalone_test_note": {
+    "name": "tools/test_duel_bridge.py --scenario all / pendingLoadingSafety geometry",
+    "result": "Old standalone expectation fails before and after ticket fix because Multi intentionally preserves accepted START across geometry. Standard test_multi_adapters.py applies documented geometry expectation, runs full runtime suite and passes."
+  },
+  "new_apk_physical_device_execution_verified": false,
+  "limitations": [
+    "Live OEM status/navigation window titles not verified",
+    "Actual simultaneous gesture delivery to two game processes not tested on device",
+    "Live BUY recognition and completed purchase not verified"
+  ],
+  "signature": "v1/v2/v3 verified for API18-23/24-27/28-34 respectively",
+  "signer_certificate_sha256": "b710507fb15bbe2dfb1f7a7f171e4c597f3529666a0dded98a30cbadffe01480",
+  "apk_sha256": "434bd020cfbc10b5cd5e8c869f9ae002c4344188873bd37265b8052c3abdba46",
+  "same_version_shop_update": true,
+  "shop_matcher": {
+    "source_sha256": "d12edd18db85473043e4ba98ea5487f44cc0380f8854885e93a9fd08b3a5ddb4",
+    "unit_assertions": 299,
+    "independent_assertions": 562,
+    "independent_trials": 67,
+    "transformed_positives_before": 4,
+    "transformed_positives_after": 40,
+    "transformed_positive_total": 40,
+    "negative_scope_and_conflict_trials": 27,
+    "width_scale_range": [
+      0.7,
+      1.5
+    ],
+    "height_scale_range": [
+      0.7,
+      1.5
+    ],
+    "scale_search": "icons .05 steps; words every integer width and .05 height steps",
+    "template_and_core_changes": 0,
+    "initialization": "two independent adapters warm up on existing template-loading worker, before any screenshot",
+    "warmed_host_jvm_adapter_median_ms": 110.8,
+    "warmed_host_jvm_adapter_p95_ms": 465.1,
+    "warmed_host_jvm_adapter_max_ms": 669.8,
+    "phone_latency_measured": false,
+    "scope": "only trusted SHOP products or BUY itemType; original scene titles still required",
+    "imagery": "independent simulated background/scale/aspect transformations; no live BUY/device-purchase claim"
+  },
+  "verification_coverage": "Complete direct output captured:27/27launchers PASS and Completed27 footer",
+  "delegate_count_update": {
+    "maximum_required": false,
+    "successful_drag_required_before_start": true,
+    "completion_evidence": "matching Android gesture callback while run/generation/action ownership remains current",
+    "rejected_or_cancelled": "retry on fresh DELEGATE, no attempt limit",
+    "one_completed_partial_drag": "allow original START while maxOn=false",
+    "helper_checks": 763,
+    "production_host_checks": 446,
+    "deterministic_coordinate_cases": 25,
+    "core_abi_references": 65,
+    "duration_ms": 520,
+    "settle_delay_ms": 1400,
+    "coordinate_jitter": "disabled only for managed repeat-count drag",
+    "game_numeric_slider_value_verified": false
+  },
+  "left_diagnostic_update": {
+    "diagnostic": "User game-record 2026-10-29 12:51:18 KST, Samsung SM-S948N SDK37",
+    "left_decisions": {
+      "UNKNOWN_NONE": 24,
+      "broker_submissions": 0,
+      "sampled_frame_age_ms": [
+        144,
+        152
+      ]
+    },
+    "right_decisions": {
+      "TOWN_SWIPE": 5
+    },
+    "recorded_left_crop": [
+      104,
+      289,
+      1147,
+      875
+    ],
+    "corrected_left_crop": [
+      0,
+      259,
+      1147,
+      904
+    ],
+    "right_crop_unchanged": [
+      1170,
+      291,
+      2205,
+      873
+    ],
+    "cause": "Display camera safe inset104 was applied as full viewport clipping; bar geometry and physical camera bounds now independent",
+    "display_snapshot": "One WindowMetrics per scan; either bar or physical-cutout read failure makes scan unavailable; normal refresh retries",
+    "cutouts": "Copied exact physical bounds enter per-scan masks and input path guards, never a full-layout camera inset",
+    "host_checks": 199,
+    "native_mask_checks": 124,
+    "mask_mutations_rejected": 13,
+    "independent_pixel_checks": 40,
+    "retained_pixel_marker_before": 0.756876,
+    "retained_pixel_marker_after": 0.875286,
+    "unchanged_marker_gate": 0.89,
+    "reprojected_saved_left_classification": "UNKNOWN: missing source strips remain black; no synthesis or threshold reduction",
+    "new_full_device_capture_verified": false
+  },
+  "clean_source_rebuild": {
+    "passed": true,
+    "payload_entries_identical": 51,
+    "clean_apk_sha256": "f9519da9c363b7b7e9fb20fb23cdfc6bb520a27e1867f042bc2bcfe62e8ab1da"
+  }
+}

@@ -1,0 +1,39 @@
+크퀘 포포작 v2.0 검증 기록 — 2026-10-23
+
+요청: 기존 포포작 APK 메인 + 퀴즈 모듈 통합, v2.0, 새 서명 설치.
+원본 입력: inputs/CQ_Popo_v0.1.9.apk, inputs/CQ_Quiz_Module_v0.1.16_Source.zip
+
+TDD RED: 새 worker-observation 진입점이 없는 원래 연결 예제에 새 검사를 실행.
+결과: AssertionError: missing worker-observation entry point (예상 실패).
+TDD GREEN: onObservation 진입점 및 요청별 콜백 식별자를 추가.
+결과: PopoQuizIntegrationTest: 45 checks passed.
+
+python build.py
+QuizModuleTest: 66 checks passed (synthetic/state tests)
+IntegrationTest: 18 checks passed (synthetic host/mapping)
+PopoQuizIntegrationTest: 45 checks passed
+IntegrationTest against updated wiring: 18 checks passed
+Apktool 2.11.1: Smali assembly, aapt2 resources, APK packaging PASS.
+Apksig: APK verified under manifest minSdk 30/targetSdk 34 using v3.
+Individual verification: API 18–23 v1 PASS; API 24–27 v2 PASS; API 28–34 v3 PASS.
+
+Final APK decoded successfully using Apktool 2.11.1.
+Manifest: label 크퀘 포포작, package com.cq.popo, versionName 2.0, versionCode 200.
+DEX SHA-1 signature and Adler-32 checksum PASS.
+resources.arsc stored uncompressed and aligned to 4-byte boundary PASS.
+Original Smali: 33 classes unchanged, 4 documented hook/metadata classes changed.
+Quiz core Smali: 10 classes byte-identical to supplied reference.
+Original assets: 42 entries byte-identical.
+Compile-only stub classes excluded from added bridge DEX and original classes retained.
+
+Independent reviewer: no Critical/Important/Minor integration defects identified.
+Independent execution: new 45 checks and original 18 integration checks PASS.
+Review limits: no Android runtime/ART verification, no real screenshot accuracy or latency measurement,
+and no OEM accessibility gesture test. Signing and documentation checked separately after review.
+
+Build-tool diagnostic resolved: Apktool bundles Baksmali library without executable Main entrypoint.
+Bridge DEX is therefore decoded through Apktool's supported APK decoder, not a nonexistent CLI.
+
+See VALIDATION.json for final delivered APK SHA-256 and exact preservation summary.
+
+Clean archive check: extracted the deliverable source ZIP into a new directory; all tests, APK build, included key reuse and v1/v2/v3 signature checks PASS.

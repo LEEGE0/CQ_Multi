@@ -1,0 +1,106 @@
+[
+  {
+    "file": "Action$Kind.smali",
+    "source_sha256": "6f2d10ac9fc116f64e0a7f2659662c83bf880681fc1f9a1166e03cb659fb51e3",
+    "apk_smali_sha256": "6f2d10ac9fc116f64e0a7f2659662c83bf880681fc1f9a1166e03cb659fb51e3",
+    "exact_equal": true,
+    "all_method_blocks_equal": true,
+    "source_methods": 4
+  },
+  {
+    "file": "Action.smali",
+    "source_sha256": "95794deb7a7ee01480dd190ec86f8e68c740f0e004f81dcfc7a1ac6e2f5775af",
+    "apk_smali_sha256": "95794deb7a7ee01480dd190ec86f8e68c740f0e004f81dcfc7a1ac6e2f5775af",
+    "exact_equal": true,
+    "all_method_blocks_equal": true,
+    "source_methods": 6
+  },
+  {
+    "file": "Controller.smali",
+    "source_sha256": "95be94d965dfffd7f27b577d295b71db33ea88b8f409d6390fd40a3681fe0df8",
+    "apk_smali_sha256": "95be94d965dfffd7f27b577d295b71db33ea88b8f409d6390fd40a3681fe0df8",
+    "exact_equal": true,
+    "all_method_blocks_equal": true,
+    "source_methods": 16
+  },
+  {
+    "file": "Matcher$Match.smali",
+    "source_sha256": "a219090ce11c20121eab9f98a35ddf11c2cbab9aeb2d899428c41e5d3485341a",
+    "apk_smali_sha256": "a219090ce11c20121eab9f98a35ddf11c2cbab9aeb2d899428c41e5d3485341a",
+    "exact_equal": true,
+    "all_method_blocks_equal": true,
+    "source_methods": 2
+  },
+  {
+    "file": "Matcher.smali",
+    "source_sha256": "6cd67772213849b01be0948b9b9fecffcbba3471ed0e32e2de8678ab3da05b76",
+    "apk_smali_sha256": "6cd67772213849b01be0948b9b9fecffcbba3471ed0e32e2de8678ab3da05b76",
+    "exact_equal": true,
+    "all_method_blocks_equal": true,
+    "source_methods": 3
+  },
+  {
+    "file": "Observation$Point.smali",
+    "source_sha256": "b9056aafe483a9c5b90c2155448df868ebed47c76d05a8bb7e1671cf6493e2af",
+    "apk_smali_sha256": "b9056aafe483a9c5b90c2155448df868ebed47c76d05a8bb7e1671cf6493e2af",
+    "exact_equal": true,
+    "all_method_blocks_equal": true,
+    "source_methods": 1
+  },
+  {
+    "file": "Observation$Product.smali",
+    "source_sha256": "73b619a058894b03515f3324c333ebb8bb70c3341dbd7e4c2a32db2d439e0131",
+    "apk_smali_sha256": "73b619a058894b03515f3324c333ebb8bb70c3341dbd7e4c2a32db2d439e0131",
+    "exact_equal": true,
+    "all_method_blocks_equal": true,
+    "source_methods": 2
+  },
+  {
+    "file": "Observation$Screen.smali",
+    "source_sha256": "fb587a528f7f93849c9b9ec2be2878ee051e17bd5686dd9ed57d0401aab76916",
+    "apk_smali_sha256": "fb587a528f7f93849c9b9ec2be2878ee051e17bd5686dd9ed57d0401aab76916",
+    "exact_equal": true,
+    "all_method_blocks_equal": true,
+    "source_methods": 4
+  },
+  {
+    "file": "Observation.smali",
+    "source_sha256": "bf27adddedda2477efd1103ce6b12b89443a17b7512cf1a2f404741b5e9804cf",
+    "apk_smali_sha256": "c49541c3f1b0c29d6a819263e1c2867a6b81deed7a07a46242a92b70632bae29",
+    "exact_equal": false,
+    "all_method_blocks_equal": true,
+    "source_methods": 7
+  },
+  {
+    "file": "Recognizer$$ExternalSyntheticLambda0.smali",
+    "source_sha256": "e0602f98b9988f4ebfebd1cb699817eb28a799f55b8be43073bfcb2e94160c14",
+    "apk_smali_sha256": "e0602f98b9988f4ebfebd1cb699817eb28a799f55b8be43073bfcb2e94160c14",
+    "exact_equal": true,
+    "all_method_blocks_equal": true,
+    "source_methods": 2
+  },
+  {
+    "file": "Recognizer.smali",
+    "source_sha256": "16889c309b82cb2be3694eb0a8404040bf7454752ae6cfc3b777932f6e9709c0",
+    "apk_smali_sha256": "16889c309b82cb2be3694eb0a8404040bf7454752ae6cfc3b777932f6e9709c0",
+    "exact_equal": true,
+    "all_method_blocks_equal": true,
+    "source_methods": 19
+  },
+  {
+    "file": "RgbImage.smali",
+    "source_sha256": "a6a1fcd3656dbf76a14b961d00651868b9d8088b6f351f08595d80e23c98af03",
+    "apk_smali_sha256": "a6a1fcd3656dbf76a14b961d00651868b9d8088b6f351f08595d80e23c98af03",
+    "exact_equal": true,
+    "all_method_blocks_equal": true,
+    "source_methods": 5
+  },
+  {
+    "file": "SessionGate.smali",
+    "source_sha256": "ad6b3e68e3f28eb5608fa061cd98d033eaf3777572cf70bdc4d57ecfea7d7ad8",
+    "apk_smali_sha256": "ad6b3e68e3f28eb5608fa061cd98d033eaf3777572cf70bdc4d57ecfea7d7ad8",
+    "exact_equal": true,
+    "all_method_blocks_equal": true,
+    "source_methods": 7
+  }
+]

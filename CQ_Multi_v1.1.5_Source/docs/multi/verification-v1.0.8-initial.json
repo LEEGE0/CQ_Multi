@@ -1,0 +1,89 @@
+{
+  "version": "1.0.8",
+  "version_code": 10010,
+  "package": "com.cq.popo.multi",
+  "date": "2026-10-29",
+  "standard_test_command": "python3 build.py --tests-only",
+  "standard_test_exit": 0,
+  "test_launchers": [
+    "test_multi_adapters.py",
+    "test_multi_capture_dispatch.py",
+    "test_multi_core.py",
+    "test_multi_diagnostics.py",
+    "test_multi_duel_menu_protection.py",
+    "test_multi_duel_tickets.py",
+    "test_multi_export.py",
+    "test_multi_farm_host.py",
+    "test_multi_frame_workers.py",
+    "test_multi_geometry_broker.py",
+    "test_multi_host.py",
+    "test_multi_identity.py",
+    "test_multi_mask_host.py",
+    "test_multi_metadata.py",
+    "test_multi_occlusion.py",
+    "test_multi_panel.py",
+    "test_multi_panel_controls.py",
+    "test_multi_regions.py",
+    "test_multi_screen_crop.py",
+    "test_multi_shop_viewport.py",
+    "test_multi_town.py",
+    "test_multi_visible_packages.py",
+    "test_multi_window_capture.py"
+  ],
+  "production_compile": "Android API 35 / Java 8 bytecode; generated Smali source fingerprints match",
+  "package_build": "python3 build.py --skip-tests --aapt /path/to/aapt2",
+  "packaging_environment_note": "Bundled aapt extraction lacked execute permission in this environment; extracted same bundled aapt2_64 with mode0755 and passed explicit --aapt.",
+  "landscape": {
+    "source": "provided 4949.jpg; pixels match included regression fixture",
+    "stage_clear_score_before": 0.556481,
+    "stage_clear_score_after": 0.945234,
+    "town_start_score_before": 0.812337,
+    "town_start_score_after": 0.918696,
+    "metadata": "Synthetic missing-overlay-inset and explicit visible bar inputs; no device metadata supplied",
+    "screenshot_assertions": 101,
+    "host_checks": 182
+  },
+  "tickets": {
+    "policy_assertions": 110,
+    "runtime_assertions": 101,
+    "behavior": "Canceled/refused admission followed by confirmed zero returns ENTRY -> MODE -> MAIN -> town; already accepted/admitted last-ticket bouts retained"
+  },
+  "shop": {
+    "farm_host_assertions": 262,
+    "viewport_assertions": 106,
+    "behavior": "Accepted gestures survive source aging/expected transitions; pre-settle captures cannot erase selected product state"
+  },
+  "concurrency": {
+    "new_scenarios": 6,
+    "broker_checks": 116,
+    "offset_60ms_one_second_before": {
+      "shared_batches": 0,
+      "physical_batches": 10
+    },
+    "offset_60ms_one_second_after": {
+      "shared_batches": 8,
+      "completed_sources_each_pane": 7
+    },
+    "stop_restart": "held release strokes reserve Android capacity; active peer retained"
+  },
+  "preserved_original_farm_core_files": 13,
+  "independent_review": "No critical, important, or minor findings; isolated broker/farm/ticket/screenshot suites passed",
+  "legacy_standalone_test_note": {
+    "name": "tools/test_duel_bridge.py --scenario all / pendingLoadingSafety geometry",
+    "result": "Old standalone expectation fails before and after ticket fix because Multi intentionally preserves accepted START across geometry. Standard test_multi_adapters.py applies documented geometry expectation, runs full runtime suite and passes."
+  },
+  "new_apk_physical_device_execution_verified": false,
+  "limitations": [
+    "Live OEM status/navigation window titles not verified",
+    "Actual simultaneous gesture delivery to two game processes not tested on device",
+    "Live BUY recognition and completed purchase not verified"
+  ],
+  "signature": "v1/v2/v3 verified for API18-23/24-27/28-34 respectively",
+  "signer_certificate_sha256": "b710507fb15bbe2dfb1f7a7f171e4c597f3529666a0dded98a30cbadffe01480",
+  "apk_sha256": "9f0477e8919df5983ed39ab6097c292dbdb852679c678136447e870b508ef163",
+  "clean_source_rebuild": {
+    "passed": true,
+    "payload_entries_identical": 51,
+    "clean_apk_sha256": "11f988da9f7b62b3a2d86095e6e200c8d1ef83cb79b4f7fd7a9b742761e9b448"
+  }
+}

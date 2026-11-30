@@ -1,0 +1,12 @@
+{
+  "source": "User R1 diagnostic game-record/slot-1.png",
+  "capturedAt": 1207861223,
+  "recorded": "2026-10-29 14:46:02 GMT+09:00",
+  "build": "20261029-R1",
+  "dimensions": [
+    1170,
+    540
+  ],
+  "sha256": "dc916e03ef8588a6127d5c6ab10fec6bd320f8c2152177f1a288d8e5e1a8a3eb",
+  "label": "Actual disabled duel ENTRY; visible ticket HUD0/6 and no-ticket warning. Original diagnostic pixels retained without edits."
+}

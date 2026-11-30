@@ -1,0 +1,72 @@
+PASS CoreTest: 226 assertions
+PASS AsyncFrameGateTest: 7 assertions
+PASS CombatContinuityTest: 101 assertions
+PASS CombatInputGateTest: 92 assertions
+PASS InputLeaseTest: 16 assertions
+main_001.jpg => MAIN tickets=null confidence=0.899
+mode_002.jpg => MODE_SELECT tickets=null confidence=0.854
+mode_003.jpg => MODE_SELECT tickets=null confidence=0.838
+entry_10_image.png => ENTRY tickets=10 confidence=0.918
+entry_8_user_4767.png => ENTRY tickets=8 confidence=0.842
+entry_6_user_4793.png => ENTRY tickets=6 confidence=0.842
+entry_8_user_4767_q75.jpg => ENTRY tickets=8 confidence=0.811
+synthetic_entry_0_q75.jpg => ENTRY tickets=0 confidence=0.912
+synthetic_entry_1_q75.jpg => ENTRY tickets=1 confidence=0.912
+entry_8_user_4767_q90.jpg => ENTRY tickets=8 confidence=0.829
+synthetic_entry_0_q90.jpg => ENTRY tickets=0 confidence=0.955
+synthetic_entry_1_q90.jpg => ENTRY tickets=1 confidence=0.955
+entry_9_045.jpg => ENTRY tickets=9 confidence=0.955
+entry_9_046.jpg => ENTRY tickets=9 confidence=0.962
+entry_9_047.jpg => ENTRY tickets=9 confidence=0.958
+opponent_010.jpg => OPPONENT tickets=null confidence=0.958
+counter_8_47_25.png => OPPONENT tickets=null confidence=0.898
+team_014.jpg => TEAM tickets=null confidence=0.973
+team_019.jpg => TEAM tickets=null confidence=0.979
+team_050.jpg => TEAM tickets=null confidence=0.977
+team_start_v018/team_android.png => TEAM tickets=null confidence=0.766
+team_start_v018/team_q75_android.png => TEAM tickets=null confidence=0.758
+loading_027.jpg => LOADING tickets=null confidence=0.870
+loading_029.jpg => LOADING tickets=null confidence=0.992
+loading_051.jpg => LOADING tickets=null confidence=0.867
+loading_055.jpg => LOADING tickets=null confidence=0.977
+battle_035.jpg => BATTLE tickets=null confidence=0.894
+battle_039.jpg => BATTLE tickets=null confidence=0.777
+battle_057.jpg => BATTLE tickets=null confidence=0.867
+battle_063.jpg => BATTLE tickets=null confidence=0.740
+win_041.jpg => WIN tickets=null confidence=0.738
+win_042.jpg => WIN tickets=null confidence=0.688
+win_064.jpg => WIN tickets=null confidence=0.712
+win_066.jpg => WIN tickets=null confidence=0.647
+win_user_4803.png => WIN tickets=null confidence=0.744
+result_044.jpg => RESULT tickets=null confidence=0.953
+quiz_007.jpg => QUIZ tickets=null confidence=0.997
+goddess_016.jpg => UNKNOWN tickets=null confidence=0.000
+goddess_018.jpg => UNKNOWN tickets=null confidence=0.000
+synthetic_entry_0.png => ENTRY tickets=0 confidence=1.000
+synthetic_entry_1.png => ENTRY tickets=1 confidence=1.000
+synthetic_entry_2.png => ENTRY tickets=2 confidence=1.000
+synthetic_entry_3.png => ENTRY tickets=3 confidence=1.000
+synthetic_entry_4.png => ENTRY tickets=4 confidence=1.000
+synthetic_entry_5.png => ENTRY tickets=5 confidence=1.000
+synthetic_entry_6.png => ENTRY tickets=6 confidence=1.000
+synthetic_entry_7.png => ENTRY tickets=7 confidence=1.000
+synthetic_entry_8.png => ENTRY tickets=8 confidence=1.000
+synthetic_blank_numerator.png => ENTRY tickets=null confidence=1.000
+synthetic_missing_context.png => ENTRY tickets=null confidence=1.000
+synthetic_garbage_numerator.png => ENTRY tickets=null confidence=1.000
+synthetic_black.png => UNKNOWN tickets=null confidence=0.000
+synthetic_yellow.png => UNKNOWN tickets=null confidence=0.000
+PASS VisionTest: 241 assertions
+PASS TicketReaderRegressionTest: 124 assertions
+PASS TicketAvailabilityTest: 65 assertions
+PASS ForegroundPolicyTest: 48 assertions
+PASS LoadingStartTest: 114 assertions
+PASS EmptyResultTest: 146 assertions
+PASS MenuTargetsTest: 28 assertions
+PASS TouchDeliveryTest: 25 assertions
+PASS TouchRuntimeTest: 19 assertions
+PASS TouchClockTest: 91 assertions
+PASS TouchOrderingTest: 25 assertions
+PASS TapRandomizationTest: 230 assertions
+PASS DelayedFlowTest: 51 assertions
+PASS StartCompletionTest: 227 assertions

@@ -1,0 +1,15 @@
+MultiMaskHostTest: 125 checks passed (production bodies; Android boundaries doubled)
+MUTATION KILLED camera-safe-area-used-as-viewport: Exception in thread "main" java.lang.AssertionError: recorded camera safeInsetLeft104 cannot become a full-height game viewport inset
+MUTATION KILLED physical-cutout-bounds-aliased: Exception in thread "main" java.lang.AssertionError: captured cutout bounds cannot alias WindowInsets observations
+MUTATION KILLED display-insets-ignored: Exception in thread "main" java.lang.AssertionError: recorded camera safeInsetLeft104 cannot become a full-height game viewport inset
+MUTATION KILLED native-offset-removed: Exception in thread "main" java.lang.AssertionError: native offset, disjoint pieces, clipping and every hole pixel are exact
+MUTATION KILLED exact-region-replaced-by-bounds: Exception in thread "main" java.lang.AssertionError: native offset, disjoint pieces, clipping and every hole pixel are exact
+MUTATION KILLED failed-mask-bitmap-leaked: Exception in thread "main" java.lang.AssertionError: drawing failure recycles new result exactly once
+MUTATION KILLED metadata-age-ignored: Exception in thread "main" java.lang.AssertionError: metadata older than 1200ms blocks frame and path
+MUTATION KILLED package-check-removed: Exception in thread "main" java.lang.AssertionError: changed package cannot reuse capture
+MUTATION KILLED geometry-check-removed: Exception in thread "main" java.lang.AssertionError: changed window geometry cannot reuse capture
+MUTATION KILLED frame-mask-equality-removed: Exception in thread "main" java.lang.AssertionError: changed foreign pixels reject an old captured frame
+MUTATION KILLED live-path-mask-removed: Exception in thread "main" java.lang.AssertionError: blocked pixel tap rejected
+MUTATION KILLED mask-generation-not-advanced: Exception in thread "main" java.lang.AssertionError: A to B to A cannot revalidate old A evidence
+MUTATION KILLED mask-broker-cancel-removed: Exception in thread "main" java.lang.AssertionError: every mask change cancels broker and pending farm work
+Mutation checks: 13/13 production regressions rejected

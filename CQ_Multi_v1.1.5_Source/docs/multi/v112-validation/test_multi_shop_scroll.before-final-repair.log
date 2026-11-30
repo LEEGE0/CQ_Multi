@@ -1,0 +1,31 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+Exception in thread "main" java.lang.NoClassDefFoundError: com/cq/popo/ShopItemMatcher$FrameStats
+	at com.cq.popo.ShopItemMatcher.refine(ShopItemMatcher.java:72)
+	at com.cq.popo.ShopViewportAdapter.inspect(ShopViewportAdapter.java:47)
+	at com.cq.popo.PopoService.inspect(PopoService.java:182)
+	at com.cq.popo.ShopScrollHostTest.frame(ShopScrollHostTest.java:21)
+	at com.cq.popo.ShopScrollHostTest.missedInitialResetCannotSkipLeftCatalog(ShopScrollHostTest.java:55)
+	at com.cq.popo.ShopScrollHostTest.main(ShopScrollHostTest.java:141)
+Caused by: java.lang.ClassNotFoundException: com.cq.popo.ShopItemMatcher$FrameStats
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 6 more
+Traceback (most recent call last):
+  File "/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/tools/test_multi_shop_scroll.py", line 4, in <module>
+    runpy.run_path(str(Path(__file__).resolve().parents[1]/'integration/shop-scroll-tests/run.py'),run_name='__main__')
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/shop-scroll-tests/run.py", line 31, in <module>
+    subprocess.run([str(java),'-Xverify:all','-Djava.awt.headless=true','-cp',str(jar)+os.pathsep+str(out),'com.cq.popo.ShopScrollHostTest',str(root)],cwd=root,check=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/workspace/scratch/d2cabf69db98/deps-20261111/jdk/bin/java', '-Xverify:all', '-Djava.awt.headless=true', '-cp', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/integration/shop-viewport-tests/provenance/v105-core-original.jar:/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source/build/shop-scroll-host-tests', 'com.cq.popo.ShopScrollHostTest', '/workspace/scratch/d2cabf69db98/v112-work/CQ_Multi_v1.1.2_Source']' returned non-zero exit status 1.

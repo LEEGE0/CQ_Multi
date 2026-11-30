@@ -1,0 +1,356 @@
+{
+  "normalization": "1170x540, bilinear; patches tolerate \u00b12 px; loading title slides 0..48 px right",
+  "screen_templates": [
+    {
+      "screen": "MAIN",
+      "source": "upload/01-4747.jpg",
+      "patches": [
+        [
+          340,
+          174,
+          130,
+          42,
+          0,
+          0.1
+        ],
+        [
+          160,
+          494,
+          85,
+          33,
+          0,
+          0.1
+        ]
+      ]
+    },
+    {
+      "screen": "MODE_SELECT",
+      "source": "upload/02-4749.jpg",
+      "patches": [
+        [
+          280,
+          341,
+          75,
+          32,
+          0,
+          0.1
+        ],
+        [
+          552,
+          341,
+          75,
+          32,
+          0,
+          0.1
+        ]
+      ]
+    },
+    {
+      "screen": "ENTRY",
+      "source": "tmp/video/frame_004.jpg",
+      "patches": [
+        [
+          732,
+          443,
+          103,
+          42,
+          1,
+          0.39
+        ],
+        [
+          244,
+          52,
+          95,
+          35,
+          0,
+          0.075
+        ]
+      ]
+    },
+    {
+      "screen": "OPPONENT",
+      "source": "tmp/video/frame_009.jpg",
+      "patches": [
+        [
+          732,
+          443,
+          170,
+          42,
+          1,
+          0.39
+        ],
+        [
+          244,
+          52,
+          95,
+          35,
+          0,
+          0.075
+        ]
+      ]
+    },
+    {
+      "screen": "TEAM",
+      "source": "tmp/video/frame_011.jpg",
+      "patches": [
+        [
+          218,
+          15,
+          270,
+          36,
+          0,
+          0.09
+        ],
+        [
+          838,
+          465,
+          62,
+          39,
+          1,
+          0.4
+        ]
+      ]
+    },
+    {
+      "screen": "LOADING",
+      "source": "tmp/video/frame_028.jpg",
+      "patches": [
+        [
+          158,
+          124,
+          188,
+          27,
+          2,
+          0.28
+        ],
+        [
+          158,
+          162,
+          64,
+          44,
+          2,
+          0.28
+        ]
+      ]
+    },
+    {
+      "screen": "BATTLE",
+      "source": "tmp/video/frame_033.jpg",
+      "patches": [
+        [
+          560,
+          0,
+          50,
+          25,
+          0,
+          0.07
+        ],
+        [
+          560,
+          0,
+          50,
+          25,
+          1,
+          0.32
+        ]
+      ]
+    },
+    {
+      "screen": "WIN",
+      "source": "tmp/video/frame_040.jpg",
+      "patches": [
+        [
+          499,
+          231,
+          152,
+          46,
+          3,
+          0.28
+        ]
+      ]
+    },
+    {
+      "screen": "RESULT",
+      "source": "tmp/video/frame_043.jpg",
+      "patches": [
+        [
+          592,
+          423,
+          200,
+          64,
+          1,
+          0.36
+        ],
+        [
+          515,
+          63,
+          141,
+          23,
+          0,
+          0.1
+        ]
+      ]
+    },
+    {
+      "screen": "QUIZ",
+      "source": "tmp/video/frame_005.jpg",
+      "patches": [
+        [
+          515,
+          60,
+          145,
+          31,
+          0,
+          0.1
+        ],
+        [
+          415,
+          92,
+          340,
+          27,
+          0,
+          0.1
+        ]
+      ]
+    }
+  ],
+  "ticket_glyphs": {
+    "0": {
+      "source": "tmp/video/frame_004.jpg",
+      "crop_xyxy": [
+        1091,
+        19,
+        1102,
+        30
+      ]
+    },
+    "1": {
+      "source": "tmp/video/frame_004.jpg",
+      "crop_xyxy": [
+        1084,
+        19,
+        1088,
+        30
+      ]
+    },
+    "2": {
+      "source": "tmp/video/frame_004.jpg",
+      "crop_xyxy": [
+        804,
+        19,
+        815,
+        30
+      ]
+    },
+    "3": {
+      "source": "tmp/video/frame_004.jpg",
+      "crop_xyxy": [
+        761,
+        19,
+        772,
+        30
+      ]
+    },
+    "4": {
+      "source": "tmp/video/frame_004.jpg",
+      "crop_xyxy": [
+        791,
+        19,
+        802,
+        30
+      ]
+    },
+    "5": {
+      "source": "tmp/video/frame_004.jpg",
+      "crop_xyxy": [
+        938,
+        19,
+        949,
+        30
+      ]
+    },
+    "6": {
+      "source": "tmp/video/frame_004.jpg",
+      "crop_xyxy": [
+        778,
+        19,
+        789,
+        30
+      ]
+    },
+    "7": {
+      "source": "tmp/video/frame_004.jpg",
+      "crop_xyxy": [
+        976,
+        19,
+        987,
+        30
+      ]
+    },
+    "8": {
+      "source": "tmp/video/frame_048.jpg",
+      "crop_xyxy": [
+        990,
+        20,
+        1001,
+        31
+      ]
+    },
+    "9": {
+      "source": "tmp/video/frame_043.jpg",
+      "crop_xyxy": [
+        990,
+        20,
+        1001,
+        31
+      ]
+    },
+    "/6": {
+      "source": "tmp/video/frame_004.jpg",
+      "crop_xyxy": [
+        1104,
+        19,
+        1128,
+        30
+      ]
+    }
+  },
+  "native_ticket_glyphs": "tools/source/ticket_hud_{004,043,048}.png: unscaled 2340x80 top strips, FFmpeg at 3,42,47 seconds in 4753.mp4; glyph coordinates are exactly twice the normalized crop. Same-frame /6 supplies an additional native 6 reference.",
+  "runtime": "Pure Java 8, offline; custom pixel data, no PNG decoding or OCR dependency.",
+  "held_out": "See tests/fixtures/PROVENANCE.md. Synthetic counter fixtures use copied genuine game glyphs, never a system font.",
+  "disabled_entry": {
+    "label": "ENTRY_DISABLED",
+    "screen": "ENTRY",
+    "required_ticket_state": "ZERO",
+    "source": "tests/fixtures/entry_empty_v110/actual.png",
+    "source_sha256": "dc916e03ef8588a6127d5c6ab10fec6bd320f8c2152177f1a288d8e5e1a8a3eb",
+    "patches": [
+      [
+        244,
+        52,
+        95,
+        35,
+        0,
+        0.075
+      ],
+      [
+        678,
+        149,
+        151,
+        25,
+        0,
+        0.04
+      ],
+      [
+        770,
+        451,
+        102,
+        31,
+        0,
+        0.03
+      ]
+    ],
+    "generator": "tools/add_disabled_entry_asset.py",
+    "description": "Actual disabled button and no-ticket warning, plus independent native HUD zero. Existing enabled templates unchanged."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "canonical_tools_test_multi_count": 35,
+  "canonical_names_unchanged_from_v113": true,
+  "red": {
+    "red-host-finite.log": "Before production fix: both panes fail to close stable catalog within six fresh delivered frames.",
+    "red-host-available.log": "Before production fix: available ticket fails selection after two original reset swipes.",
+    "red-host.log": "Initial red additionally detects changed merchant gesture duration."
+  },
+  "green": {
+    "green-host.log": {
+      "suite": "MultiFarmHostTest",
+      "assertions": 747
+    },
+    "green-scroll.log": {
+      "suite": "ShopScrollHostTest",
+      "boundary_checks": 1,
+      "compatibility_assertions": 288
+    },
+    "retired-core.log": {
+      "suite": "ShopScrollCoreStateTest",
+      "checks": 157,
+      "released_production_path": false
+    }
+  },
+  "scope": {
+    "production": "PopoService only: removed all ShopScrollGuard wiring; original next, PendingFarm coordinates/duration/settle/cancellation restored.",
+    "retained": "Challenge, TownMerchant, diagnostic traces, availability filter, duel, quiz ownsInput freshness distinction.",
+    "test_honesty": "Actual merchant pixels, original APK core, real production inspect/frameReady/PendingFarm; original available icons pasted on actual merchant photo; synthetic BUY; Android transport double.",
+    "purchase_matrix": "Pane1 ticket and pane2 key. Both panes finite close. Not every type x pane combination.",
+    "limits": "Host delivery does not establish actual Android gestures, live BUY recognition, device performance, or whole-suite success."
+  },
+  "logs": {
+    "green-host.log": {
+      "bytes": 776,
+      "sha256": "fe8e7b09c34453f7211ec7e73fefac9c99c40c87331559c4b529589af8789bff"
+    },
+    "green-scroll.log": {
+      "bytes": 1094,
+      "sha256": "79f97a8283f61f2bed808572f88a9f5aa848da9bf772651d07af6bed2c39db2d"
+    },
+    "red-host-available.log": {
+      "bytes": 400,
+      "sha256": "2ff2178d59862eea37255ff08c2a23526cdc2e266b1fd07a66925dee06cf2516"
+    },
+    "red-host-finite.log": {
+      "bytes": 1916,
+      "sha256": "7d529f5a12f8a7346e32d184be4d327919d1e71f90b4990f423e967e444c8041"
+    },
+    "red-host.log": {
+      "bytes": 1868,
+      "sha256": "86727e59c4619d271bf6a0e8694df1b7035e576ec58c1ca0bf31cf4407edcb20"
+    },
+    "retired-core.log": {
+      "bytes": 798,
+      "sha256": "bbd7d4d6be59189dca39ff419a5560dc361f69e46ed412fbd59f588180b731da"
+    }
+  }
+}
