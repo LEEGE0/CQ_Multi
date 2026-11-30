@@ -58,6 +58,12 @@
 
 .field private targetStage:I
 
+.field private townHop:Z
+
+.field private townHopX:F
+
+.field private townHopY:F
+
 .field public tickets:I
 
 .field private waitTimer:Z
@@ -658,6 +664,166 @@
     return-object p1
 .end method
 
+
+.method private townSearch(Lcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Action;
+    .locals 4
+
+    # Town Popo search: alternate the bottom-right Start and Village buttons.
+    # Returning to the village snaps the view where Popo stands, so no drag is needed.
+    # leftSearchDrags counts Start/Village round trips; rightSearchDrags>=12 means done.
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lcom/cq/popo/core/Controller;->townHop:Z
+
+    iget v0, p0, Lcom/cq/popo/core/Controller;->rightSearchDrags:I
+
+    const/16 v1, 0xc
+
+    if-ge v0, v1, :cond_done
+
+    iget v0, p0, Lcom/cq/popo/core/Controller;->leftSearchDrags:I
+
+    const/4 v1, 0x5
+
+    if-ge v0, v1, :cond_done
+
+    const-string v1, "townStart"
+
+    invoke-virtual {p1, v1}, Lcom/cq/popo/core/Observation;->p(Ljava/lang/String;)Lcom/cq/popo/core/Observation$Point;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_done
+
+    iget v2, p1, Lcom/cq/popo/core/Observation;->width:F
+
+    const/4 v3, 0x0
+
+    cmpg-float v3, v2, v3
+
+    if-lez v3, :cond_done
+
+    iget v3, v1, Lcom/cq/popo/core/Observation$Point;->x:F
+
+    div-float/2addr v3, v2
+
+    iput v3, p0, Lcom/cq/popo/core/Controller;->townHopX:F
+
+    iget v2, p1, Lcom/cq/popo/core/Observation;->height:F
+
+    const/4 v3, 0x0
+
+    cmpg-float v3, v2, v3
+
+    if-lez v3, :cond_done
+
+    iget v3, v1, Lcom/cq/popo/core/Observation$Point;->y:F
+
+    div-float/2addr v3, v2
+
+    iput v3, p0, Lcom/cq/popo/core/Controller;->townHopY:F
+
+    add-int/lit8 v0, v0, 0x1
+
+    iput v0, p0, Lcom/cq/popo/core/Controller;->leftSearchDrags:I
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/cq/popo/core/Controller;->townHop:Z
+
+    const-string v0, "townStart"
+
+    const-string v2, "\ud3ec\ud3ec \ud0d0\uc0c9 \u00b7 \uc2dc\uc791 \ub204\ub978 \ub4a4 \ub9c8\uc744\ub85c \ubcf5\uadc0"
+
+    invoke-static {v0, v1, v2}, Lcom/cq/popo/core/Action;->tap(Ljava/lang/String;Lcom/cq/popo/core/Observation$Point;Ljava/lang/String;)Lcom/cq/popo/core/Action;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_done
+    const/16 v0, 0xc
+
+    iput v0, p0, Lcom/cq/popo/core/Controller;->rightSearchDrags:I
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/cq/popo/core/Controller;->searchingRight:Z
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lcom/cq/popo/core/Controller;->townHop:Z
+
+    const-string v0, "townStart"
+
+    invoke-virtual {p1, v0}, Lcom/cq/popo/core/Observation;->p(Ljava/lang/String;)Lcom/cq/popo/core/Observation$Point;
+
+    move-result-object v1
+
+    const-string v2, "\ud3ec\ud3ec \ud0d0\uc0c9 \uc644\ub8cc \u00b7 \uc6b0\uce21 \ud558\ub2e8 \uc2dc\uc791 \ub204\ub974\uae30"
+
+    invoke-static {v0, v1, v2}, Lcom/cq/popo/core/Action;->tap(Ljava/lang/String;Lcom/cq/popo/core/Observation$Point;Ljava/lang/String;)Lcom/cq/popo/core/Action;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method private townHopReturn(Lcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Action;
+    .locals 4
+
+    # After a search Start tap, press the Village button at the same bottom-right spot.
+    iget-boolean v0, p0, Lcom/cq/popo/core/Controller;->townHop:Z
+
+    if-eqz v0, :cond_none
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lcom/cq/popo/core/Controller;->townHop:Z
+
+    iget v0, p1, Lcom/cq/popo/core/Observation;->width:F
+
+    const/4 v1, 0x0
+
+    cmpg-float v1, v0, v1
+
+    if-lez v1, :cond_none
+
+    iget v1, p1, Lcom/cq/popo/core/Observation;->height:F
+
+    const/4 v2, 0x0
+
+    cmpg-float v2, v1, v2
+
+    if-lez v2, :cond_none
+
+    iget v2, p0, Lcom/cq/popo/core/Controller;->townHopX:F
+
+    mul-float/2addr v0, v2
+
+    iget v2, p0, Lcom/cq/popo/core/Controller;->townHopY:F
+
+    mul-float/2addr v1, v2
+
+    new-instance v2, Lcom/cq/popo/core/Observation$Point;
+
+    invoke-direct {v2, v0, v1}, Lcom/cq/popo/core/Observation$Point;-><init>(FF)V
+
+    const-string v0, "townReturn"
+
+    const-string v1, "\ud3ec\ud3ec \ud0d0\uc0c9 \u00b7 \uc6b0\uce21 \ud558\ub2e8 \ub9c8\uc744 \ub204\ub974\uae30"
+
+    invoke-static {v0, v2, v1}, Lcom/cq/popo/core/Action;->tap(Ljava/lang/String;Lcom/cq/popo/core/Observation$Point;Ljava/lang/String;)Lcom/cq/popo/core/Action;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_none
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
 
 # virtual methods
 .method public isRunning()Z
@@ -1564,6 +1730,15 @@
 
     .line 81
     :pswitch_9
+    invoke-direct {p0, p3}, Lcom/cq/popo/core/Controller;->townHopReturn(Lcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Action;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_town_hop_none
+
+    return-object p1
+
+    :cond_town_hop_none
     iput v5, p0, Lcom/cq/popo/core/Controller;->merchantSamples:I
 
     .line 82
@@ -1706,100 +1881,7 @@
 
     .line 73
     :cond_27
-    iget-boolean p1, p0, Lcom/cq/popo/core/Controller;->searchingRight:Z
-
-    if-nez p1, :cond_29
-
-    const-string p1, "leftEnd"
-
-    invoke-virtual {p3, p1}, Lcom/cq/popo/core/Observation;->has(Ljava/lang/String;)Z
-
-    move-result p1
-
-    if-nez p1, :cond_28
-
-    iget p1, p0, Lcom/cq/popo/core/Controller;->leftSearchDrags:I
-
-    if-lt p1, v6, :cond_29
-
-    :cond_28
-    iput-boolean v7, p0, Lcom/cq/popo/core/Controller;->searchingRight:Z
-
-    .line 74
-    :cond_29
-    iget-boolean p1, p0, Lcom/cq/popo/core/Controller;->searchingRight:Z
-
-    if-eqz p1, :cond_2b
-
-    const-string p1, "rightEnd"
-
-    invoke-virtual {p3, p1}, Lcom/cq/popo/core/Observation;->has(Ljava/lang/String;)Z
-
-    move-result p1
-
-    if-nez p1, :cond_2a
-
-    iget p1, p0, Lcom/cq/popo/core/Controller;->rightSearchDrags:I
-
-    if-lt p1, v6, :cond_2b
-
-    .line 75
-    :cond_2a
-    iput v6, p0, Lcom/cq/popo/core/Controller;->rightSearchDrags:I
-
-    .line 76
-    const-string p1, "townStart"
-
-    const-string p2, "\ud3ec\ud3ec \ud0d0\uc0c9 \uc644\ub8cc \u00b7 \uc6b0\uce21 \ud558\ub2e8 \uc2dc\uc791 \ub204\ub974\uae30"
-
-    invoke-direct {p0, p3, p1, p2}, Lcom/cq/popo/core/Controller;->tap(Lcom/cq/popo/core/Observation;Ljava/lang/String;Ljava/lang/String;)Lcom/cq/popo/core/Action;
-
-    move-result-object p1
-
-    return-object p1
-
-    .line 78
-    :cond_2b
-    iget-boolean p1, p0, Lcom/cq/popo/core/Controller;->searchingRight:Z
-
-    if-eqz p1, :cond_2c
-
-    iget p1, p0, Lcom/cq/popo/core/Controller;->rightSearchDrags:I
-
-    add-int/2addr p1, v7
-
-    iput p1, p0, Lcom/cq/popo/core/Controller;->rightSearchDrags:I
-
-    goto :goto_8
-
-    :cond_2c
-    iget p1, p0, Lcom/cq/popo/core/Controller;->leftSearchDrags:I
-
-    add-int/2addr p1, v7
-
-    iput p1, p0, Lcom/cq/popo/core/Controller;->leftSearchDrags:I
-
-    .line 79
-    :goto_8
-    iget p1, p3, Lcom/cq/popo/core/Observation;->width:F
-
-    iget p2, p3, Lcom/cq/popo/core/Observation;->height:F
-
-    iget-boolean p3, p0, Lcom/cq/popo/core/Controller;->searchingRight:Z
-
-    xor-int/lit8 v0, p3, 0x1
-
-    if-eqz p3, :cond_2d
-
-    const-string p3, "\ud3ec\ud3ec \ud0d0\uc0c9 \u00b7 \ub9c8\uc744 \uc624\ub978\ucabd \ud655\uc778"
-
-    goto :goto_9
-
-    :cond_2d
-    const-string p3, "\ud3ec\ud3ec \ud0d0\uc0c9 \u00b7 \ub9c8\uc744 \uc67c\ucabd \ud655\uc778"
-
-    :goto_9
-    invoke-static {p1, p2, v0, p3}, Lcom/cq/popo/core/Action;->townDrag(FFZLjava/lang/String;)Lcom/cq/popo/core/Action;
+    invoke-direct {p0, p3}, Lcom/cq/popo/core/Controller;->townSearch(Lcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Action;
 
     move-result-object p1
 
@@ -2016,6 +2098,8 @@
     iput-object v1, p0, Lcom/cq/popo/core/Controller;->lastMerchant:Lcom/cq/popo/core/Observation$Point;
 
     iput-boolean v0, p0, Lcom/cq/popo/core/Controller;->maximumAttempted:Z
+
+    iput-boolean v0, p0, Lcom/cq/popo/core/Controller;->townHop:Z
 
     return-void
 .end method
