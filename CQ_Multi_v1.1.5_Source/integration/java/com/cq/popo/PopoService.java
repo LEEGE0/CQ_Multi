@@ -28,6 +28,7 @@ public final class PopoService extends ContextWrapper {
     private final Handler main;
     private final Controller controller=new Controller();
     private final DelegateCountDrag delegateCount=new DelegateCountDrag();
+    private final ShopScanGuard shopGuard=new ShopScanGuard();
     private final SessionGate gate=new SessionGate();
     private final QuizSnapshot.Recognition recognition=new QuizSnapshot.Recognition();
     private final PopoQuizBridge quizBridge;
@@ -123,12 +124,12 @@ public final class PopoService extends ContextWrapper {
         if(!host.broker().ready()&&!host.broker().reset()){status("이전 터치 해제 확인 중 · 잠시 뒤 시작하세요");return;}
         host.trace("run"+slot,"start window="+windowId+" pkg="+packageName+" visible="+windowVisible());
         generation++;actionEpoch++;host.broker().cancel(this);recognizer.resetTracking();targetStage=getSharedPreferences("state",0).getInt("target_stage",3);controller.setTargetStage(ChallengeStages.coreStage(targetStage));
-        controller.start();delegateCount.reset();gate.start(packageName);quizBridge.reset();recognition.resetRecognition();duelBridge.reset();townGesture.reset();farmReadyAfter=0;dueAt=SystemClock.uptimeMillis();
+        controller.start();delegateCount.reset();shopGuard.reset();gate.start(packageName);quizBridge.reset();recognition.resetRecognition();duelBridge.reset();townGesture.reset();farmReadyAfter=0;dueAt=SystemClock.uptimeMillis();
         status(windowVisible()?"게임 화면 확인 중":"선택한 게임 창 대기 · 자동 재시도");host.wakeCapture();
     }
     public void stopRun(){
         host.trace("run"+slot,"stop");gate.stop();generation++;actionEpoch++;cancelFarm(false);host.broker().cancel(this);
-        controller.stop();delegateCount.reset();quizBridge.reset();recognition.resetRecognition();duelBridge.reset();townGesture.reset();persist();status("정지");
+        controller.stop();delegateCount.reset();shopGuard.reset();quizBridge.reset();recognition.resetRecognition();duelBridge.reset();townGesture.reset();persist();status("정지");
     }
     public void stopAndHidePanel(){stopRun();}
     public void setTargetStage(int stage){targetStage=stage;controller.setTargetStage(ChallengeStages.coreStage(stage));getSharedPreferences("state",0).edit().putInt("target_stage",stage).apply();}
@@ -151,6 +152,9 @@ public final class PopoService extends ContextWrapper {
         final QuizCaptureSession.Token quizToken;final PaneOcclusion coverage;
         volatile long capturedAt;
         volatile float farmOffsetX;
+        /** ShopScanGuard.Sample of the card area, only for SHOP frames. Typed as
+         *  Object so this request stays independent of the farm core classes. */
+        volatile Object shopSample;
         volatile String rawFarmScreen="not-inspected";
         volatile boolean analysisQueued;
         FrameRequest(PopoService pane,int token,long generation,PaneGeometry geometry,Rect controls){
@@ -181,6 +185,7 @@ public final class PopoService extends ContextWrapper {
                 FarmBattleAdapter battle=farmBattle;if(battle!=null)observation=battle.refine(rgb,observation);
                 ChallengeStageAdapter stages=challengeStages;if(stages!=null)observation=stages.refine(rgb,observation,request.stageChoice);
                 TownMerchantAdapter merchant=townMerchant;if(merchant!=null)observation=merchant.refine(rgb,observation);
+                if(observation.screen==Observation.Screen.SHOP)request.shopSample=ShopScanGuard.capture(rgb,request.farmOffsetX);
             }finally{if(farm!=canonical)farm.recycle();}
         }
         observation.quiz=quiz;
@@ -217,14 +222,24 @@ public final class PopoService extends ContextWrapper {
         // A capture already being analyzed can return after gesture completion.
         // Its old SHOP must not clear the selected product while BUY is opening.
         if(request.capturedAt<farmReadyAfter){schedule((int)Math.max(100,farmReadyAfter-SystemClock.uptimeMillis()));return;}
+        long guardNow=SystemClock.uptimeMillis();
+        shopGuard.beforeCore(controller,observation,(ShopScanGuard.Sample)request.shopSample,"SHOP".equals(request.rawFarmScreen),request.farmOffsetX,guardNow);
         Action action=delegateCount.next(controller,SystemClock.elapsedRealtime(),observation);
+        action=shopGuard.afterCore(observation,action,guardNow);
+        String guardNote=shopGuard.note();if(!guardNote.isEmpty())host.trace("shop-scroll"+slot,"guard "+guardNote);
         ChallengeStageAdapter stages=challengeStages;if(stages!=null)action=stages.relabel(action,observation,targetStage);persist();
         getSharedPreferences("state",0).edit().putString("screen",observation.screen.name()).apply();
         if(observation.screen==Observation.Screen.SHOP||observation.screen==Observation.Screen.BUY)host.trace("shop-scroll"+slot,"decision screen="+observation.screen+" kind="+action.kind+" target="+action.target+" tickets="+controller.tickets+" keys="+controller.keys+" cycles="+controller.cycles+" frameAge="+(SystemClock.uptimeMillis()-request.capturedAt)+" offset="+request.farmOffsetX);
         host.trace("action"+slot,"screen="+observation.screen+" kind="+action.kind+" target="+action.target+" x="+action.x+" y="+action.y+" x2="+action.x2+" y2="+action.y2+" farmOffsetX="+request.farmOffsetX+" message="+action.message);status(action.message);
         if(action.kind==Action.Kind.NONE){schedule(action.delay);return;}
         if(townGesture.onAction(request.token,action,bounds,observation.width,observation.height))return;
-        pendingFarm=new PendingFarm(request.token,action,observation.width,observation.height,request.capturedAt,observation.screen.name(),request.farmOffsetX,ChallengeStageAdapter.stageSelection(observation));
+        if(shopGuard.virtual(observation,action)){
+            // Bounded merchant visit: no further list scrolling. The core reads the
+            // next frame as an unchanged rail and closes through its own path.
+            host.trace("shop-scroll"+slot,"guard virtual-swipe");schedule(350);return;
+        }
+        boolean canonical=shopGuard.canonicalTap(action);
+        pendingFarm=new PendingFarm(request.token,action,canonical?1170f:observation.width,canonical?540f:observation.height,request.capturedAt,observation.screen.name(),canonical?0f:request.farmOffsetX,ChallengeStageAdapter.stageSelection(observation));
         main.postDelayed(pendingFarm,200+entropy.nextInt(601));schedule(350);
     }
     private void traceOwner(String owner){if(!owner.equals(lastOwner)){lastOwner=owner;host.trace("duel"+slot,"owner="+owner);}}
@@ -285,6 +300,7 @@ public final class PopoService extends ContextWrapper {
             if(finished)return;host.trace("farm-result"+slot,"delivered="+delivered+" rollback="+rollback+" current="+current());finished=true;main.removeCallbacks(this);main.removeCallbacks(watchdog);
             boolean current=current();if(pendingFarm==this)pendingFarm=null;
             delegateCount.onFinished(action,delivered&&current);
+            if(current)shopGuard.onFinished(action,delivered);
             if(!current)return;
             if(!delivered&&rollback)controller.onActionCancelled(action);
             if(delivered&&rollback)farmReadyAfter=SystemClock.uptimeMillis()+Math.max(100,action.delay);
