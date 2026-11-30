@@ -74,7 +74,7 @@ public final class WindowCaptureHostTest {
         final int slot=1;
         PaneGeometry geometry;PaneOcclusion occlusion;boolean visible;long generation,actionEpoch,dueAt,farmReadyAfter;String packageName="",status="";int windowId=-1;
         int farmCancellations,targetStage=3;
-        Dummy recognizer=new Dummy(),controller=new Dummy(),delegateCount=new Dummy(),quizBridge=new Dummy(),recognition=new Dummy(),duelBridge=new Dummy(),townGesture=new Dummy();
+        Dummy recognizer=new Dummy(),controller=new Dummy(),delegateCount=new Dummy(),shopGuard=new Dummy(),quizBridge=new Dummy(),recognition=new Dummy(),duelBridge=new Dummy(),townGesture=new Dummy();
         Gate gate=new Gate();
         PopoService(WindowCaptureHostTest host){this.host=host;}
         void cancelFarm(boolean revoke){if(!revoke)throw new AssertionError("window changes must revoke pending farm input");farmCancellations++;}
