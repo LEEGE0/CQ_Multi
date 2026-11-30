@@ -57,6 +57,8 @@
 
 .field private volatile recognizer:Lcom/cq/popo/core/Recognizer;
 
+.field private final shopGuard:Lcom/cq/popo/ShopScanGuard;
+
 .field private volatile shopViewport:Lcom/cq/popo/ShopViewportAdapter;
 
 .field public final slot:I
@@ -78,7 +80,7 @@
 .method constructor <init>(Lcom/cq/popo/MultiService;I)V
     .locals 3
 
-    .line 56
+    .line 57
     invoke-direct {p0, p1}, Landroid/content/ContextWrapper;-><init>(Landroid/content/Context;)V
 
     .line 29
@@ -96,47 +98,54 @@
     iput-object v0, p0, Lcom/cq/popo/PopoService;->delegateCount:Lcom/cq/popo/DelegateCountDrag;
 
     .line 31
+    new-instance v0, Lcom/cq/popo/ShopScanGuard;
+
+    invoke-direct {v0}, Lcom/cq/popo/ShopScanGuard;-><init>()V
+
+    iput-object v0, p0, Lcom/cq/popo/PopoService;->shopGuard:Lcom/cq/popo/ShopScanGuard;
+
+    .line 32
     new-instance v0, Lcom/cq/popo/core/SessionGate;
 
     invoke-direct {v0}, Lcom/cq/popo/core/SessionGate;-><init>()V
 
     iput-object v0, p0, Lcom/cq/popo/PopoService;->gate:Lcom/cq/popo/core/SessionGate;
 
-    .line 32
+    .line 33
     new-instance v0, Lcom/cq/popo/QuizSnapshot$Recognition;
 
     invoke-direct {v0}, Lcom/cq/popo/QuizSnapshot$Recognition;-><init>()V
 
     iput-object v0, p0, Lcom/cq/popo/PopoService;->recognition:Lcom/cq/popo/QuizSnapshot$Recognition;
 
-    .line 36
+    .line 37
     new-instance v0, Ljava/util/Random;
 
     invoke-direct {v0}, Ljava/util/Random;-><init>()V
 
     iput-object v0, p0, Lcom/cq/popo/PopoService;->entropy:Ljava/util/Random;
 
-    .line 42
+    .line 43
     const/4 v0, 0x3
 
     iput v0, p0, Lcom/cq/popo/PopoService;->targetStage:I
 
-    .line 45
+    .line 46
     const-wide/16 v1, 0x1
 
     iput-wide v1, p0, Lcom/cq/popo/PopoService;->generation:J
 
-    .line 47
+    .line 48
     const-string v1, ""
 
     iput-object v1, p0, Lcom/cq/popo/PopoService;->packageName:Ljava/lang/String;
 
-    .line 48
+    .line 49
     const/4 v2, -0x1
 
     iput v2, p0, Lcom/cq/popo/PopoService;->windowId:I
 
-    .line 52
+    .line 53
     const-string v2, "\uac8c\uc784 \ucc3d \uc5f0\uacb0 \ub300\uae30"
 
     iput-object v2, p0, Lcom/cq/popo/PopoService;->status:Ljava/lang/String;
@@ -145,7 +154,7 @@
 
     iput-object v1, p0, Lcom/cq/popo/PopoService;->lastOwner:Ljava/lang/String;
 
-    .line 56
+    .line 57
     iput-object p1, p0, Lcom/cq/popo/PopoService;->host:Lcom/cq/popo/MultiService;
 
     iput p2, p0, Lcom/cq/popo/PopoService;->slot:I
@@ -156,7 +165,7 @@
 
     iput-object p1, p0, Lcom/cq/popo/PopoService;->main:Landroid/os/Handler;
 
-    .line 57
+    .line 58
     const-string p1, "state"
 
     const/4 p2, 0x0
@@ -165,7 +174,7 @@
 
     move-result-object p1
 
-    .line 58
+    .line 59
     iget-object v1, p0, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
 
     const-string v2, "cycles"
@@ -196,7 +205,7 @@
 
     iput p2, v1, Lcom/cq/popo/core/Controller;->keys:I
 
-    .line 59
+    .line 60
     const-string p2, "target_stage"
 
     invoke-interface {p1, p2, v0}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
@@ -215,7 +224,7 @@
 
     invoke-virtual {p1, p2}, Lcom/cq/popo/core/Controller;->setTargetStage(I)V
 
-    .line 60
+    .line 61
     new-instance p1, Lcom/cq/popo/PopoQuizBridge;
 
     invoke-direct {p1, p0}, Lcom/cq/popo/PopoQuizBridge;-><init>(Lcom/cq/popo/PopoService;)V
@@ -234,7 +243,7 @@
 
     iput-object p1, p0, Lcom/cq/popo/PopoService;->townGesture:Lcom/cq/popo/PopoTownGesture;
 
-    .line 61
+    .line 62
     return-void
 .end method
 
@@ -250,7 +259,7 @@
 .method static access$10(Lcom/cq/popo/PopoService;Ljava/lang/String;)V
     .locals 0
 
-    .line 301
+    .line 317
     invoke-virtual {p0, p1}, Lcom/cq/popo/PopoService;->status(Ljava/lang/String;)V
 
     return-void
@@ -265,7 +274,25 @@
     return-object p0
 .end method
 
-.method static synthetic access$1000(Lcom/cq/popo/PopoService;)Lcom/cq/popo/core/Controller;
+.method static synthetic access$1000(Lcom/cq/popo/PopoService;)Lcom/cq/popo/ShopScanGuard;
+    .locals 0
+
+    .line 25
+    iget-object p0, p0, Lcom/cq/popo/PopoService;->shopGuard:Lcom/cq/popo/ShopScanGuard;
+
+    return-object p0
+.end method
+
+.method static access$11(Lcom/cq/popo/PopoService;I)V
+    .locals 0
+
+    .line 318
+    invoke-virtual {p0, p1}, Lcom/cq/popo/PopoService;->schedule(I)V
+
+    return-void
+.end method
+
+.method static synthetic access$1100(Lcom/cq/popo/PopoService;)Lcom/cq/popo/core/Controller;
     .locals 0
 
     .line 25
@@ -274,16 +301,7 @@
     return-object p0
 .end method
 
-.method static access$11(Lcom/cq/popo/PopoService;I)V
-    .locals 0
-
-    .line 302
-    invoke-virtual {p0, p1}, Lcom/cq/popo/PopoService;->schedule(I)V
-
-    return-void
-.end method
-
-.method static synthetic access$1102(Lcom/cq/popo/PopoService;J)J
+.method static synthetic access$1202(Lcom/cq/popo/PopoService;J)J
     .locals 0
 
     .line 25
@@ -295,7 +313,7 @@
 .method static access$2(Lcom/cq/popo/PopoService;)Landroid/widget/LinearLayout;
     .locals 0
 
-    .line 294
+    .line 310
     const/4 p0, 0x0
 
     return-object p0
@@ -322,7 +340,7 @@
 .method static access$4(Lcom/cq/popo/PopoService;)Landroid/os/Handler;
     .locals 0
 
-    .line 295
+    .line 311
     iget-object p0, p0, Lcom/cq/popo/PopoService;->main:Landroid/os/Handler;
 
     return-object p0
@@ -340,7 +358,7 @@
 .method static access$5(Lcom/cq/popo/PopoService;)Lcom/cq/popo/core/SessionGate;
     .locals 0
 
-    .line 296
+    .line 312
     iget-object p0, p0, Lcom/cq/popo/PopoService;->gate:Lcom/cq/popo/core/SessionGate;
 
     return-object p0
@@ -358,7 +376,7 @@
 .method static access$6(Lcom/cq/popo/PopoService;Z)V
     .locals 0
 
-    .line 297
+    .line 313
     return-void
 .end method
 
@@ -383,7 +401,7 @@
 .method static access$7(Lcom/cq/popo/PopoService;)Ljava/lang/String;
     .locals 1
 
-    .line 298
+    .line 314
     invoke-virtual {p0}, Lcom/cq/popo/PopoService;->windowVisible()Z
 
     move-result v0
@@ -413,7 +431,7 @@
 .method static access$8(Lcom/cq/popo/PopoService;Ljava/lang/String;I)V
     .locals 0
 
-    .line 299
+    .line 315
     invoke-virtual {p0, p1, p2}, Lcom/cq/popo/PopoService;->unavailable(Ljava/lang/String;I)V
 
     return-void
@@ -431,7 +449,7 @@
 .method static access$9(Lcom/cq/popo/PopoService;)Lcom/cq/popo/core/Controller;
     .locals 0
 
-    .line 300
+    .line 316
     iget-object p0, p0, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
 
     return-object p0
@@ -449,7 +467,7 @@
 .method private cancelFarm(Z)V
     .locals 2
 
-    .line 248
+    .line 263
     iget-object v0, p0, Lcom/cq/popo/PopoService;->pendingFarm:Lcom/cq/popo/PopoService$PendingFarm;
 
     if-eqz v0, :cond_0
@@ -465,7 +483,7 @@
 .method private deferCapture(Ljava/lang/String;I)V
     .locals 4
 
-    .line 239
+    .line 254
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -526,7 +544,7 @@
 
     invoke-static {v0, v1}, Lcom/cq/popo/MultiService;->trace(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 240
+    .line 255
     iget-object v0, p0, Lcom/cq/popo/PopoService;->quizBridge:Lcom/cq/popo/PopoQuizBridge;
 
     invoke-virtual {v0}, Lcom/cq/popo/PopoQuizBridge;->suspend()V
@@ -543,14 +561,14 @@
 
     invoke-virtual {p0, p2}, Lcom/cq/popo/PopoService;->schedule(I)V
 
-    .line 241
+    .line 256
     return-void
 .end method
 
 .method private persist()V
     .locals 3
 
-    .line 247
+    .line 262
     const-string v0, "state"
 
     const/4 v1, 0x0
@@ -601,10 +619,10 @@
 .method private traceFrameState(Lcom/cq/popo/core/Observation;Lcom/cq/popo/PopoService$FrameRequest;)V
     .locals 6
 
-    .line 232
+    .line 247
     iget-object v0, p1, Lcom/cq/popo/core/Observation;->duel:Lcom/cq/popo/DuelSnapshot;
 
-    .line 233
+    .line 248
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -729,7 +747,7 @@
 
     move-result-object p2
 
-    .line 234
+    .line 249
     iget-object v1, p1, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
 
     sget-object v2, Lcom/cq/popo/core/Observation$Screen;->SHOP:Lcom/cq/popo/core/Observation$Screen;
@@ -837,7 +855,7 @@
 
     move-result-object p2
 
-    .line 235
+    .line 250
     :cond_4
     const-string v1, "merchantTimer"
 
@@ -925,7 +943,7 @@
 
     move-result-object p2
 
-    .line 236
+    .line 251
     :cond_6
     iget-object p1, p0, Lcom/cq/popo/PopoService;->lastFrameTrace:Ljava/lang/String;
 
@@ -1019,7 +1037,7 @@
 
     invoke-static {p1, p2}, Lcom/cq/popo/MultiService;->trace(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 237
+    .line 252
     :cond_8
     return-void
 .end method
@@ -1027,7 +1045,7 @@
 .method private traceOwner(Ljava/lang/String;)V
     .locals 3
 
-    .line 230
+    .line 245
     iget-object v0, p0, Lcom/cq/popo/PopoService;->lastOwner:Ljava/lang/String;
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -1087,7 +1105,7 @@
 .method bind(Lcom/cq/popo/GameWindowPolicy$Candidate;)V
     .locals 5
 
-    .line 94
+    .line 95
     invoke-virtual {p0}, Lcom/cq/popo/PopoService;->stopRun()V
 
     iget-object v0, p1, Lcom/cq/popo/GameWindowPolicy$Candidate;->packageName:Ljava/lang/String;
@@ -1098,7 +1116,7 @@
 
     iput v0, p0, Lcom/cq/popo/PopoService;->windowId:I
 
-    .line 95
+    .line 96
     new-instance v0, Lcom/cq/popo/PaneGeometry;
 
     new-instance v1, Landroid/graphics/Rect;
@@ -1129,19 +1147,19 @@
 
     iput-wide v0, p0, Lcom/cq/popo/PopoService;->generation:J
 
-    .line 96
+    .line 97
     const-string p1, "\ucc3d \uc5f0\uacb0 \uc644\ub8cc \u00b7 \uc2dc\uc791\uc744 \ub204\ub974\uc138\uc694"
 
     invoke-virtual {p0, p1}, Lcom/cq/popo/PopoService;->status(Ljava/lang/String;)V
 
-    .line 97
+    .line 98
     return-void
 .end method
 
 .method public canonicalOverlay()Landroid/graphics/Rect;
     .locals 7
 
-    .line 143
+    .line 144
     iget-object v0, p0, Lcom/cq/popo/PopoService;->geometry:Lcom/cq/popo/PaneGeometry;
 
     iget-object v1, p0, Lcom/cq/popo/PopoService;->host:Lcom/cq/popo/MultiService;
@@ -1150,7 +1168,7 @@
 
     move-result-object v1
 
-    .line 144
+    .line 145
     if-eqz v0, :cond_2
 
     invoke-virtual {v1}, Landroid/graphics/Rect;->isEmpty()Z
@@ -1161,7 +1179,7 @@
 
     goto :goto_0
 
-    .line 145
+    .line 146
     :cond_0
     invoke-virtual {v0}, Lcom/cq/popo/PaneGeometry;->contentBounds()Landroid/graphics/Rect;
 
@@ -1179,7 +1197,7 @@
 
     return-object v0
 
-    .line 146
+    .line 147
     :cond_1
     new-instance v2, Landroid/graphics/Rect;
 
@@ -1219,7 +1237,7 @@
 
     int-to-float v5, v5
 
-    .line 147
+    .line 148
     invoke-virtual {v0, v5}, Lcom/cq/popo/PaneGeometry;->canonicalX(F)F
 
     move-result v5
@@ -1250,10 +1268,10 @@
 
     invoke-direct {v2, v3, v4, v5, v0}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    .line 146
+    .line 147
     return-object v2
 
-    .line 144
+    .line 145
     :cond_2
     :goto_0
     new-instance v0, Landroid/graphics/Rect;
@@ -1266,7 +1284,7 @@
 .method close()V
     .locals 1
 
-    .line 140
+    .line 141
     invoke-virtual {p0}, Lcom/cq/popo/PopoService;->stopRun()V
 
     iget-object v0, p0, Lcom/cq/popo/PopoService;->duelBridge:Lcom/cq/popo/PopoDuelBridge;
@@ -1279,7 +1297,7 @@
 .method public cycles()I
     .locals 1
 
-    .line 73
+    .line 74
     iget-object v0, p0, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
 
     iget v0, v0, Lcom/cq/popo/core/Controller;->cycles:I
@@ -1290,7 +1308,7 @@
 .method public dispatchGesture(Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;)Z
     .locals 7
 
-    .line 91
+    .line 92
     new-instance v5, Lcom/cq/popo/PopoService$$ExternalSyntheticLambda0;
 
     invoke-direct {v5, p0}, Lcom/cq/popo/PopoService$$ExternalSyntheticLambda0;-><init>(Lcom/cq/popo/PopoService;)V
@@ -1317,7 +1335,7 @@
 .method dueAt()J
     .locals 2
 
-    .line 76
+    .line 77
     iget-wide v0, p0, Lcom/cq/popo/PopoService;->dueAt:J
 
     return-wide v0
@@ -1326,7 +1344,7 @@
 .method public duelAccepts(ILjava/lang/String;)Z
     .locals 1
 
-    .line 138
+    .line 139
     iget-object v0, p0, Lcom/cq/popo/PopoService;->duelBridge:Lcom/cq/popo/PopoDuelBridge;
 
     invoke-virtual {v0, p1, p2}, Lcom/cq/popo/PopoDuelBridge;->acceptsHost(ILjava/lang/String;)Z
@@ -1339,7 +1357,7 @@
 .method public duelIsActive()Z
     .locals 1
 
-    .line 136
+    .line 137
     iget-object v0, p0, Lcom/cq/popo/PopoService;->duelBridge:Lcom/cq/popo/PopoDuelBridge;
 
     invoke-virtual {v0}, Lcom/cq/popo/PopoDuelBridge;->active()Z
@@ -1352,7 +1370,7 @@
 .method public duelPauseForQuiz()V
     .locals 4
 
-    .line 137
+    .line 138
     iget-wide v0, p0, Lcom/cq/popo/PopoService;->actionEpoch:J
 
     const-wide/16 v2, 0x1
@@ -1379,27 +1397,27 @@
 .method farmOwnership()J
     .locals 2
 
-    .line 78
+    .line 79
     iget-wide v0, p0, Lcom/cq/popo/PopoService;->actionEpoch:J
 
     return-wide v0
 .end method
 
 .method frameReady(Lcom/cq/popo/PopoService$FrameRequest;Lcom/cq/popo/core/Observation;)V
-    .locals 15
+    .locals 16
 
-    .line 191
-    move-object v11, p0
+    .line 196
+    move-object/from16 v11, p0
 
     move-object/from16 v0, p1
 
-    move-object/from16 v1, p2
+    move-object/from16 v9, p2
 
     invoke-virtual/range {p1 .. p1}, Lcom/cq/popo/PopoService$FrameRequest;->current()Z
 
-    move-result v2
+    move-result v1
 
-    if-nez v2, :cond_0
+    if-nez v1, :cond_0
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -1427,87 +1445,87 @@
 
     return-void
 
-    .line 192
+    .line 197
     :cond_0
-    const/16 v2, 0x1c2
+    const/16 v1, 0x1c2
 
-    if-nez v1, :cond_1
+    if-nez v9, :cond_1
 
     const-string v0, "\ud654\uba74 \ud310\ub3c5 \uc7ac\ud655\uc778 \uc911"
 
-    invoke-virtual {p0, v0, v2}, Lcom/cq/popo/PopoService;->unavailable(Ljava/lang/String;I)V
+    invoke-virtual {v11, v0, v1}, Lcom/cq/popo/PopoService;->unavailable(Ljava/lang/String;I)V
 
     return-void
 
-    .line 193
+    .line 198
     :cond_1
-    iget-wide v3, v0, Lcom/cq/popo/PopoService$FrameRequest;->capturedAt:J
+    iget-wide v2, v0, Lcom/cq/popo/PopoService$FrameRequest;->capturedAt:J
 
-    const-wide/16 v5, 0x0
+    const-wide/16 v4, 0x0
 
-    cmp-long v3, v3, v5
+    cmp-long v2, v2, v4
 
-    if-lez v3, :cond_14
+    if-lez v2, :cond_19
 
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
-    move-result-wide v3
+    move-result-wide v2
 
-    iget-wide v5, v0, Lcom/cq/popo/PopoService$FrameRequest;->capturedAt:J
+    iget-wide v4, v0, Lcom/cq/popo/PopoService$FrameRequest;->capturedAt:J
 
-    sub-long/2addr v3, v5
+    sub-long/2addr v2, v4
 
-    const-wide/16 v5, 0x708
+    const-wide/16 v4, 0x708
 
-    cmp-long v3, v3, v5
+    cmp-long v2, v2, v4
 
-    if-ltz v3, :cond_2
+    if-ltz v2, :cond_2
 
-    goto/16 :goto_3
+    goto/16 :goto_8
 
-    .line 194
+    .line 199
     :cond_2
-    invoke-virtual {p0}, Lcom/cq/popo/PopoService;->physicalAllowed()Z
-
-    move-result v3
-
-    if-nez v3, :cond_3
-
-    const-string v0, "\ucc3d \uc0c1\ud0dc \uc7ac\ud655\uc778 \uc911 \u00b7 \uc790\ub3d9 \uc7ac\uc2dc\ub3c4"
-
-    invoke-virtual {p0, v0, v2}, Lcom/cq/popo/PopoService;->unavailable(Ljava/lang/String;I)V
-
-    return-void
-
-    .line 195
-    :cond_3
-    invoke-direct {p0, v1, v0}, Lcom/cq/popo/PopoService;->traceFrameState(Lcom/cq/popo/core/Observation;Lcom/cq/popo/PopoService$FrameRequest;)V
-
-    .line 196
-    new-instance v6, Landroid/graphics/Rect;
-
-    const/16 v2, 0x492
-
-    const/16 v3, 0x21c
-
-    const/4 v4, 0x0
-
-    invoke-direct {v6, v4, v4, v2, v3}, Landroid/graphics/Rect;-><init>(IIII)V
-
-    .line 197
-    iget-object v2, v11, Lcom/cq/popo/PopoService;->quizBridge:Lcom/cq/popo/PopoQuizBridge;
-
-    iget v3, v0, Lcom/cq/popo/PopoService$FrameRequest;->token:I
-
-    invoke-virtual {v2, v3, v1, v6}, Lcom/cq/popo/PopoQuizBridge;->onFrame(ILcom/cq/popo/core/Observation;Landroid/graphics/Rect;)Z
+    invoke-virtual/range {p0 .. p0}, Lcom/cq/popo/PopoService;->physicalAllowed()Z
 
     move-result v2
 
-    const-wide/16 v7, 0x1
+    if-nez v2, :cond_3
 
-    if-eqz v2, :cond_5
+    const-string v0, "\ucc3d \uc0c1\ud0dc \uc7ac\ud655\uc778 \uc911 \u00b7 \uc790\ub3d9 \uc7ac\uc2dc\ub3c4"
 
-    .line 198
+    invoke-virtual {v11, v0, v1}, Lcom/cq/popo/PopoService;->unavailable(Ljava/lang/String;I)V
+
+    return-void
+
+    .line 200
+    :cond_3
+    invoke-direct {v11, v9, v0}, Lcom/cq/popo/PopoService;->traceFrameState(Lcom/cq/popo/core/Observation;Lcom/cq/popo/PopoService$FrameRequest;)V
+
+    .line 201
+    new-instance v10, Landroid/graphics/Rect;
+
+    const/16 v1, 0x492
+
+    const/16 v2, 0x21c
+
+    const/4 v12, 0x0
+
+    invoke-direct {v10, v12, v12, v1, v2}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    .line 202
+    iget-object v1, v11, Lcom/cq/popo/PopoService;->quizBridge:Lcom/cq/popo/PopoQuizBridge;
+
+    iget v2, v0, Lcom/cq/popo/PopoService$FrameRequest;->token:I
+
+    invoke-virtual {v1, v2, v9, v10}, Lcom/cq/popo/PopoQuizBridge;->onFrame(ILcom/cq/popo/core/Observation;Landroid/graphics/Rect;)Z
+
+    move-result v1
+
+    const-wide/16 v2, 0x1
+
+    if-eqz v1, :cond_5
+
+    .line 203
     iget-object v0, v11, Lcom/cq/popo/PopoService;->quizBridge:Lcom/cq/popo/PopoQuizBridge;
 
     invoke-virtual {v0}, Lcom/cq/popo/PopoQuizBridge;->ownsInput()Z
@@ -1518,15 +1536,15 @@
 
     const-string v0, "quiz"
 
-    invoke-direct {p0, v0}, Lcom/cq/popo/PopoService;->traceOwner(Ljava/lang/String;)V
+    invoke-direct {v11, v0}, Lcom/cq/popo/PopoService;->traceOwner(Ljava/lang/String;)V
 
     iget-wide v0, v11, Lcom/cq/popo/PopoService;->actionEpoch:J
 
-    add-long/2addr v0, v7
+    add-long/2addr v0, v2
 
     iput-wide v0, v11, Lcom/cq/popo/PopoService;->actionEpoch:J
 
-    invoke-direct {p0, v4}, Lcom/cq/popo/PopoService;->cancelFarm(Z)V
+    invoke-direct {v11, v12}, Lcom/cq/popo/PopoService;->cancelFarm(Z)V
 
     iget-object v0, v11, Lcom/cq/popo/PopoService;->townGesture:Lcom/cq/popo/PopoTownGesture;
 
@@ -1534,45 +1552,45 @@
 
     goto :goto_0
 
-    .line 199
+    .line 204
     :cond_4
     const-string v0, "frame-wait"
 
-    invoke-direct {p0, v0}, Lcom/cq/popo/PopoService;->traceOwner(Ljava/lang/String;)V
+    invoke-direct {v11, v0}, Lcom/cq/popo/PopoService;->traceOwner(Ljava/lang/String;)V
 
     const-string v0, "\ucd5c\uc2e0 \uac8c\uc784 \ud654\uba74 \ub300\uae30"
 
     const/16 v1, 0x12c
 
-    invoke-direct {p0, v0, v1}, Lcom/cq/popo/PopoService;->deferCapture(Ljava/lang/String;I)V
+    invoke-direct {v11, v0, v1}, Lcom/cq/popo/PopoService;->deferCapture(Ljava/lang/String;I)V
 
-    .line 200
+    .line 205
     :goto_0
     return-void
 
-    .line 202
+    .line 207
     :cond_5
-    iget-object v2, v11, Lcom/cq/popo/PopoService;->duelBridge:Lcom/cq/popo/PopoDuelBridge;
+    iget-object v1, v11, Lcom/cq/popo/PopoService;->duelBridge:Lcom/cq/popo/PopoDuelBridge;
 
-    iget v3, v0, Lcom/cq/popo/PopoService$FrameRequest;->token:I
+    iget v4, v0, Lcom/cq/popo/PopoService$FrameRequest;->token:I
 
-    invoke-virtual {v2, v3, v1, v6}, Lcom/cq/popo/PopoDuelBridge;->onFrame(ILcom/cq/popo/core/Observation;Landroid/graphics/Rect;)Z
+    invoke-virtual {v1, v4, v9, v10}, Lcom/cq/popo/PopoDuelBridge;->onFrame(ILcom/cq/popo/core/Observation;Landroid/graphics/Rect;)Z
 
-    move-result v2
+    move-result v1
 
-    if-eqz v2, :cond_6
+    if-eqz v1, :cond_6
 
     const-string v0, "duel"
 
-    invoke-direct {p0, v0}, Lcom/cq/popo/PopoService;->traceOwner(Ljava/lang/String;)V
+    invoke-direct {v11, v0}, Lcom/cq/popo/PopoService;->traceOwner(Ljava/lang/String;)V
 
     iget-wide v0, v11, Lcom/cq/popo/PopoService;->actionEpoch:J
 
-    add-long/2addr v0, v7
+    add-long/2addr v0, v2
 
     iput-wide v0, v11, Lcom/cq/popo/PopoService;->actionEpoch:J
 
-    invoke-direct {p0, v4}, Lcom/cq/popo/PopoService;->cancelFarm(Z)V
+    invoke-direct {v11, v12}, Lcom/cq/popo/PopoService;->cancelFarm(Z)V
 
     iget-object v0, v11, Lcom/cq/popo/PopoService;->townGesture:Lcom/cq/popo/PopoTownGesture;
 
@@ -1580,36 +1598,36 @@
 
     return-void
 
-    .line 203
+    .line 208
     :cond_6
-    iget-object v2, v1, Lcom/cq/popo/core/Observation;->duel:Lcom/cq/popo/DuelSnapshot;
+    iget-object v1, v9, Lcom/cq/popo/core/Observation;->duel:Lcom/cq/popo/DuelSnapshot;
 
-    iget v3, v0, Lcom/cq/popo/PopoService$FrameRequest;->token:I
+    iget v4, v0, Lcom/cq/popo/PopoService$FrameRequest;->token:I
 
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
-    move-result-wide v9
+    move-result-wide v5
 
-    invoke-static {v2, v3, v9, v10}, Lcom/cq/popo/DuelMenuProtection;->protects(Lcom/cq/popo/DuelSnapshot;IJ)Z
+    invoke-static {v1, v4, v5, v6}, Lcom/cq/popo/DuelMenuProtection;->protects(Lcom/cq/popo/DuelSnapshot;IJ)Z
 
-    move-result v2
+    move-result v1
 
-    const/16 v12, 0x15e
+    const/16 v13, 0x15e
 
-    if-eqz v2, :cond_8
+    if-eqz v1, :cond_8
 
-    .line 204
+    .line 209
     const-string v0, "duel-menu-protected"
 
-    invoke-direct {p0, v0}, Lcom/cq/popo/PopoService;->traceOwner(Ljava/lang/String;)V
+    invoke-direct {v11, v0}, Lcom/cq/popo/PopoService;->traceOwner(Ljava/lang/String;)V
 
     iget-wide v0, v11, Lcom/cq/popo/PopoService;->actionEpoch:J
 
-    add-long/2addr v0, v7
+    add-long/2addr v0, v2
 
     iput-wide v0, v11, Lcom/cq/popo/PopoService;->actionEpoch:J
 
-    invoke-direct {p0, v4}, Lcom/cq/popo/PopoService;->cancelFarm(Z)V
+    invoke-direct {v11, v12}, Lcom/cq/popo/PopoService;->cancelFarm(Z)V
 
     iget-object v0, v11, Lcom/cq/popo/PopoService;->townGesture:Lcom/cq/popo/PopoTownGesture;
 
@@ -1619,8 +1637,8 @@
 
     invoke-virtual {v0}, Lcom/cq/popo/core/Controller;->onUnavailable()V
 
-    .line 205
-    invoke-static {p0}, Lcom/cq/popo/DuelSettings;->enabled(Landroid/content/Context;)Z
+    .line 210
+    invoke-static/range {p0 .. p0}, Lcom/cq/popo/DuelSettings;->enabled(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -1634,55 +1652,55 @@
     const-string v0, "\uacb0\ud22c OFF \u00b7 \uacb0\ud22c\uc7a5 \ud654\uba74 \uc720\uc9c0"
 
     :goto_1
-    invoke-virtual {p0, v0}, Lcom/cq/popo/PopoService;->status(Ljava/lang/String;)V
+    invoke-virtual {v11, v0}, Lcom/cq/popo/PopoService;->status(Ljava/lang/String;)V
 
-    invoke-virtual {p0, v12}, Lcom/cq/popo/PopoService;->schedule(I)V
+    invoke-virtual {v11, v13}, Lcom/cq/popo/PopoService;->schedule(I)V
 
     return-void
 
-    .line 207
+    .line 212
     :cond_8
-    const-string v2, "farm"
+    const-string v1, "farm"
 
-    invoke-direct {p0, v2}, Lcom/cq/popo/PopoService;->traceOwner(Ljava/lang/String;)V
+    invoke-direct {v11, v1}, Lcom/cq/popo/PopoService;->traceOwner(Ljava/lang/String;)V
 
-    .line 208
-    iget v2, v0, Lcom/cq/popo/PopoService$FrameRequest;->stageChoice:I
-
-    iget v3, v11, Lcom/cq/popo/PopoService;->targetStage:I
-
-    if-eq v2, v3, :cond_a
-
-    iget v2, v0, Lcom/cq/popo/PopoService$FrameRequest;->stageChoice:I
-
-    invoke-static {v2}, Lcom/cq/popo/ChallengeStages;->east(I)Z
-
-    move-result v2
-
-    if-nez v2, :cond_9
+    .line 213
+    iget v1, v0, Lcom/cq/popo/PopoService$FrameRequest;->stageChoice:I
 
     iget v2, v11, Lcom/cq/popo/PopoService;->targetStage:I
 
-    invoke-static {v2}, Lcom/cq/popo/ChallengeStages;->east(I)Z
+    if-eq v1, v2, :cond_a
 
-    move-result v2
+    iget v1, v0, Lcom/cq/popo/PopoService$FrameRequest;->stageChoice:I
 
-    if-eqz v2, :cond_a
+    invoke-static {v1}, Lcom/cq/popo/ChallengeStages;->east(I)Z
+
+    move-result v1
+
+    if-nez v1, :cond_9
+
+    iget v1, v11, Lcom/cq/popo/PopoService;->targetStage:I
+
+    invoke-static {v1}, Lcom/cq/popo/ChallengeStages;->east(I)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_a
 
     :cond_9
     const/16 v0, 0x64
 
-    invoke-virtual {p0, v0}, Lcom/cq/popo/PopoService;->schedule(I)V
+    invoke-virtual {v11, v0}, Lcom/cq/popo/PopoService;->schedule(I)V
 
     return-void
 
-    .line 209
+    .line 214
     :cond_a
-    iget-object v2, v11, Lcom/cq/popo/PopoService;->pendingFarm:Lcom/cq/popo/PopoService$PendingFarm;
+    iget-object v1, v11, Lcom/cq/popo/PopoService;->pendingFarm:Lcom/cq/popo/PopoService$PendingFarm;
 
-    if-eqz v2, :cond_c
+    if-eqz v1, :cond_c
 
-    .line 212
+    .line 217
     iget-object v0, v11, Lcom/cq/popo/PopoService;->pendingFarm:Lcom/cq/popo/PopoService$PendingFarm;
 
     iget-boolean v0, v0, Lcom/cq/popo/PopoService$PendingFarm;->accepted:Z
@@ -1693,7 +1711,7 @@
 
     iget-object v0, v0, Lcom/cq/popo/PopoService$PendingFarm;->fence:Lcom/cq/popo/PaneActionFence;
 
-    iget-object v1, v1, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
+    iget-object v1, v9, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
 
     invoke-virtual {v1}, Lcom/cq/popo/core/Observation$Screen;->name()Ljava/lang/String;
 
@@ -1709,43 +1727,43 @@
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, v4, v1}, Lcom/cq/popo/PopoService$PendingFarm;->finish(ZZ)V
+    invoke-virtual {v0, v12, v1}, Lcom/cq/popo/PopoService$PendingFarm;->finish(ZZ)V
 
     goto :goto_2
 
-    .line 213
+    .line 218
     :cond_b
-    invoke-virtual {p0, v12}, Lcom/cq/popo/PopoService;->schedule(I)V
+    invoke-virtual {v11, v13}, Lcom/cq/popo/PopoService;->schedule(I)V
 
-    .line 214
+    .line 219
     :goto_2
     return-void
 
-    .line 216
+    .line 221
     :cond_c
-    iget-object v2, v11, Lcom/cq/popo/PopoService;->townGesture:Lcom/cq/popo/PopoTownGesture;
+    iget-object v1, v11, Lcom/cq/popo/PopoService;->townGesture:Lcom/cq/popo/PopoTownGesture;
 
-    iget-object v3, v1, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
+    iget-object v2, v9, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
 
-    invoke-virtual {v2, v3}, Lcom/cq/popo/PopoTownGesture;->onObservation(Lcom/cq/popo/core/Observation$Screen;)Z
+    invoke-virtual {v1, v2}, Lcom/cq/popo/PopoTownGesture;->onObservation(Lcom/cq/popo/core/Observation$Screen;)Z
 
-    move-result v2
+    move-result v1
 
-    if-eqz v2, :cond_d
+    if-eqz v1, :cond_d
 
-    invoke-virtual {p0, v12}, Lcom/cq/popo/PopoService;->schedule(I)V
+    invoke-virtual {v11, v13}, Lcom/cq/popo/PopoService;->schedule(I)V
 
     return-void
 
-    .line 219
+    .line 224
     :cond_d
-    iget-wide v2, v0, Lcom/cq/popo/PopoService$FrameRequest;->capturedAt:J
+    iget-wide v1, v0, Lcom/cq/popo/PopoService$FrameRequest;->capturedAt:J
 
-    iget-wide v7, v11, Lcom/cq/popo/PopoService;->farmReadyAfter:J
+    iget-wide v3, v11, Lcom/cq/popo/PopoService;->farmReadyAfter:J
 
-    cmp-long v2, v2, v7
+    cmp-long v1, v1, v3
 
-    if-gez v2, :cond_e
+    if-gez v1, :cond_e
 
     iget-wide v0, v11, Lcom/cq/popo/PopoService;->farmReadyAfter:J
 
@@ -1763,96 +1781,107 @@
 
     long-to-int v0, v0
 
-    invoke-virtual {p0, v0}, Lcom/cq/popo/PopoService;->schedule(I)V
+    invoke-virtual {v11, v0}, Lcom/cq/popo/PopoService;->schedule(I)V
 
     return-void
 
-    .line 220
+    .line 225
     :cond_e
-    iget-object v2, v11, Lcom/cq/popo/PopoService;->delegateCount:Lcom/cq/popo/DelegateCountDrag;
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
-    iget-object v3, v11, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
+    move-result-wide v14
+
+    .line 226
+    iget-object v1, v11, Lcom/cq/popo/PopoService;->shopGuard:Lcom/cq/popo/ShopScanGuard;
+
+    iget-object v2, v11, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
+
+    iget-object v3, v0, Lcom/cq/popo/PopoService$FrameRequest;->shopSample:Ljava/lang/Object;
+
+    move-object v4, v3
+
+    check-cast v4, Lcom/cq/popo/ShopScanGuard$Sample;
+
+    const-string v3, "SHOP"
+
+    iget-object v5, v0, Lcom/cq/popo/PopoService$FrameRequest;->rawFarmScreen:Ljava/lang/String;
+
+    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    iget v6, v0, Lcom/cq/popo/PopoService$FrameRequest;->farmOffsetX:F
+
+    move-object/from16 v3, p2
+
+    move-wide v7, v14
+
+    invoke-virtual/range {v1 .. v8}, Lcom/cq/popo/ShopScanGuard;->beforeCore(Lcom/cq/popo/core/Controller;Lcom/cq/popo/core/Observation;Lcom/cq/popo/ShopScanGuard$Sample;ZFJ)V
+
+    .line 227
+    iget-object v1, v11, Lcom/cq/popo/PopoService;->delegateCount:Lcom/cq/popo/DelegateCountDrag;
+
+    iget-object v2, v11, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    move-result-wide v7
+    move-result-wide v3
 
-    invoke-virtual {v2, v3, v7, v8, v1}, Lcom/cq/popo/DelegateCountDrag;->next(Lcom/cq/popo/core/Controller;JLcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Action;
+    invoke-virtual {v1, v2, v3, v4, v9}, Lcom/cq/popo/DelegateCountDrag;->next(Lcom/cq/popo/core/Controller;JLcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Action;
 
-    move-result-object v2
+    move-result-object v1
 
-    .line 221
-    iget-object v3, v11, Lcom/cq/popo/PopoService;->challengeStages:Lcom/cq/popo/ChallengeStageAdapter;
+    .line 228
+    iget-object v2, v11, Lcom/cq/popo/PopoService;->shopGuard:Lcom/cq/popo/ShopScanGuard;
 
-    if-eqz v3, :cond_f
+    invoke-virtual {v2, v9, v1, v14, v15}, Lcom/cq/popo/ShopScanGuard;->afterCore(Lcom/cq/popo/core/Observation;Lcom/cq/popo/core/Action;J)Lcom/cq/popo/core/Action;
 
-    iget v3, v11, Lcom/cq/popo/PopoService;->targetStage:I
+    move-result-object v1
 
-    invoke-static {v2, v1, v3}, Lcom/cq/popo/ChallengeStageAdapter;->relabel(Lcom/cq/popo/core/Action;Lcom/cq/popo/core/Observation;I)Lcom/cq/popo/core/Action;
+    .line 229
+    iget-object v2, v11, Lcom/cq/popo/PopoService;->shopGuard:Lcom/cq/popo/ShopScanGuard;
 
-    move-result-object v2
-
-    :cond_f
-    move-object v9, v2
-
-    invoke-direct {p0}, Lcom/cq/popo/PopoService;->persist()V
-
-    .line 222
-    const-string v2, "state"
-
-    invoke-virtual {p0, v2, v4}, Lcom/cq/popo/PopoService;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+    invoke-virtual {v2}, Lcom/cq/popo/ShopScanGuard;->note()Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-interface {v2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+    invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
-    move-result-object v2
+    move-result v3
 
-    iget-object v3, v1, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
+    const-string v8, "shop-scroll"
 
-    invoke-virtual {v3}, Lcom/cq/popo/core/Observation$Screen;->name()Ljava/lang/String;
+    if-nez v3, :cond_f
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v3, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v3
 
-    const-string v4, "screen"
+    iget v4, v11, Lcom/cq/popo/PopoService;->slot:I
 
-    invoke-interface {v2, v4, v3}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    move-result-object v2
+    move-result-object v3
 
-    invoke-interface {v2}, Landroid/content/SharedPreferences$Editor;->apply()V
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    .line 223
-    iget-object v2, v1, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
+    move-result-object v3
 
-    sget-object v3, Lcom/cq/popo/core/Observation$Screen;->SHOP:Lcom/cq/popo/core/Observation$Screen;
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    const-string v4, " target="
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v5, " kind="
+    const-string v5, "guard "
 
-    if-eq v2, v3, :cond_10
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v2, v1, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
+    move-result-object v4
 
-    sget-object v3, Lcom/cq/popo/core/Observation$Screen;->BUY:Lcom/cq/popo/core/Observation$Screen;
-
-    if-ne v2, v3, :cond_11
-
-    :cond_10
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v3, "shop-scroll"
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v2
-
-    iget v3, v11, Lcom/cq/popo/PopoService;->slot:I
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -1860,135 +1889,201 @@
 
     move-result-object v2
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    invoke-static {v3, v2}, Lcom/cq/popo/MultiService;->trace(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+    .line 230
+    :cond_f
+    iget-object v2, v11, Lcom/cq/popo/PopoService;->challengeStages:Lcom/cq/popo/ChallengeStageAdapter;
 
-    const-string v7, "decision screen="
+    if-eqz v2, :cond_10
 
-    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget v2, v11, Lcom/cq/popo/PopoService;->targetStage:I
 
-    move-result-object v3
+    invoke-static {v1, v9, v2}, Lcom/cq/popo/ChallengeStageAdapter;->relabel(Lcom/cq/popo/core/Action;Lcom/cq/popo/core/Observation;I)Lcom/cq/popo/core/Action;
 
-    iget-object v7, v1, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
+    move-result-object v1
 
-    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    :cond_10
+    move-object v14, v1
 
-    move-result-object v3
+    invoke-direct/range {p0 .. p0}, Lcom/cq/popo/PopoService;->persist()V
 
-    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 231
+    const-string v1, "state"
 
-    move-result-object v3
+    invoke-virtual {v11, v1, v12}, Lcom/cq/popo/PopoService;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
 
-    iget-object v7, v9, Lcom/cq/popo/core/Action;->kind:Lcom/cq/popo/core/Action$Kind;
+    move-result-object v1
 
-    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object v2, v9, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
 
-    move-result-object v3
+    invoke-virtual {v2}, Lcom/cq/popo/core/Observation$Screen;->name()Ljava/lang/String;
 
-    iget-object v7, v9, Lcom/cq/popo/core/Action;->target:Ljava/lang/String;
+    move-result-object v2
 
-    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v3, "screen"
 
-    move-result-object v3
+    invoke-interface {v1, v3, v2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    const-string v7, " tickets="
+    move-result-object v1
 
-    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    move-result-object v3
+    .line 232
+    iget-object v1, v9, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
 
-    iget-object v7, v11, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
+    sget-object v2, Lcom/cq/popo/core/Observation$Screen;->SHOP:Lcom/cq/popo/core/Observation$Screen;
 
-    iget v7, v7, Lcom/cq/popo/core/Controller;->tickets:I
+    const-string v3, " target="
 
-    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    const-string v4, " kind="
 
-    move-result-object v3
+    if-eq v1, v2, :cond_12
 
-    const-string v7, " keys="
+    iget-object v1, v9, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
 
-    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    sget-object v2, Lcom/cq/popo/core/Observation$Screen;->BUY:Lcom/cq/popo/core/Observation$Screen;
 
-    move-result-object v3
+    if-ne v1, v2, :cond_11
 
-    iget-object v7, v11, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
+    goto :goto_3
 
-    iget v7, v7, Lcom/cq/popo/core/Controller;->keys:I
+    :cond_11
+    move-object v15, v14
 
-    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    goto/16 :goto_4
 
-    move-result-object v3
+    :cond_12
+    :goto_3
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string v7, " cycles="
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v1
 
-    iget-object v7, v11, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
+    iget v2, v11, Lcom/cq/popo/PopoService;->slot:I
 
-    iget v7, v7, Lcom/cq/popo/core/Controller;->cycles:I
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    move-result-object v1
 
-    move-result-object v3
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    const-string v7, " frameAge="
+    move-result-object v1
 
-    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v5, "decision screen="
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    iget-object v5, v9, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    iget-object v5, v14, Lcom/cq/popo/core/Action;->kind:Lcom/cq/popo/core/Action$Kind;
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    iget-object v5, v14, Lcom/cq/popo/core/Action;->target:Ljava/lang/String;
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    const-string v5, " tickets="
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    iget-object v5, v11, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
+
+    iget v5, v5, Lcom/cq/popo/core/Controller;->tickets:I
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    const-string v5, " keys="
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    iget-object v5, v11, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
+
+    iget v5, v5, Lcom/cq/popo/core/Controller;->keys:I
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    const-string v5, " cycles="
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    iget-object v5, v11, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
+
+    iget v5, v5, Lcom/cq/popo/core/Controller;->cycles:I
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    const-string v5, " frameAge="
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
 
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
-    move-result-wide v7
+    move-result-wide v5
+
+    move-object v15, v14
 
     iget-wide v13, v0, Lcom/cq/popo/PopoService$FrameRequest;->capturedAt:J
 
-    sub-long/2addr v7, v13
+    sub-long/2addr v5, v13
 
-    invoke-virtual {v3, v7, v8}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    move-result-object v3
-
-    const-string v7, " offset="
-
-    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v3
-
-    iget v7, v0, Lcom/cq/popo/PopoService$FrameRequest;->farmOffsetX:F
-
-    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    move-result-object v3
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-static {v2, v3}, Lcom/cq/popo/MultiService;->trace(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 224
-    :cond_11
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v3, "action"
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
-    iget v3, v11, Lcom/cq/popo/PopoService;->slot:I
+    const-string v5, " offset="
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    iget v5, v0, Lcom/cq/popo/PopoService$FrameRequest;->farmOffsetX:F
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -1996,196 +2091,300 @@
 
     move-result-object v2
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    invoke-static {v1, v2}, Lcom/cq/popo/MultiService;->trace(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+    .line 233
+    :goto_4
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string v7, "screen="
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v2, "action"
 
-    move-result-object v3
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v7, v1, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
+    move-result-object v1
 
-    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iget v2, v11, Lcom/cq/popo/PopoService;->slot:I
 
-    move-result-object v3
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v1
 
-    move-result-object v3
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    iget-object v5, v9, Lcom/cq/popo/core/Action;->kind:Lcom/cq/popo/core/Action$Kind;
+    move-result-object v1
 
-    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v5, "screen="
 
-    move-result-object v3
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v4, v9, Lcom/cq/popo/core/Action;->target:Ljava/lang/String;
+    move-result-object v2
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object v5, v9, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
 
-    move-result-object v3
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    const-string v4, " x="
+    move-result-object v2
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v2
 
-    iget v4, v9, Lcom/cq/popo/core/Action;->x:F
+    move-object v13, v15
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    iget-object v4, v13, Lcom/cq/popo/core/Action;->kind:Lcom/cq/popo/core/Action$Kind;
 
-    move-result-object v3
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    const-string v4, " y="
+    move-result-object v2
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v2
 
-    iget v4, v9, Lcom/cq/popo/core/Action;->y:F
+    iget-object v3, v13, Lcom/cq/popo/core/Action;->target:Ljava/lang/String;
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v2
 
-    const-string v4, " x2="
+    const-string v3, " x="
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v2
 
-    iget v4, v9, Lcom/cq/popo/core/Action;->x2:F
+    iget v3, v13, Lcom/cq/popo/core/Action;->x:F
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v2
 
-    const-string v4, " y2="
+    const-string v3, " y="
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v2
 
-    iget v4, v9, Lcom/cq/popo/core/Action;->y2:F
+    iget v3, v13, Lcom/cq/popo/core/Action;->y:F
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v2
 
-    const-string v4, " farmOffsetX="
+    const-string v3, " x2="
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v2
 
-    iget v4, v0, Lcom/cq/popo/PopoService$FrameRequest;->farmOffsetX:F
+    iget v3, v13, Lcom/cq/popo/core/Action;->x2:F
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v2
 
-    const-string v4, " message="
+    const-string v3, " y2="
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v2
 
-    iget-object v4, v9, Lcom/cq/popo/core/Action;->message:Ljava/lang/String;
+    iget v3, v13, Lcom/cq/popo/core/Action;->y2:F
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const-string v3, " farmOffsetX="
 
-    move-result-object v3
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v2, v3}, Lcom/cq/popo/MultiService;->trace(Ljava/lang/String;Ljava/lang/String;)V
+    move-result-object v2
 
-    iget-object v2, v9, Lcom/cq/popo/core/Action;->message:Ljava/lang/String;
+    iget v3, v0, Lcom/cq/popo/PopoService$FrameRequest;->farmOffsetX:F
 
-    invoke-virtual {p0, v2}, Lcom/cq/popo/PopoService;->status(Ljava/lang/String;)V
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    .line 225
-    iget-object v2, v9, Lcom/cq/popo/core/Action;->kind:Lcom/cq/popo/core/Action$Kind;
+    move-result-object v2
 
-    sget-object v3, Lcom/cq/popo/core/Action$Kind;->NONE:Lcom/cq/popo/core/Action$Kind;
+    const-string v3, " message="
 
-    if-ne v2, v3, :cond_12
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v0, v9, Lcom/cq/popo/core/Action;->delay:I
+    move-result-object v2
 
-    invoke-virtual {p0, v0}, Lcom/cq/popo/PopoService;->schedule(I)V
+    iget-object v3, v13, Lcom/cq/popo/core/Action;->message:Ljava/lang/String;
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v1, v2}, Lcom/cq/popo/MultiService;->trace(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v1, v13, Lcom/cq/popo/core/Action;->message:Ljava/lang/String;
+
+    invoke-virtual {v11, v1}, Lcom/cq/popo/PopoService;->status(Ljava/lang/String;)V
+
+    .line 234
+    iget-object v1, v13, Lcom/cq/popo/core/Action;->kind:Lcom/cq/popo/core/Action$Kind;
+
+    sget-object v2, Lcom/cq/popo/core/Action$Kind;->NONE:Lcom/cq/popo/core/Action$Kind;
+
+    if-ne v1, v2, :cond_13
+
+    iget v0, v13, Lcom/cq/popo/core/Action;->delay:I
+
+    invoke-virtual {v11, v0}, Lcom/cq/popo/PopoService;->schedule(I)V
 
     return-void
 
-    .line 226
-    :cond_12
-    iget-object v3, v11, Lcom/cq/popo/PopoService;->townGesture:Lcom/cq/popo/PopoTownGesture;
-
-    iget v4, v0, Lcom/cq/popo/PopoService$FrameRequest;->token:I
-
-    iget v7, v1, Lcom/cq/popo/core/Observation;->width:F
-
-    iget v8, v1, Lcom/cq/popo/core/Observation;->height:F
-
-    move-object v5, v9
-
-    invoke-virtual/range {v3 .. v8}, Lcom/cq/popo/PopoTownGesture;->onAction(ILcom/cq/popo/core/Action;Landroid/graphics/Rect;FF)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_13
-
-    return-void
-
-    .line 227
+    .line 235
     :cond_13
-    new-instance v13, Lcom/cq/popo/PopoService$PendingFarm;
+    iget-object v2, v11, Lcom/cq/popo/PopoService;->townGesture:Lcom/cq/popo/PopoTownGesture;
+
+    iget v3, v0, Lcom/cq/popo/PopoService$FrameRequest;->token:I
+
+    iget v6, v9, Lcom/cq/popo/core/Observation;->width:F
+
+    iget v7, v9, Lcom/cq/popo/core/Observation;->height:F
+
+    move-object v4, v13
+
+    move-object v5, v10
+
+    invoke-virtual/range {v2 .. v7}, Lcom/cq/popo/PopoTownGesture;->onAction(ILcom/cq/popo/core/Action;Landroid/graphics/Rect;FF)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_14
+
+    return-void
+
+    .line 236
+    :cond_14
+    iget-object v1, v11, Lcom/cq/popo/PopoService;->shopGuard:Lcom/cq/popo/ShopScanGuard;
+
+    invoke-virtual {v1, v9, v13}, Lcom/cq/popo/ShopScanGuard;->virtual(Lcom/cq/popo/core/Observation;Lcom/cq/popo/core/Action;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_15
+
+    .line 239
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v0, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget v1, v11, Lcom/cq/popo/PopoService;->slot:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "guard virtual-swipe"
+
+    invoke-static {v0, v1}, Lcom/cq/popo/MultiService;->trace(Ljava/lang/String;Ljava/lang/String;)V
+
+    const/16 v0, 0x15e
+
+    invoke-virtual {v11, v0}, Lcom/cq/popo/PopoService;->schedule(I)V
+
+    return-void
+
+    .line 241
+    :cond_15
+    iget-object v1, v11, Lcom/cq/popo/PopoService;->shopGuard:Lcom/cq/popo/ShopScanGuard;
+
+    invoke-virtual {v1, v13}, Lcom/cq/popo/ShopScanGuard;->canonicalTap(Lcom/cq/popo/core/Action;)Z
+
+    move-result v1
+
+    .line 242
+    new-instance v14, Lcom/cq/popo/PopoService$PendingFarm;
 
     iget v2, v0, Lcom/cq/popo/PopoService$FrameRequest;->token:I
 
-    iget v4, v1, Lcom/cq/popo/core/Observation;->width:F
+    if-eqz v1, :cond_16
 
-    iget v5, v1, Lcom/cq/popo/core/Observation;->height:F
+    const v3, 0x44924000    # 1170.0f
+
+    goto :goto_5
+
+    :cond_16
+    iget v3, v9, Lcom/cq/popo/core/Observation;->width:F
+
+    :goto_5
+    move v4, v3
+
+    if-eqz v1, :cond_17
+
+    const/high16 v3, 0x44070000    # 540.0f
+
+    goto :goto_6
+
+    :cond_17
+    iget v3, v9, Lcom/cq/popo/core/Observation;->height:F
+
+    :goto_6
+    move v5, v3
 
     iget-wide v6, v0, Lcom/cq/popo/PopoService$FrameRequest;->capturedAt:J
 
-    iget-object v3, v1, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
+    iget-object v3, v9, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
 
     invoke-virtual {v3}, Lcom/cq/popo/core/Observation$Screen;->name()Ljava/lang/String;
 
     move-result-object v8
 
-    iget v10, v0, Lcom/cq/popo/PopoService$FrameRequest;->farmOffsetX:F
+    if-eqz v1, :cond_18
+
+    const/4 v0, 0x0
+
+    goto :goto_7
+
+    :cond_18
+    iget v0, v0, Lcom/cq/popo/PopoService$FrameRequest;->farmOffsetX:F
+
+    :goto_7
+    move v10, v0
 
     invoke-static/range {p2 .. p2}, Lcom/cq/popo/ChallengeStageAdapter;->stageSelection(Lcom/cq/popo/core/Observation;)Z
 
-    move-result v14
+    move-result v15
 
-    move-object v0, v13
+    move-object v0, v14
 
-    move-object v1, p0
+    move-object/from16 v1, p0
 
-    move-object v3, v9
+    move-object v3, v13
 
     move v9, v10
 
-    move v10, v14
+    move v10, v15
 
     invoke-direct/range {v0 .. v10}, Lcom/cq/popo/PopoService$PendingFarm;-><init>(Lcom/cq/popo/PopoService;ILcom/cq/popo/core/Action;FFJLjava/lang/String;FZ)V
 
-    iput-object v13, v11, Lcom/cq/popo/PopoService;->pendingFarm:Lcom/cq/popo/PopoService$PendingFarm;
+    iput-object v14, v11, Lcom/cq/popo/PopoService;->pendingFarm:Lcom/cq/popo/PopoService$PendingFarm;
 
-    .line 228
+    .line 243
     iget-object v0, v11, Lcom/cq/popo/PopoService;->main:Landroid/os/Handler;
 
     iget-object v1, v11, Lcom/cq/popo/PopoService;->pendingFarm:Lcom/cq/popo/PopoService$PendingFarm;
@@ -2204,17 +2403,19 @@
 
     invoke-virtual {v0, v1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    invoke-virtual {p0, v12}, Lcom/cq/popo/PopoService;->schedule(I)V
+    const/16 v0, 0x15e
 
-    .line 229
+    invoke-virtual {v11, v0}, Lcom/cq/popo/PopoService;->schedule(I)V
+
+    .line 244
     return-void
 
-    .line 193
-    :cond_14
-    :goto_3
+    .line 198
+    :cond_19
+    :goto_8
     const-string v0, "\ud654\uba74 \ud310\ub3c5 \uc9c0\uc5f0 \u00b7 \uc790\ub3d9 \uc7ac\uc2dc\ub3c4"
 
-    invoke-direct {p0, v0, v2}, Lcom/cq/popo/PopoService;->deferCapture(Ljava/lang/String;I)V
+    invoke-direct {v11, v0, v1}, Lcom/cq/popo/PopoService;->deferCapture(Ljava/lang/String;I)V
 
     return-void
 .end method
@@ -2222,7 +2423,7 @@
 .method frameRequest()Lcom/cq/popo/PopoService$FrameRequest;
     .locals 8
 
-    .line 141
+    .line 142
     new-instance v7, Lcom/cq/popo/PopoService$FrameRequest;
 
     iget-object v0, p0, Lcom/cq/popo/PopoService;->gate:Lcom/cq/popo/core/SessionGate;
@@ -2251,7 +2452,7 @@
 .method public generation()J
     .locals 2
 
-    .line 66
+    .line 67
     iget-wide v0, p0, Lcom/cq/popo/PopoService;->generation:J
 
     return-wide v0
@@ -2260,7 +2461,7 @@
 .method public geometry()Lcom/cq/popo/PaneGeometry;
     .locals 1
 
-    .line 67
+    .line 68
     iget-object v0, p0, Lcom/cq/popo/PopoService;->geometry:Lcom/cq/popo/PaneGeometry;
 
     return-object v0
@@ -2269,7 +2470,7 @@
 .method public getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
     .locals 1
 
-    .line 62
+    .line 63
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -2304,7 +2505,7 @@
 .method inspect(Lcom/cq/popo/PopoService$FrameRequest;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;J)Lcom/cq/popo/core/Observation;
     .locals 24
 
-    .line 164
+    .line 168
     move-object/from16 v0, p0
 
     move-object/from16 v9, p1
@@ -2321,13 +2522,13 @@
 
     return-object v10
 
-    .line 165
+    .line 169
     :cond_0
     move-wide/from16 v11, p4
 
     iput-wide v11, v9, Lcom/cq/popo/PopoService$FrameRequest;->capturedAt:J
 
-    .line 166
+    .line 170
     new-instance v3, Landroid/graphics/Rect;
 
     const/4 v13, 0x0
@@ -2338,7 +2539,7 @@
 
     invoke-direct {v3, v13, v13, v14, v15}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    .line 167
+    .line 171
     iget-object v1, v0, Lcom/cq/popo/PopoService;->recognition:Lcom/cq/popo/QuizSnapshot$Recognition;
 
     iget-object v4, v9, Lcom/cq/popo/PopoService$FrameRequest;->controls:Landroid/graphics/Rect;
@@ -2353,7 +2554,7 @@
 
     move-result-object v1
 
-    .line 169
+    .line 173
     iget-object v2, v1, Lcom/cq/popo/QuizSnapshot;->observation:Lkr/cq/common/quiz/QuizVision$Observation;
 
     iget-boolean v2, v2, Lkr/cq/common/quiz/QuizVision$Observation;->present:Z
@@ -2372,7 +2573,7 @@
 
     goto/16 :goto_0
 
-    .line 171
+    .line 175
     :cond_1
     const v2, 0x44400555
 
@@ -2380,14 +2581,14 @@
 
     move-result v2
 
-    .line 172
+    .line 176
     const/16 v4, 0x163
 
     invoke-static {v8, v2, v4, v3}, Landroid/graphics/Bitmap;->createScaledBitmap(Landroid/graphics/Bitmap;IIZ)Landroid/graphics/Bitmap;
 
     move-result-object v5
 
-    .line 174
+    .line 178
     mul-int/lit16 v6, v2, 0x163
 
     :try_start_0
@@ -2411,15 +2612,15 @@
 
     invoke-virtual/range {v16 .. v23}, Landroid/graphics/Bitmap;->getPixels([IIIIIII)V
 
-    .line 175
+    .line 179
     new-instance v7, Lcom/cq/popo/core/RgbImage;
 
     invoke-direct {v7, v2, v4, v6}, Lcom/cq/popo/core/RgbImage;-><init>(II[I)V
 
-    .line 176
+    .line 180
     iget-object v6, v9, Lcom/cq/popo/PopoService$FrameRequest;->controls:Landroid/graphics/Rect;
 
-    .line 177
+    .line 181
     invoke-virtual {v6}, Landroid/graphics/Rect;->isEmpty()Z
 
     move-result v16
@@ -2472,7 +2673,7 @@
 
     invoke-virtual {v7, v3, v10, v2, v4}, Lcom/cq/popo/core/RgbImage;->maskRect(IIII)V
 
-    .line 178
+    .line 182
     :cond_2
     iget-object v2, v0, Lcom/cq/popo/PopoService;->recognizer:Lcom/cq/popo/core/Recognizer;
 
@@ -2488,10 +2689,10 @@
 
     iput-object v3, v9, Lcom/cq/popo/PopoService$FrameRequest;->rawFarmScreen:Ljava/lang/String;
 
-    .line 179
+    .line 183
     iget-object v3, v0, Lcom/cq/popo/PopoService;->shopViewport:Lcom/cq/popo/ShopViewportAdapter;
 
-    .line 180
+    .line 184
     if-eqz v3, :cond_3
 
     invoke-virtual {v3, v7, v2}, Lcom/cq/popo/ShopViewportAdapter;->inspect(Lcom/cq/popo/core/RgbImage;Lcom/cq/popo/core/Observation;)Lcom/cq/popo/ShopViewportAdapter$Result;
@@ -2506,7 +2707,7 @@
 
     move-object v2, v3
 
-    .line 181
+    .line 185
     :cond_3
     iget-object v3, v0, Lcom/cq/popo/PopoService;->farmBattle:Lcom/cq/popo/FarmBattleAdapter;
 
@@ -2516,7 +2717,7 @@
 
     move-result-object v2
 
-    .line 182
+    .line 186
     :cond_4
     iget-object v3, v0, Lcom/cq/popo/PopoService;->challengeStages:Lcom/cq/popo/ChallengeStageAdapter;
 
@@ -2528,7 +2729,7 @@
 
     move-result-object v2
 
-    .line 183
+    .line 187
     :cond_5
     iget-object v3, v0, Lcom/cq/popo/PopoService;->townMerchant:Lcom/cq/popo/TownMerchantAdapter;
 
@@ -2537,23 +2738,39 @@
     invoke-virtual {v3, v7, v2}, Lcom/cq/popo/TownMerchantAdapter;->refine(Lcom/cq/popo/core/RgbImage;Lcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Observation;
 
     move-result-object v2
+
+    .line 188
+    :cond_6
+    iget-object v3, v2, Lcom/cq/popo/core/Observation;->screen:Lcom/cq/popo/core/Observation$Screen;
+
+    sget-object v4, Lcom/cq/popo/core/Observation$Screen;->SHOP:Lcom/cq/popo/core/Observation$Screen;
+
+    if-ne v3, v4, :cond_7
+
+    iget v3, v9, Lcom/cq/popo/PopoService$FrameRequest;->farmOffsetX:F
+
+    invoke-static {v7, v3}, Lcom/cq/popo/ShopScanGuard;->capture(Lcom/cq/popo/core/RgbImage;F)Lcom/cq/popo/ShopScanGuard$Sample;
+
+    move-result-object v3
+
+    iput-object v3, v9, Lcom/cq/popo/PopoService$FrameRequest;->shopSample:Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 184
-    :cond_6
-    if-eq v5, v8, :cond_7
+    .line 189
+    :cond_7
+    if-eq v5, v8, :cond_8
 
     invoke-virtual {v5}, Landroid/graphics/Bitmap;->recycle()V
 
-    .line 186
-    :cond_7
+    .line 191
+    :cond_8
     move-object v10, v2
 
     :goto_0
     iput-object v1, v10, Lcom/cq/popo/core/Observation;->quiz:Lcom/cq/popo/QuizSnapshot;
 
-    .line 187
+    .line 192
     iget v4, v9, Lcom/cq/popo/PopoService$FrameRequest;->token:I
 
     iget-object v7, v9, Lcom/cq/popo/PopoService$FrameRequest;->controls:Landroid/graphics/Rect;
@@ -2562,13 +2779,13 @@
 
     sget-object v2, Lcom/cq/popo/core/Observation$Screen;->RECOVERY:Lcom/cq/popo/core/Observation$Screen;
 
-    if-ne v1, v2, :cond_8
+    if-ne v1, v2, :cond_9
 
     const/16 v16, 0x1
 
     goto :goto_1
 
-    :cond_8
+    :cond_9
     const/16 v16, 0x0
 
     :goto_1
@@ -2588,40 +2805,40 @@
 
     iput-object v0, v10, Lcom/cq/popo/core/Observation;->duel:Lcom/cq/popo/DuelSnapshot;
 
-    .line 188
+    .line 193
     invoke-virtual/range {p1 .. p1}, Lcom/cq/popo/PopoService$FrameRequest;->current()Z
 
     move-result v0
 
-    if-eqz v0, :cond_9
+    if-eqz v0, :cond_a
 
     goto :goto_2
 
-    :cond_9
+    :cond_a
     const/4 v10, 0x0
 
     :goto_2
     return-object v10
 
-    .line 184
+    .line 189
     :catchall_0
     move-exception v0
 
-    if-eq v5, v8, :cond_a
+    if-eq v5, v8, :cond_b
 
     invoke-virtual {v5}, Landroid/graphics/Bitmap;->recycle()V
 
-    :cond_a
+    :cond_b
     throw v0
 .end method
 
 .method public isSafePath(Landroid/graphics/Path;)Z
     .locals 3
 
-    .line 82
+    .line 83
     iget-object v0, p0, Lcom/cq/popo/PopoService;->geometry:Lcom/cq/popo/PaneGeometry;
 
-    .line 83
+    .line 84
     if-eqz v0, :cond_0
 
     invoke-virtual {v0, p1}, Lcom/cq/popo/PaneGeometry;->containsCanonicalPath(Landroid/graphics/Path;)Z
@@ -2668,7 +2885,7 @@
 .method public keys()I
     .locals 1
 
-    .line 75
+    .line 76
     iget-object v0, p0, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
 
     iget v0, v0, Lcom/cq/popo/core/Controller;->keys:I
@@ -2679,7 +2896,7 @@
 .method synthetic lambda$dispatchGesture$0$com-cq-popo-PopoService()Z
     .locals 1
 
-    .line 91
+    .line 92
     invoke-virtual {p0}, Lcom/cq/popo/PopoService;->physicalAllowed()Z
 
     move-result v0
@@ -2690,7 +2907,7 @@
 .method public onAccessibilityEvent(Landroid/view/accessibility/AccessibilityEvent;)V
     .locals 1
 
-    .line 139
+    .line 140
     iget-object v0, p0, Lcom/cq/popo/PopoService;->duelBridge:Lcom/cq/popo/PopoDuelBridge;
 
     invoke-virtual {v0, p1}, Lcom/cq/popo/PopoDuelBridge;->onAccessibilityEvent(Landroid/view/accessibility/AccessibilityEvent;)V
@@ -2701,7 +2918,7 @@
 .method public physicalAllowed()Z
     .locals 1
 
-    .line 80
+    .line 81
     invoke-virtual {p0}, Lcom/cq/popo/PopoService;->running()Z
 
     move-result v0
@@ -2736,7 +2953,7 @@
 .method public quizCurrentBounds()Landroid/graphics/Rect;
     .locals 4
 
-    .line 79
+    .line 80
     invoke-virtual {p0}, Lcom/cq/popo/PopoService;->windowVisible()Z
 
     move-result v0
@@ -2767,7 +2984,7 @@
 .method public quizRecognition()Lcom/cq/popo/QuizSnapshot$Recognition;
     .locals 1
 
-    .line 65
+    .line 66
     iget-object v0, p0, Lcom/cq/popo/PopoService;->recognition:Lcom/cq/popo/QuizSnapshot$Recognition;
 
     return-object v0
@@ -2776,7 +2993,7 @@
 .method public resetCounters()V
     .locals 1
 
-    .line 135
+    .line 136
     iget-object v0, p0, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
 
     invoke-virtual {v0}, Lcom/cq/popo/core/Controller;->resetCounters()V
@@ -2793,7 +3010,7 @@
 .method public running()Z
     .locals 1
 
-    .line 71
+    .line 72
     iget-object v0, p0, Lcom/cq/popo/PopoService;->gate:Lcom/cq/popo/core/SessionGate;
 
     invoke-virtual {v0}, Lcom/cq/popo/core/SessionGate;->running()Z
@@ -2806,7 +3023,7 @@
 .method schedule(I)V
     .locals 4
 
-    .line 245
+    .line 260
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
     move-result-wide v0
@@ -2833,7 +3050,7 @@
 .method selectedPackage()Ljava/lang/String;
     .locals 1
 
-    .line 70
+    .line 71
     iget-object v0, p0, Lcom/cq/popo/PopoService;->packageName:Ljava/lang/String;
 
     return-object v0
@@ -2842,7 +3059,7 @@
 .method public setTargetStage(I)V
     .locals 2
 
-    .line 134
+    .line 135
     iput p1, p0, Lcom/cq/popo/PopoService;->targetStage:I
 
     iget-object v0, p0, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
@@ -2879,7 +3096,7 @@
 .method public startRun()V
     .locals 4
 
-    .line 120
+    .line 121
     invoke-virtual {p0}, Lcom/cq/popo/PopoService;->running()Z
 
     move-result v0
@@ -2888,7 +3105,7 @@
 
     return-void
 
-    .line 121
+    .line 122
     :cond_0
     iget-object v0, p0, Lcom/cq/popo/PopoService;->recognizer:Lcom/cq/popo/core/Recognizer;
 
@@ -2900,7 +3117,7 @@
 
     return-void
 
-    .line 122
+    .line 123
     :cond_1
     iget v0, p0, Lcom/cq/popo/PopoService;->windowId:I
 
@@ -2912,7 +3129,7 @@
 
     goto/16 :goto_1
 
-    .line 123
+    .line 124
     :cond_2
     iget-object v0, p0, Lcom/cq/popo/PopoService;->host:Lcom/cq/popo/MultiService;
 
@@ -2944,7 +3161,7 @@
 
     return-void
 
-    .line 124
+    .line 125
     :cond_3
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -3014,7 +3231,7 @@
 
     invoke-static {v0, v1}, Lcom/cq/popo/MultiService;->trace(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 125
+    .line 126
     iget-wide v0, p0, Lcom/cq/popo/PopoService;->generation:J
 
     const-wide/16 v2, 0x1
@@ -3069,7 +3286,7 @@
 
     invoke-virtual {v0, v1}, Lcom/cq/popo/core/Controller;->setTargetStage(I)V
 
-    .line 126
+    .line 127
     iget-object v0, p0, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
 
     invoke-virtual {v0}, Lcom/cq/popo/core/Controller;->start()V
@@ -3077,6 +3294,10 @@
     iget-object v0, p0, Lcom/cq/popo/PopoService;->delegateCount:Lcom/cq/popo/DelegateCountDrag;
 
     invoke-virtual {v0}, Lcom/cq/popo/DelegateCountDrag;->reset()V
+
+    iget-object v0, p0, Lcom/cq/popo/PopoService;->shopGuard:Lcom/cq/popo/ShopScanGuard;
+
+    invoke-virtual {v0}, Lcom/cq/popo/ShopScanGuard;->reset()V
 
     iget-object v0, p0, Lcom/cq/popo/PopoService;->gate:Lcom/cq/popo/core/SessionGate;
 
@@ -3110,7 +3331,7 @@
 
     iput-wide v0, p0, Lcom/cq/popo/PopoService;->dueAt:J
 
-    .line 127
+    .line 128
     invoke-virtual {p0}, Lcom/cq/popo/PopoService;->windowVisible()Z
 
     move-result v0
@@ -3131,10 +3352,10 @@
 
     invoke-virtual {v0}, Lcom/cq/popo/MultiService;->wakeCapture()V
 
-    .line 128
+    .line 129
     return-void
 
-    .line 122
+    .line 123
     :cond_5
     :goto_1
     const-string v0, "\ucc3d \uc5f0\uacb0\uc5d0\uc11c \ud45c\uc2dc \uc911\uc778 \ud06c\ud018 \ucc3d\uc744 \uc120\ud0dd\ud558\uc138\uc694"
@@ -3147,7 +3368,7 @@
 .method status(Ljava/lang/String;)V
     .locals 3
 
-    .line 246
+    .line 261
     if-eqz p1, :cond_1
 
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
@@ -3218,7 +3439,7 @@
 .method public statusText()Ljava/lang/String;
     .locals 1
 
-    .line 72
+    .line 73
     iget-object v0, p0, Lcom/cq/popo/PopoService;->status:Ljava/lang/String;
 
     return-object v0
@@ -3227,7 +3448,7 @@
 .method public stopAndHidePanel()V
     .locals 0
 
-    .line 133
+    .line 134
     invoke-virtual {p0}, Lcom/cq/popo/PopoService;->stopRun()V
 
     return-void
@@ -3236,7 +3457,7 @@
 .method public stopRun()V
     .locals 4
 
-    .line 130
+    .line 131
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -3291,7 +3512,7 @@
 
     invoke-virtual {v0, p0}, Lcom/cq/popo/MultiGestureBroker;->cancel(Lcom/cq/popo/PopoService;)V
 
-    .line 131
+    .line 132
     iget-object v0, p0, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
 
     invoke-virtual {v0}, Lcom/cq/popo/core/Controller;->stop()V
@@ -3299,6 +3520,10 @@
     iget-object v0, p0, Lcom/cq/popo/PopoService;->delegateCount:Lcom/cq/popo/DelegateCountDrag;
 
     invoke-virtual {v0}, Lcom/cq/popo/DelegateCountDrag;->reset()V
+
+    iget-object v0, p0, Lcom/cq/popo/PopoService;->shopGuard:Lcom/cq/popo/ShopScanGuard;
+
+    invoke-virtual {v0}, Lcom/cq/popo/ShopScanGuard;->reset()V
 
     iget-object v0, p0, Lcom/cq/popo/PopoService;->quizBridge:Lcom/cq/popo/PopoQuizBridge;
 
@@ -3322,14 +3547,14 @@
 
     invoke-virtual {p0, v0}, Lcom/cq/popo/PopoService;->status(Ljava/lang/String;)V
 
-    .line 132
+    .line 133
     return-void
 .end method
 
 .method public submitGesture(Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;Ljava/lang/Runnable;Lcom/cq/duel/TouchController$Guard;Z)Z
     .locals 9
 
-    .line 87
+    .line 88
     iget-object v0, p0, Lcom/cq/popo/PopoService;->host:Lcom/cq/popo/MultiService;
 
     invoke-virtual {v0}, Lcom/cq/popo/MultiService;->broker()Lcom/cq/popo/MultiGestureBroker;
@@ -3369,7 +3594,7 @@
         }
     .end annotation
 
-    .line 63
+    .line 64
     new-instance v0, Lcom/cq/popo/ShopViewportAdapter;
 
     invoke-direct {v0, p1}, Lcom/cq/popo/ShopViewportAdapter;-><init>(Ljava/util/Map;)V
@@ -3393,7 +3618,7 @@
         }
     .end annotation
 
-    .line 64
+    .line 65
     iput-object p2, p0, Lcom/cq/popo/PopoService;->shopViewport:Lcom/cq/popo/ShopViewportAdapter;
 
     new-instance p2, Lcom/cq/popo/FarmBattleAdapter;
@@ -3430,7 +3655,7 @@
 .method public tickets()I
     .locals 1
 
-    .line 74
+    .line 75
     iget-object v0, p0, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
 
     iget v0, v0, Lcom/cq/popo/core/Controller;->tickets:I
@@ -3441,7 +3666,7 @@
 .method unavailable(Ljava/lang/String;I)V
     .locals 4
 
-    .line 243
+    .line 258
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -3518,19 +3743,19 @@
 
     invoke-virtual {p0, p2}, Lcom/cq/popo/PopoService;->schedule(I)V
 
-    .line 244
+    .line 259
     return-void
 .end method
 
 .method updateOcclusion(Lcom/cq/popo/PaneOcclusion;)V
     .locals 4
 
-    .line 99
+    .line 100
     iget-object v0, p0, Lcom/cq/popo/PopoService;->occlusion:Lcom/cq/popo/PaneOcclusion;
 
     iput-object p1, p0, Lcom/cq/popo/PopoService;->occlusion:Lcom/cq/popo/PaneOcclusion;
 
-    .line 100
+    .line 101
     if-eqz v0, :cond_1
 
     if-eqz p1, :cond_0
@@ -3541,7 +3766,7 @@
 
     if-nez p1, :cond_1
 
-    .line 101
+    .line 102
     :cond_0
     const/4 p1, 0x1
 
@@ -3583,7 +3808,7 @@
 
     invoke-virtual {p1}, Lcom/cq/popo/core/Controller;->onUnavailable()V
 
-    .line 103
+    .line 104
     :cond_1
     return-void
 .end method
@@ -3591,7 +3816,7 @@
 .method updateWindow(Lcom/cq/popo/GameWindowPolicy$Candidate;Z)V
     .locals 8
 
-    .line 106
+    .line 107
     const/4 v0, 0x0
 
     const/4 v1, 0x1
@@ -3607,7 +3832,7 @@
     :cond_0
     move p2, v0
 
-    .line 107
+    .line 108
     :goto_0
     iget-boolean v2, p0, Lcom/cq/popo/PopoService;->visible:Z
 
@@ -3622,7 +3847,7 @@
     :cond_1
     move v2, v0
 
-    .line 108
+    .line 109
     :goto_1
     if-nez p1, :cond_2
 
@@ -3649,7 +3874,7 @@
 
     move-object p1, v3
 
-    .line 109
+    .line 110
     :goto_2
     iget-object v3, p0, Lcom/cq/popo/PopoService;->geometry:Lcom/cq/popo/PaneGeometry;
 
@@ -3683,7 +3908,7 @@
     :cond_4
     move v0, v1
 
-    .line 110
+    .line 111
     :cond_5
     iget-boolean v3, p0, Lcom/cq/popo/PopoService;->visible:Z
 
@@ -3691,7 +3916,7 @@
 
     if-eqz v0, :cond_9
 
-    .line 111
+    .line 112
     :cond_6
     invoke-direct {p0, v1}, Lcom/cq/popo/PopoService;->cancelFarm(Z)V
 
@@ -3723,7 +3948,7 @@
 
     invoke-virtual {v1}, Lcom/cq/popo/PopoTownGesture;->reset()V
 
-    .line 112
+    .line 113
     if-eqz v0, :cond_7
 
     iget-object v0, p0, Lcom/cq/popo/PopoService;->duelBridge:Lcom/cq/popo/PopoDuelBridge;
@@ -3739,20 +3964,20 @@
 
     invoke-virtual {v0}, Lcom/cq/popo/PopoDuelBridge;->onUnavailable()V
 
-    .line 113
+    .line 114
     :cond_8
     :goto_3
     iget-object v0, p0, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
 
     invoke-virtual {v0}, Lcom/cq/popo/core/Controller;->onUnavailable()V
 
-    .line 115
+    .line 116
     :cond_9
     iput-object p1, p0, Lcom/cq/popo/PopoService;->geometry:Lcom/cq/popo/PaneGeometry;
 
     iput-boolean p2, p0, Lcom/cq/popo/PopoService;->visible:Z
 
-    .line 116
+    .line 117
     invoke-virtual {p0}, Lcom/cq/popo/PopoService;->running()Z
 
     move-result p1
@@ -3767,7 +3992,7 @@
 
     goto :goto_4
 
-    .line 117
+    .line 118
     :cond_a
     invoke-virtual {p0}, Lcom/cq/popo/PopoService;->running()Z
 
@@ -3781,7 +4006,7 @@
 
     invoke-virtual {p0, p1}, Lcom/cq/popo/PopoService;->status(Ljava/lang/String;)V
 
-    .line 118
+    .line 119
     :cond_b
     :goto_4
     return-void
@@ -3790,7 +4015,7 @@
 .method wantsCapture(J)Z
     .locals 2
 
-    .line 77
+    .line 78
     invoke-virtual {p0}, Lcom/cq/popo/PopoService;->running()Z
 
     move-result v0
@@ -3823,7 +4048,7 @@
 .method public windowId()I
     .locals 1
 
-    .line 69
+    .line 70
     iget v0, p0, Lcom/cq/popo/PopoService;->windowId:I
 
     return v0
@@ -3832,7 +4057,7 @@
 .method public windowVisible()Z
     .locals 1
 
-    .line 68
+    .line 69
     iget-boolean v0, p0, Lcom/cq/popo/PopoService;->visible:Z
 
     if-eqz v0, :cond_0

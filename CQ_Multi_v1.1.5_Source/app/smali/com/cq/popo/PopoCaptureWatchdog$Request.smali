@@ -28,6 +28,18 @@
 # direct methods
 .method private constructor <init>(Lcom/cq/popo/PopoCaptureWatchdog;IJ)V
     .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x0,
+            0x0
+        }
+        names = {
+            null,
+            null,
+            null
+        }
+    .end annotation
 
     .line 39
     iput-object p1, p0, Lcom/cq/popo/PopoCaptureWatchdog$Request;->this$0:Lcom/cq/popo/PopoCaptureWatchdog;

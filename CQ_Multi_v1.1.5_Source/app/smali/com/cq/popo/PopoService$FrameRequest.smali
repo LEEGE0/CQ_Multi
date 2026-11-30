@@ -35,6 +35,8 @@
 
 .field volatile rawFarmScreen:Ljava/lang/String;
 
+.field volatile shopSample:Ljava/lang/Object;
+
 .field final stageChoice:I
 
 .field final token:I
@@ -44,15 +46,15 @@
 .method constructor <init>(Lcom/cq/popo/PopoService;IJLcom/cq/popo/PaneGeometry;Landroid/graphics/Rect;)V
     .locals 1
 
-    .line 156
+    .line 160
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 154
+    .line 158
     const-string v0, "not-inspected"
 
     iput-object v0, p0, Lcom/cq/popo/PopoService$FrameRequest;->rawFarmScreen:Ljava/lang/String;
 
-    .line 157
+    .line 161
     iput-object p1, p0, Lcom/cq/popo/PopoService$FrameRequest;->pane:Lcom/cq/popo/PopoService;
 
     iput p2, p0, Lcom/cq/popo/PopoService$FrameRequest;->token:I
@@ -75,7 +77,7 @@
 
     iput-object p3, p0, Lcom/cq/popo/PopoService$FrameRequest;->coverage:Lcom/cq/popo/PaneOcclusion;
 
-    .line 158
+    .line 162
     invoke-static {p1}, Lcom/cq/popo/PopoService;->access$200(Lcom/cq/popo/PopoService;)Lcom/cq/popo/QuizSnapshot$Recognition;
 
     move-result-object p1
@@ -96,7 +98,7 @@
 
     iput-object p1, p0, Lcom/cq/popo/PopoService$FrameRequest;->quizToken:Lcom/cq/popo/QuizCaptureSession$Token;
 
-    .line 159
+    .line 163
     return-void
 .end method
 
@@ -105,7 +107,7 @@
 .method current()Z
     .locals 4
 
-    .line 160
+    .line 164
     iget-object v0, p0, Lcom/cq/popo/PopoService$FrameRequest;->pane:Lcom/cq/popo/PopoService;
 
     invoke-virtual {v0}, Lcom/cq/popo/PopoService;->running()Z

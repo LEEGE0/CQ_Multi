@@ -41,6 +41,24 @@
 # direct methods
 .method constructor <init>(Lcom/cq/popo/PopoTownGesture;ILcom/cq/popo/core/Action;Landroid/graphics/Rect;FF)V
     .locals 2
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x1010,
+            0x0,
+            0x0,
+            0x0,
+            0x0,
+            0x0
+        }
+        names = {
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+        }
+    .end annotation
 
     .line 60
     iput-object p1, p0, Lcom/cq/popo/PopoTownGesture$Pending;->this$0:Lcom/cq/popo/PopoTownGesture;

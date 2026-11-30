@@ -24,6 +24,14 @@
 # direct methods
 .method constructor <init>(Lcom/cq/popo/PopoDuelBridge;)V
     .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010
+        }
+        names = {
+            null
+        }
+    .end annotation
 
     .line 533
     iput-object p1, p0, Lcom/cq/popo/PopoDuelBridge$1;->this$0:Lcom/cq/popo/PopoDuelBridge;

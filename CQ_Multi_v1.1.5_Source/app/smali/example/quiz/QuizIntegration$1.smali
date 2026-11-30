@@ -32,6 +32,23 @@
 # direct methods
 .method constructor <init>(Lexample/quiz/QuizIntegration;JJLkr/cq/common/quiz/QuizGate$Decision;Lkr/cq/common/quiz/QuizVision$Observation;)V
     .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010,
+            0x1010,
+            0x1010,
+            0x1010
+        }
+        names = {
+            null,
+            null,
+            null,
+            null,
+            null
+        }
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()V"
