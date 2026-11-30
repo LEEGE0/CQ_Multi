@@ -1214,8 +1214,8 @@
       "sha256": "95794deb7a7ee01480dd190ec86f8e68c740f0e004f81dcfc7a1ac6e2f5775af"
     },
     "app/smali/com/cq/popo/core/Controller.smali": {
-      "size": 49335,
-      "sha256": "95be94d965dfffd7f27b577d295b71db33ea88b8f409d6390fd40a3681fe0df8"
+      "size": 51638,
+      "sha256": "f2ba412d7a25e01f63c9390b591b526d355f2b5ed8114d0a0222bb24938cd54f"
     },
     "app/smali/com/cq/popo/core/Matcher$Match.smali": {
       "size": 1727,

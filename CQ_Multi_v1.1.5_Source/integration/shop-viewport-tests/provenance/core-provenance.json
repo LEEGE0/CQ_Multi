@@ -17,11 +17,11 @@
   },
   {
     "file": "Controller.smali",
-    "source_sha256": "95be94d965dfffd7f27b577d295b71db33ea88b8f409d6390fd40a3681fe0df8",
-    "apk_smali_sha256": "95be94d965dfffd7f27b577d295b71db33ea88b8f409d6390fd40a3681fe0df8",
+    "source_sha256": "f2ba412d7a25e01f63c9390b591b526d355f2b5ed8114d0a0222bb24938cd54f",
+    "apk_smali_sha256": "f2ba412d7a25e01f63c9390b591b526d355f2b5ed8114d0a0222bb24938cd54f",
     "exact_equal": true,
     "all_method_blocks_equal": true,
-    "source_methods": 16
+    "source_methods": 18
   },
   {
     "file": "Matcher$Match.smali",
