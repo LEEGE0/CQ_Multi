@@ -668,7 +668,7 @@
 .method private townSearch(Lcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Action;
     .locals 4
 
-    # Town Popo search: alternate the bottom-right Start and Village buttons.
+    # Town Popo search: alternate the bottom-right Start and bottom-left Village buttons.
     # Returning to the village snaps the view where Popo stands, so no drag is needed.
     # leftSearchDrags counts Start/Village round trips; rightSearchDrags>=12 means done.
     const/4 v0, 0x0
@@ -772,7 +772,7 @@
 .method private townHopReturn(Lcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Action;
     .locals 4
 
-    # After a search Start tap, press the Village button at the same bottom-right spot.
+    # After a search Start tap, press the bottom-left Village button on the portal screen.
     iget-boolean v0, p0, Lcom/cq/popo/core/Controller;->townHop:Z
 
     if-eqz v0, :cond_none
@@ -797,9 +797,12 @@
 
     if-lez v2, :cond_none
 
+    # Village sits bottom-left, mirroring the bottom-right Start button.
     iget v2, p0, Lcom/cq/popo/core/Controller;->townHopX:F
 
-    mul-float/2addr v0, v2
+    mul-float/2addr v2, v0
+
+    sub-float/2addr v0, v2
 
     iget v2, p0, Lcom/cq/popo/core/Controller;->townHopY:F
 
@@ -811,7 +814,7 @@
 
     const-string v0, "townReturn"
 
-    const-string v1, "\ud3ec\ud3ec \ud0d0\uc0c9 \u00b7 \uc6b0\uce21 \ud558\ub2e8 \ub9c8\uc744 \ub204\ub974\uae30"
+    const-string v1, "\ud3ec\ud3ec \ud0d0\uc0c9 \u00b7 \uc88c\uce21 \ud558\ub2e8 \ub9c8\uc744 \ub204\ub974\uae30"
 
     invoke-static {v0, v2, v1}, Lcom/cq/popo/core/Action;->tap(Ljava/lang/String;Lcom/cq/popo/core/Observation$Point;Ljava/lang/String;)Lcom/cq/popo/core/Action;
 

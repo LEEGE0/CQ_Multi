@@ -2,7 +2,7 @@
 """Execute the production town Popo search Smali (Start/Village hop) on boundary doubles.
 
 The search no longer drags the village. It taps the bottom-right Start button,
-then taps the Village button at the same relative spot on the portal screen,
+then taps the Village button at the mirrored bottom-left spot on the portal screen,
 which snaps the village view to where Popo stands. After five round trips the
 original final Start tap opens the challenge flow as before.
 """
@@ -62,8 +62,8 @@ def main():
         check(c['townHop'] and c['leftSearchDrags'] == hop, 'hop counted')
         back = vm.call(CONTROLLER, 'townHopReturn', [c, portals()])
         check(back['kind'] == 'TAP' and back['target'] == 'townReturn', 'portal must tap Village')
-        # Same relative bottom-right spot, scaled to the portal capture size.
-        check(abs(back['x'] - 1760.) < 1e-3 and abs(back['y'] - 880.) < 1e-3, 'Village position %r,%r' % (back['x'], back['y']))
+        # Mirrored bottom-left spot (Start is bottom-right), scaled to the portal capture size.
+        check(abs(back['x'] - 240.) < 1e-3 and abs(back['y'] - 880.) < 1e-3, 'Village position %r,%r' % (back['x'], back['y']))
         check(not c['townHop'], 'hop consumed')
         check(not vm.call(CONTROLLER, 'townHopReturn', [c, portals()]), 'normal portal flow after hop')
         assertions += 7
@@ -89,6 +89,13 @@ def main():
     check('Action;->townDrag(' not in raw, 'town drag search removed')
     check(raw.count('->townSearch(') == 1 and raw.count('->townHopReturn(') == 1, 'helpers wired into next()')
     assertions += 2
+    # Each pane scales independently: a narrow upper pane mirrors within its own width.
+    c3 = Obj('controller', leftSearchDrags=0, rightSearchDrags=0, searchingRight=False,
+             townHop=False, townHopX=0., townHopY=0.)
+    vm.call(CONTROLLER, 'townSearch', [c3, town(923., 520.)])
+    back = vm.call(CONTROLLER, 'townHopReturn', [c3, portals(923., 520.)])
+    check(abs(back['x'] - 43.) < 1e-3 and abs(back['y'] - 440.) < 1e-3, 'per-pane Village %r,%r' % (back['x'], back['y']))
+    assertions += 1
     print('TownHopTest: %d assertions passed' % assertions)
 
 

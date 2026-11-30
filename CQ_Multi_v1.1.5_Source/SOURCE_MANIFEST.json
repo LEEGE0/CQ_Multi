@@ -10,8 +10,8 @@
       "sha256": "5be23405b8db61713cc65ca7a8d92828961e29732f39c083936e25b560b99704"
     },
     "README_KO.md": {
-      "size": 21644,
-      "sha256": "8c9b16917a202a2a2d76b7fd770397029f2ace3b9c800197e60b2f992ee2efbf"
+      "size": 22453,
+      "sha256": "7001801010842844f881ad722e131757e2ba3e4d37a6546e5168e9f4d08ef1c2"
     },
     "SignApk.java": {
       "size": 3474,
@@ -27,7 +27,7 @@
     },
     "app/apktool.yml": {
       "size": 380,
-      "sha256": "029e55c437ce20817c91c75a54af390c33a13920b24261652bcfe73d5f417fa9"
+      "sha256": "a227cc89723aca83f4edc97b8d67abcdc38c6a0381b49189d2634dcebb23c52d"
     },
     "app/assets/challenge-stages/east_region_card.png": {
       "size": 4124,
@@ -302,12 +302,12 @@
       "sha256": "1ba7bc47de648ebc76d10d9442602e3fd6fc09f33404e67d45bf7fe000318c9b"
     },
     "app/smali/com/cq/duel/TouchController$1.smali": {
-      "size": 7207,
-      "sha256": "08c65533114a7ef910924f16a108c4c2b8b028858ecd4472cb5c224f7b4f91c3"
+      "size": 7385,
+      "sha256": "66a029d802c663e95500452a83b3ce65937715875f7e0f658681a1690c6cafac"
     },
     "app/smali/com/cq/duel/TouchController$2.smali": {
-      "size": 7761,
-      "sha256": "9bf4664b874979c0ef935a57e1bc72c8ebdce332b58f09022a58dcb1302b56ed"
+      "size": 8053,
+      "sha256": "155d7113c31d757756154ae485505a5f3297e0a1fb7512091c2b34afb4283b1f"
     },
     "app/smali/com/cq/duel/TouchController$Entropy.smali": {
       "size": 436,
@@ -330,8 +330,8 @@
       "sha256": "1dac05730ccfbc0e64c00008450a2b79974146941821b7887477fe1bd4eef5e9"
     },
     "app/smali/com/cq/duel/core/CombatInputGate$Foreground.smali": {
-      "size": 4173,
-      "sha256": "b3d0d914dd5c369e3785c33ade02639101bf76df04d1a1f3f3e46d136501ba63"
+      "size": 4568,
+      "sha256": "d13a1e8163551628411d90119b829ecbd40bc0aa0fa1a1209fe24c0cdb18d751"
     },
     "app/smali/com/cq/duel/core/CombatInputGate.smali": {
       "size": 15432,
@@ -350,24 +350,24 @@
       "sha256": "0e7fb0150e0fb98b7a1228a46cca6b17c5251e6ab28ccc5040c54a0bc17c4a15"
     },
     "app/smali/com/cq/duel/core/DuelEngine$Action.smali": {
-      "size": 7823,
-      "sha256": "9e4e2afae078ac757da5869a14b3d4c1228dcdab24c2bb2ca70680c5cacc7e81"
+      "size": 8218,
+      "sha256": "c29c04d6bea301a9625271c3d3d969f913d3503e3858f6ba8d35730172b1e5a8"
     },
     "app/smali/com/cq/duel/core/DuelEngine$Decision.smali": {
       "size": 896,
       "sha256": "e86d3b977f3e41148aaa49d25f3a6df6291e093d4e3f711b3f95b3303a2e0fdc"
     },
     "app/smali/com/cq/duel/core/DuelEngine$Screen.smali": {
-      "size": 8819,
-      "sha256": "8803a9a9796a53cf5755caaddfafa6526e055c8cb4f00f9f410f6b2d5635d2b8"
+      "size": 9214,
+      "sha256": "790012d45056d522aa3d2862a814bd2dbd15514a8af4de4a07522bb38c961338"
     },
     "app/smali/com/cq/duel/core/DuelEngine.smali": {
-      "size": 18690,
-      "sha256": "d4716a4a51880be0e80fdfa8e4085e5b1dd2ac9952ea52f1b6dd03bdc69f507f"
+      "size": 18566,
+      "sha256": "638d1c6e2e9dae25cd77fd39bab32fece3ffbb884e24a161172b6369de2d5eb5"
     },
     "app/smali/com/cq/duel/core/ForegroundPolicy$Kind.smali": {
-      "size": 4047,
-      "sha256": "50075e3559b2266ab5d532b961e60113ee1d4a2575d698e543ba5197beae763f"
+      "size": 4442,
+      "sha256": "d1f6a262b4d92ce8990bc0df22e9981e333aa9cd2112af617f12475dabe7dc3e"
     },
     "app/smali/com/cq/duel/core/ForegroundPolicy.smali": {
       "size": 2458,
@@ -390,8 +390,8 @@
       "sha256": "ebbae83e397efaa67149cab5b3373d71971a7c5d86f86588a27bd74902913276"
     },
     "app/smali/com/cq/duel/core/ResultButtons$State.smali": {
-      "size": 3890,
-      "sha256": "8b831937b452ee0f87b4f8fca0c7bb5ba612328bfdf916c4fb6bab860dbb08f9"
+      "size": 4285,
+      "sha256": "6170cb1a7874bfadbf09953fe655b08bdb8c8753406469fef0283326b48b6951"
     },
     "app/smali/com/cq/duel/core/ResultButtons.smali": {
       "size": 5852,
@@ -426,8 +426,8 @@
       "sha256": "c002e2844d9020a09017d338e99a0a419c2c2a5c1a012d8699680900fb7a1d35"
     },
     "app/smali/com/cq/duel/core/TicketState.smali": {
-      "size": 4589,
-      "sha256": "8b9310fcb6ef8f0c25ea206b4bd3643a82750674e4057e1aea66b863aafe3033"
+      "size": 5019,
+      "sha256": "da3d7eb2ead9327165ec807fb1ba1a37a0dbe3bc493e64867cdad2b7ea6ae9e3"
     },
     "app/smali/com/cq/duel/core/Vision$AssetSource.smali": {
       "size": 593,
@@ -510,8 +510,8 @@
       "sha256": "fde2a34dc7a9dbe26b70cc57c9f28c4618c22af8b3fd3c428726d3642deabc4a"
     },
     "app/smali/com/cq/popo/DuelWaitPolicy$Phase.smali": {
-      "size": 4255,
-      "sha256": "740b5d4ea9deebdf4d0668f7ee6ad1343e18ea494a03e9b7945176aecf15a70d"
+      "size": 4650,
+      "sha256": "93c53a59d2214bf7146e832c60c66f390399aeec4f757fb169b6c3a8722bb122"
     },
     "app/smali/com/cq/popo/DuelWaitPolicy.smali": {
       "size": 18373,
@@ -534,8 +534,8 @@
       "sha256": "0112e56916384918fe9a465c980ba53eb364e19fc3888532958b5a2121dee763"
     },
     "app/smali/com/cq/popo/GameWindowPolicy$1.smali": {
-      "size": 1916,
-      "sha256": "d517cb0d015571f78dcf1ae2611956ca1a57ac2aa9972592461f84c068345e9f"
+      "size": 2132,
+      "sha256": "4da01c1f5817d13e8e5958ce1acdbc1f846b4e1b5338dbf9ad7966415de13158"
     },
     "app/smali/com/cq/popo/GameWindowPolicy$Candidate.smali": {
       "size": 3662,
@@ -623,7 +623,7 @@
     },
     "app/smali/com/cq/popo/MultiActivity.smali": {
       "size": 52746,
-      "sha256": "b224207040865ea1c08d7fdfc0fd483690cf2cea15bcefdab5dcc59e49c82ed0"
+      "sha256": "0dfde37637d29c0cb5d25d2fbe528a9574e88e1acbc5a31424c6915a5e9c9b74"
     },
     "app/smali/com/cq/popo/MultiDiagnostics$1.smali": {
       "size": 345,
@@ -647,7 +647,7 @@
     },
     "app/smali/com/cq/popo/MultiDiagnostics.smali": {
       "size": 28426,
-      "sha256": "e4184772b61247adfdd99c435df7abd849eb1218a2edea594ec406922a985bf8"
+      "sha256": "0ae7d8a33eac2500dade3159b23e72d78d2f84f2ad9aa59abd0535fe0cdb31f8"
     },
     "app/smali/com/cq/popo/MultiGestureBroker$$ExternalSyntheticLambda0.smali": {
       "size": 1214,
@@ -678,8 +678,8 @@
       "sha256": "3abd92fadbfb84b2938ee5212ef7dadca0d5199010b430cbbc24070d0b4df1a0"
     },
     "app/smali/com/cq/popo/MultiGestureBroker$1.smali": {
-      "size": 4385,
-      "sha256": "e3f22d07727a589f5fb845d67317051671262ebc9fc5e896a61c19f92133c1af"
+      "size": 4639,
+      "sha256": "7abe8c8277ac70fc297a83650a97ea614104498de6c36f33af33796f0b2ab269"
     },
     "app/smali/com/cq/popo/MultiGestureBroker$Batch.smali": {
       "size": 5233,
@@ -863,19 +863,19 @@
     },
     "app/smali/com/cq/popo/MultiService.smali": {
       "size": 300620,
-      "sha256": "a398fde8a36ec097354b6abc36ee9da6287632e44eae829158f1009a3e364284"
+      "sha256": "fe9446e12ef79d5532384adca2c38e1d1a323bc88b797d3790c96af44ad7f9b1"
     },
     "app/smali/com/cq/popo/PaneActionFence.smali": {
       "size": 3186,
       "sha256": "8804db3d2a4d6ef1fb175eb5980a09c0f1eb882a2d2016622c6dda6f16f052ce"
     },
     "app/smali/com/cq/popo/PaneFrameWorkers$1.smali": {
-      "size": 1988,
-      "sha256": "4d5f188d38efaab192ca23076ac8ed3d9de207a5d28981c412697146db5f0d17"
+      "size": 2205,
+      "sha256": "468ff86c6f0ed2c091f7f61277ae4bba9d03f7de87de898d8271fecbd2f5f87f"
     },
     "app/smali/com/cq/popo/PaneFrameWorkers$Job.smali": {
-      "size": 7706,
-      "sha256": "707f5313fa271eccc347f709ba66603e6997699e07a1a3097a7a5fb427de5f88"
+      "size": 7954,
+      "sha256": "83772c345c907939faeb366de2dbb5ec8ae937bd22739eca43243d4158fea2c6"
     },
     "app/smali/com/cq/popo/PaneFrameWorkers$Task.smali": {
       "size": 479,
@@ -898,8 +898,8 @@
       "sha256": "489c24e58ee8df37befa1f8bdbca182caefe9f7b9345c638bc4a83424c3000de"
     },
     "app/smali/com/cq/popo/PopoCaptureWatchdog$Request.smali": {
-      "size": 8089,
-      "sha256": "c8c630d3f8bac6ac7fc3ebd89874de7ab66193d38ff2cc4fc8595191df14d05f"
+      "size": 8337,
+      "sha256": "a47b72c8a251168c0066a864b0a51181cc660ff3ac286f2b8bdf2e74c90b383c"
     },
     "app/smali/com/cq/popo/PopoCaptureWatchdog.smali": {
       "size": 6702,
@@ -966,8 +966,8 @@
       "sha256": "f2741731ddd6ab4fee066bdc8b466db7a459f328cc2b056c57945acbb0aa1cb0"
     },
     "app/smali/com/cq/popo/PopoDuelBridge$1.smali": {
-      "size": 2637,
-      "sha256": "932f32e6ee8a202e4d9990aa8fb32d119e6a842073be14ae9f2a7f0600753da2"
+      "size": 2815,
+      "sha256": "83f8a14042432a2cfb871286cd38bcfd2b1ea2c08a5ac0522cbfa3280e0676b7"
     },
     "app/smali/com/cq/popo/PopoDuelBridge$StartAttempt.smali": {
       "size": 1952,
@@ -1018,8 +1018,8 @@
       "sha256": "e31c5d0d463f9a5c6ea2b13b2a838071eb50c06fb63b5aea21b3ece29bc117f6"
     },
     "app/smali/com/cq/popo/PopoService$FrameRequest.smali": {
-      "size": 4840,
-      "sha256": "7c15676417606e966007237dff64e40e7d092df645dd39cc60fb3b85386a87e9"
+      "size": 4887,
+      "sha256": "4937de944e0fb0f5c5b1e8198acb67bb3811f51a206d499c1478ff9fff6f5a05"
     },
     "app/smali/com/cq/popo/PopoService$PendingFarm$$ExternalSyntheticLambda0.smali": {
       "size": 985,
@@ -1035,15 +1035,15 @@
     },
     "app/smali/com/cq/popo/PopoService$PendingFarm$1.smali": {
       "size": 1783,
-      "sha256": "b41df5d2c9d0eab3a4f42c23b34e812174902caf782b79b227e29aa770b178b1"
+      "sha256": "af6715683cfe1dfa8f6934488fc339c5fde4dae6ca832ad2c981a864432a33ef"
     },
     "app/smali/com/cq/popo/PopoService$PendingFarm.smali": {
-      "size": 27826,
-      "sha256": "a7fa88a22cf03c0ee499ecbc06d571ce040609666541fdba24815c6e070239ef"
+      "size": 28318,
+      "sha256": "8bb7fc9da3e9f7a9dd9801426f6c616ee2fbf0f5edfa7a718f5e563910017ea1"
     },
     "app/smali/com/cq/popo/PopoService.smali": {
-      "size": 103371,
-      "sha256": "ebd59e677826e1a0f34cb8efc2948b5ff1484788e42fda67ea243b870a94e894"
+      "size": 109530,
+      "sha256": "530ea979192ea9ccdcd6868360b73058674f91ebf88fa263a48ee3f9fe71fa13"
     },
     "app/smali/com/cq/popo/PopoTownGesture$Pending$$ExternalSyntheticLambda0.smali": {
       "size": 990,
@@ -1054,16 +1054,16 @@
       "sha256": "ee66c9177a31f69002964159c88e6b1a74fad34c4b82b8d90329b5c3b988f6dc"
     },
     "app/smali/com/cq/popo/PopoTownGesture$Pending$1.smali": {
-      "size": 1124,
-      "sha256": "e4b03def255b211a9834c3a6750c27ac5adbe041a4a844a7f66305000a06f511"
+      "size": 1302,
+      "sha256": "7592865d009a6199ff38fc8843172448d18ff44b0a93c33223f454a48d6bfcce"
     },
     "app/smali/com/cq/popo/PopoTownGesture$Pending$2.smali": {
-      "size": 1611,
-      "sha256": "6bac30ed79f5db2cffddca8691690082fbdf1e7ff6bd530d0bfe2602725d1c86"
+      "size": 1789,
+      "sha256": "447d85416e64b0a093e29195b591c056c951a48b7fafee5c54e6fafd06fa5e1e"
     },
     "app/smali/com/cq/popo/PopoTownGesture$Pending.smali": {
-      "size": 24807,
-      "sha256": "cdbdd3ed29505dac1b8089416160eeada130458ca647dc09c5081ebfe65036a5"
+      "size": 25160,
+      "sha256": "eb091a4ac972cfc66a312c89e2b8845bfd6865349c1d49761c0acc3631feeaad"
     },
     "app/smali/com/cq/popo/PopoTownGesture.smali": {
       "size": 6659,
@@ -1102,12 +1102,12 @@
       "sha256": "b418fb3d4029dd69fd4eac804cc63339ff200b1a70c9178998f503d9bbfa3a49"
     },
     "app/smali/com/cq/popo/ShopItemMatcher$1.smali": {
-      "size": 1877,
-      "sha256": "9a29e72ea4c94b8fa40a44add65e50c6d333a5af654ea3953e62d167f5ebfb55"
+      "size": 2271,
+      "sha256": "86c0aaa7966f7976e011e90bb2d971c9920d051c28f1288d098b64e3565ded71"
     },
     "app/smali/com/cq/popo/ShopItemMatcher$2.smali": {
-      "size": 1863,
-      "sha256": "730342e22d1ed76575a3ac2bbbc0c3cf0e407318b1f502bd2527b0b13e3836db"
+      "size": 2257,
+      "sha256": "db54d28d666d50a74064b7dcdccea259b669b88540ad2f0bfaff90a2a6a131fd"
     },
     "app/smali/com/cq/popo/ShopItemMatcher$ColorDistances.smali": {
       "size": 2614,
@@ -1130,8 +1130,8 @@
       "sha256": "6060d9ec51641cf91b8c42e54d6b8fa3375adbfc8ad7b429061422ede58ba9d2"
     },
     "app/smali/com/cq/popo/ShopItemMatcher$Variant$1.smali": {
-      "size": 2190,
-      "sha256": "1832f58660cfffffad53566a55a49933b17db160536c76fbc760c5bd0a1e90fe"
+      "size": 2584,
+      "sha256": "24f275ea355b732569019e7f44c392daa8d17d940cf0de6938b986ce42c3cd92"
     },
     "app/smali/com/cq/popo/ShopItemMatcher$Variant.smali": {
       "size": 26752,
@@ -1214,8 +1214,8 @@
       "sha256": "95794deb7a7ee01480dd190ec86f8e68c740f0e004f81dcfc7a1ac6e2f5775af"
     },
     "app/smali/com/cq/popo/core/Controller.smali": {
-      "size": 51638,
-      "sha256": "f2ba412d7a25e01f63c9390b591b526d355f2b5ed8114d0a0222bb24938cd54f"
+      "size": 51754,
+      "sha256": "14868b89a49ec1e7d90eb4272757c5191621e2ab4d8a2bf792d7139afb8ba63b"
     },
     "app/smali/com/cq/popo/core/Matcher$Match.smali": {
       "size": 1727,
@@ -1266,12 +1266,12 @@
       "sha256": "67b70bdbbc36d38f664790cf080af4499420afc68376bb0e1da357490091dd86"
     },
     "app/smali/example/quiz/QuizIntegration$1.smali": {
-      "size": 5727,
-      "sha256": "13a037c979c1b74e24b5026df7913b3462b6409c3d33dae488c87d586ba400ab"
+      "size": 6058,
+      "sha256": "b63dcb7065a45b4e3a3fade1bef773d3e3227aa7234dcf64f1ad7372118a5646"
     },
     "app/smali/example/quiz/QuizIntegration$2.smali": {
-      "size": 2496,
-      "sha256": "e109e3138ec86cb5787ee5688411137d0f72b91241ad254b39b8e8d9a0610452"
+      "size": 2827,
+      "sha256": "a5b3d53ab7ec6a1e694578665acb11fa906db36650131ef7319765dd6ac62342"
     },
     "app/smali/example/quiz/QuizIntegration$Completion.smali": {
       "size": 446,
@@ -1375,7 +1375,7 @@
     },
     "build.py": {
       "size": 3182,
-      "sha256": "2fba8cb54827e9980e00ffb56e41281a054712dd910011713769c46ba1494213"
+      "sha256": "92d75123d959315aa4501b6c5b72f0c50074a5a20370b9eb6f9332440895c530"
     },
     "build_legacy_v217.py": {
       "size": 5377,
@@ -1399,7 +1399,7 @@
     },
     "docs/PRESERVED_POPO_FILES.json": {
       "size": 6619,
-      "sha256": "5615ce08dfd023c166f69e5ce08ed7d040fd9066aab86442e14d37878121b445"
+      "sha256": "857cc2f8e36d5f4ff0059bdacb49b2b54db9f4adaf8e67c641a6c99b40465b33"
     },
     "docs/QUIZ_202_MERGE_PLAN.md": {
       "size": 1931,
@@ -1834,8 +1834,8 @@
       "sha256": "2ff401ad1cec9f0dcaa5f58a98d03f8feeaf116f21e749fbb3add3ba9a1b1e31"
     },
     "docs/multi/generated-sources.json": {
-      "size": 7898,
-      "sha256": "b29e22347bcf136fb8b3a2b5735df95ea93eec4d39725d77794551afb008eb7f"
+      "size": 8019,
+      "sha256": "aecbb4c7abe4139616762cd484a9cc362ab509560e7d2e2477b8081dbb9dd675"
     },
     "docs/multi/geometry-broker-report.md": {
       "size": 6390,
@@ -3866,8 +3866,8 @@
       "sha256": "8c124a6521e39eefe3adec316030889b558f26e0e3da12af263af9bafe637821"
     },
     "inputs/CQ_Popo_v0.1.9.apk": {
-      "size": 171797,
-      "sha256": "90d2271d41c2a7aadb276c8328dfe8df30ec3c5898c0ddd4fdcbeac359ea82d5"
+      "size": 2744,
+      "sha256": "d555d6ac5955bbfc591c89c18c98d6bf5352ad0688db0807563c73cdae8ef06e"
     },
     "inputs/CQ_Quiz_Module_v0.1.16_Source.zip": {
       "size": 88942,
@@ -4163,11 +4163,11 @@
     },
     "integration/java/com/cq/popo/MultiActivity.java": {
       "size": 13338,
-      "sha256": "c490c100d821a0bcef5c531fca59346626bb558444917dfa55cc18894cab9e19"
+      "sha256": "dc4f85c5c99ffac875a6e6b7ee7b90574f0f90b7e914598857ddf043d443eeb9"
     },
     "integration/java/com/cq/popo/MultiDiagnostics.java": {
       "size": 12215,
-      "sha256": "772139bf3023649485644800193aecd04599d8927ac29aad05bf170feb796056"
+      "sha256": "d2166079a04bb08e17af560b9ff6998ee731b35b0cb01bbeefb094c1bc6379ca"
     },
     "integration/java/com/cq/popo/MultiGestureBroker.java": {
       "size": 25343,
@@ -4175,7 +4175,7 @@
     },
     "integration/java/com/cq/popo/MultiService.java": {
       "size": 59372,
-      "sha256": "dfaa655c66dc3c311e8458381fd1e22747771545185fce4812cc1de949a01dc9"
+      "sha256": "9665bdd706e8a26f51877cbb9bf8c0c64656eb0b36b07433427e31b216050fed"
     },
     "integration/java/com/cq/popo/PaneActionFence.java": {
       "size": 1152,
@@ -4206,8 +4206,8 @@
       "sha256": "0ce375d9c3ffb035425ce67fc1abb8e86c48a2b6adac931d5444c0e79a912c1e"
     },
     "integration/java/com/cq/popo/PopoService.java": {
-      "size": 23835,
-      "sha256": "e1cb3ea54572ab86cf355d8e2a9eea177648c87f484eddf59c7d50640a2f8f95"
+      "size": 25135,
+      "sha256": "04352684a0a0335475f9ad43d67dba95442a14ecbcf1c8fedb1711bd6c21703a"
     },
     "integration/java/com/cq/popo/PopoTownGesture.java": {
       "size": 6276,
@@ -4343,7 +4343,7 @@
     },
     "integration/multi-export-tests/com/cq/popo/MultiExportTest.java.template": {
       "size": 21640,
-      "sha256": "000ee4bd7efce327ec5c08f709c017ecdd38d6b08e5ee268ef68ec54be4fcc6a"
+      "sha256": "e27629e86c001bef5d50a772eb79fc02447caa1d8bcc051127173e883adcd0e5"
     },
     "integration/multi-farm-host-tests/README.md": {
       "size": 1644,
@@ -4730,8 +4730,8 @@
       "sha256": "5bdd6f2fffd3ee04af7483463462c3453537d2793c74cd028a00df599c600adc"
     },
     "integration/multi-window-capture-tests/com/cq/popo/WindowCaptureHostTest.java": {
-      "size": 46899,
-      "sha256": "074a926c416c1f9fdd36fe6a8b8adeb9123d6821842c70b613e8afdf56ee7b90"
+      "size": 46921,
+      "sha256": "46b55ba949fc1a8756238e77e0f32b5e049efe6356ee24580b1e77611e2d34ab"
     },
     "integration/quiz-host-tests/run.py": {
       "size": 1169,
@@ -4818,8 +4818,8 @@
       "sha256": "17a84c463a7be4877da5e610fb1379260d056a53a24a1d8deb663575b9360986"
     },
     "integration/shop-availability-tests/run_host.py": {
-      "size": 3637,
-      "sha256": "79f79d32eddb9ee6d4b2c9675b1892bbfdc9ca4ccea5d2077a184d049e3ac901"
+      "size": 3658,
+      "sha256": "b5adda3022192131c0e14cffec188dc4c48eaaef7df29ba7e9f644e9a4ad1fb2"
     },
     "integration/shop-availability-tests/tests/com/cq/popo/ShopAvailabilityCostTest.java": {
       "size": 1272,
@@ -4902,8 +4902,8 @@
       "sha256": "d8bf62355ca54b6e184846462f1795fad501d927ee8cd355e676a1311f345322"
     },
     "integration/shop-scroll-tests/README.md": {
-      "size": 1602,
-      "sha256": "eda2783b648835f54a5806569ee17934ed47e378f6f2748437a9671a245110b2"
+      "size": 2844,
+      "sha256": "7e35498e215630e09c71297444ecd6338d5139b33115ace7c1403c9f2acedf79"
     },
     "integration/shop-scroll-tests/com/cq/popo/ShopScrollCoreStateTest.java": {
       "size": 9020,
@@ -4922,8 +4922,8 @@
       "sha256": "f091eb4988a9a0ef94b8839ff40dc9d47d4a56b9c231bb978f8037b9ebf685b7"
     },
     "integration/shop-scroll-tests/run.py": {
-      "size": 3686,
-      "sha256": "ddbb4ad40d93f164669a40c126a18b35a1d6b74ffb2110fa05aa825c8f4de8ae"
+      "size": 3954,
+      "sha256": "9dd27017a57f6f188275bd6078a8d4052d04374cee4f7490e3af3528a8f33dd0"
     },
     "integration/shop-viewport-tests/README.md": {
       "size": 2692,
@@ -4947,7 +4947,7 @@
     },
     "integration/shop-viewport-tests/provenance/core-provenance.json": {
       "size": 4057,
-      "sha256": "3be131a889e7102141dcc8c68c19c6eff2436054c9475a59f6980b7e02582238"
+      "sha256": "2acfa22750016607da79110a03eb1b15e899aacd151b5236ec669b2ee536a848"
     },
     "integration/shop-viewport-tests/provenance/fixture-provenance.json": {
       "size": 1765,
@@ -5886,12 +5886,12 @@
       "sha256": "14a5e9eb55c657e41381a3aabe6c5b1b52b4ede06be8837d65af9ba2ec41f1fa"
     },
     "signing/cq-popo-v2.p12": {
-      "size": 3520,
-      "sha256": "3d31739d02e13782d9a3e5124e2c53104a169bf15f029b7c2df7b3cd773f293b"
+      "size": 3408,
+      "sha256": "63d93f85090952eeb32cd69cbc239bdecccb53c6ff3dcf20b3cde7513afb226f"
     },
     "signing/password.txt": {
-      "size": 33,
-      "sha256": "05231cb7ec95f9a0da82a9c407214670f74a6e782d4554f3399aa6fe522f8743"
+      "size": 32,
+      "sha256": "0027a6af02b72bf2c27538bcdee91a590a611cbc58fd14b414f5c04157e1e5ed"
     },
     "ticket-stack-icon.png": {
       "size": 1548461,
@@ -5930,8 +5930,8 @@
       "sha256": "63807534388c09a51bf14a76b9822500df5308844107759e9df79ea47a92fa40"
     },
     "tools/reproduce_town_stall.py": {
-      "size": 12783,
-      "sha256": "50c0c9e044d204a01ba90c2a86a48181c6082c74e7cda46d053df99cb61c8354"
+      "size": 12862,
+      "sha256": "daa70812c0a5f59262f3137c6204a7fa15c1edcc3a32063a2733310675cdf467"
     },
     "tools/test_actualfarm_handoff.py": {
       "size": 5475,
@@ -5998,8 +5998,8 @@
       "sha256": "e99e209440688491f70690201db2eab39f8adb29866e4af652588e2efe89dcde"
     },
     "tools/test_multi_farm_host.py": {
-      "size": 2892,
-      "sha256": "02aaa1b0e1f979a796f0f77d8de5e5e4f67527a1c3a287a59c636d0b3c03ac24"
+      "size": 2913,
+      "sha256": "61969e186719574314a0b9cbf315cf0d923f8dc230599908a31c78b89467768a"
     },
     "tools/test_multi_frame_workers.py": {
       "size": 1107,

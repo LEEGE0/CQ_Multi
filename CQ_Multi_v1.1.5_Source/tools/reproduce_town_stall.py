@@ -149,7 +149,8 @@ class Smali:
                 left, right = val(fields[0]), val(fields[1])
                 registers[fields[0]] = {'mul-float/2addr': lambda: left * right,
                                       'div-float/2addr': lambda: left / right,
-                                      'add-float/2addr': lambda: left + right}[op]()
+                                      'add-float/2addr': lambda: left + right,
+                                      'sub-float/2addr': lambda: left - right}[op]()
             elif op.startswith('invoke-'):
                 rawregs = rest.split('}', 1)[0][1:]
                 if '..' in rawregs:

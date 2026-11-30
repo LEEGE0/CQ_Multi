@@ -17,8 +17,8 @@
   },
   {
     "file": "Controller.smali",
-    "source_sha256": "f2ba412d7a25e01f63c9390b591b526d355f2b5ed8114d0a0222bb24938cd54f",
-    "apk_smali_sha256": "f2ba412d7a25e01f63c9390b591b526d355f2b5ed8114d0a0222bb24938cd54f",
+    "source_sha256": "14868b89a49ec1e7d90eb4272757c5191621e2ab4d8a2bf792d7139afb8ba63b",
+    "apk_smali_sha256": "14868b89a49ec1e7d90eb4272757c5191621e2ab4d8a2bf792d7139afb8ba63b",
     "exact_equal": true,
     "all_method_blocks_equal": true,
     "source_methods": 18
