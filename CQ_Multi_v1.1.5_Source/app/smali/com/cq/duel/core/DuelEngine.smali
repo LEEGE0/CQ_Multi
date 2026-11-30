@@ -238,13 +238,9 @@
 
     .line 37
     :cond_9
-    sget-object p4, Lcom/cq/duel/core/DuelEngine$1;->$SwitchMap$com$cq$duel$core$DuelEngine$Screen:[I
-
     invoke-virtual {p1}, Lcom/cq/duel/core/DuelEngine$Screen;->ordinal()I
 
     move-result p1
-
-    aget p1, p4, p1
 
     const-wide/16 v3, 0x898
 
@@ -263,8 +259,18 @@
 
     goto/16 :goto_6
 
-    .line 57
+    .line 51
     :pswitch_0
+    new-instance p1, Lcom/cq/duel/core/DuelEngine$Decision;
+
+    sget-object p2, Lcom/cq/duel/core/DuelEngine$Action;->QUIZ:Lcom/cq/duel/core/DuelEngine$Action;
+
+    invoke-direct {p1, p2, v2}, Lcom/cq/duel/core/DuelEngine$Decision;-><init>(Lcom/cq/duel/core/DuelEngine$Action;Ljava/lang/String;)V
+
+    return-object p1
+
+    .line 57
+    :pswitch_1
     new-instance p1, Lcom/cq/duel/core/DuelEngine$Decision;
 
     sget-object p2, Lcom/cq/duel/core/DuelEngine$Action;->NONE:Lcom/cq/duel/core/DuelEngine$Action;
@@ -276,7 +282,7 @@
     return-object p1
 
     .line 55
-    :pswitch_1
+    :pswitch_2
     iput-boolean v1, p0, Lcom/cq/duel/core/DuelEngine;->pendingAdmission:Z
 
     iput-boolean v1, p0, Lcom/cq/duel/core/DuelEngine;->chargedAdmission:Z
@@ -293,7 +299,7 @@
     goto/16 :goto_4
 
     .line 53
-    :pswitch_2
+    :pswitch_3
     iput-boolean v1, p0, Lcom/cq/duel/core/DuelEngine;->pendingAdmission:Z
 
     iput-boolean v1, p0, Lcom/cq/duel/core/DuelEngine;->chargedAdmission:Z
@@ -305,7 +311,7 @@
     goto/16 :goto_4
 
     .line 52
-    :pswitch_3
+    :pswitch_4
     new-instance p1, Lcom/cq/duel/core/DuelEngine$Decision;
 
     iget-boolean p2, p0, Lcom/cq/duel/core/DuelEngine;->combatActive:Z
@@ -333,16 +339,6 @@
 
     :goto_3
     invoke-direct {p1, p2, p3}, Lcom/cq/duel/core/DuelEngine$Decision;-><init>(Lcom/cq/duel/core/DuelEngine$Action;Ljava/lang/String;)V
-
-    return-object p1
-
-    .line 51
-    :pswitch_4
-    new-instance p1, Lcom/cq/duel/core/DuelEngine$Decision;
-
-    sget-object p2, Lcom/cq/duel/core/DuelEngine$Action;->QUIZ:Lcom/cq/duel/core/DuelEngine$Action;
-
-    invoke-direct {p1, p2, v2}, Lcom/cq/duel/core/DuelEngine$Decision;-><init>(Lcom/cq/duel/core/DuelEngine$Action;Ljava/lang/String;)V
 
     return-object p1
 

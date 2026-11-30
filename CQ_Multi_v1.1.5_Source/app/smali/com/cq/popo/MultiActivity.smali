@@ -258,7 +258,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "CQ Multi 1.1.5 diagnostic\nBuild: 20261113-R3\nRecorded: "
+    const-string v1, "CQ Multi 1.2.0 diagnostic\nBuild: 20261130-R1\nRecorded: "
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -553,7 +553,7 @@
 
     invoke-virtual {v1, v3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    const-string v3, "1.1.5 \u00b7 20261113-R3 \u00b7 \ub450 \uac8c\uc784 \ucc3d\uc744 \ud568\uaed8 \uc9c4\ud589"
+    const-string v3, "1.2.0 \u00b7 20261130-R1 \u00b7 \ub450 \uac8c\uc784 \ucc3d\uc744 \ud568\uaed8 \uc9c4\ud589"
 
     const/16 v4, 0x10
 
@@ -1095,7 +1095,7 @@
     .line 133
     const-string v1, "android.intent.extra.TITLE"
 
-    const-string v2, "CQ_Multi_v1.1.5_Diagnostics.zip"
+    const-string v2, "CQ_Multi_v1.2.0_Diagnostics.zip"
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
 

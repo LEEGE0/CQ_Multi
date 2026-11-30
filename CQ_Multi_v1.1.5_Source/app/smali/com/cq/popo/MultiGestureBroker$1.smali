@@ -25,6 +25,18 @@
 # direct methods
 .method constructor <init>(Lcom/cq/popo/MultiGestureBroker;Lcom/cq/popo/MultiGestureBroker$Flight;Lcom/cq/popo/MultiGestureBroker$Batch;)V
     .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010,
+            0x1010
+        }
+        names = {
+            null,
+            null,
+            null
+        }
+    .end annotation
 
     .line 173
     iput-object p1, p0, Lcom/cq/popo/MultiGestureBroker$1;->this$0:Lcom/cq/popo/MultiGestureBroker;

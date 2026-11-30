@@ -95,6 +95,17 @@
 
 .method private constructor <init>(Ljava/lang/String;I)V
     .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x1000,
+            0x1000
+        }
+        names = {
+            null,
+            null
+        }
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()V"
@@ -109,6 +120,14 @@
 
 .method public static valueOf(Ljava/lang/String;)Lcom/cq/duel/core/ForegroundPolicy$Kind;
     .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8000
+        }
+        names = {
+            null
+        }
+    .end annotation
 
     .line 5
     const-class v0, Lcom/cq/duel/core/ForegroundPolicy$Kind;

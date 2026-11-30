@@ -12,7 +12,7 @@ import java.util.zip.ZipOutputStream;
 
 /** In-memory, bounded evidence for capture failures. This class has no Android dependency. */
 public final class MultiDiagnostics {
-    public static final String BUILD_ID = "20261113-R3";
+    public static final String BUILD_ID = "20261130-R1";
     public static final MultiDiagnostics INSTANCE = new MultiDiagnostics();
     private static final int MAX_DESCRIPTION_CHARS = 2000;
     private static final int MAX_HEADER_CHARS = 4000;

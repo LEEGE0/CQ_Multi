@@ -69,7 +69,7 @@
         }
     .end annotation
 
-    .line 254
+    .line 269
     const/4 v10, 0x0
 
     move-object v0, p0
@@ -122,7 +122,7 @@
         }
     .end annotation
 
-    .line 255
+    .line 270
     move-object v0, p0
 
     move-object/from16 v9, p8
@@ -133,14 +133,14 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 252
+    .line 267
     new-instance v2, Lcom/cq/popo/PopoService$PendingFarm$$ExternalSyntheticLambda2;
 
     invoke-direct {v2, p0}, Lcom/cq/popo/PopoService$PendingFarm$$ExternalSyntheticLambda2;-><init>(Lcom/cq/popo/PopoService$PendingFarm;)V
 
     iput-object v2, v0, Lcom/cq/popo/PopoService$PendingFarm;->watchdog:Ljava/lang/Runnable;
 
-    .line 255
+    .line 270
     move v2, p2
 
     iput v2, v0, Lcom/cq/popo/PopoService$PendingFarm;->token:I
@@ -227,7 +227,7 @@
 .method private farmX(F)F
     .locals 1
 
-    .line 256
+    .line 271
     iget v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->offsetX:F
 
     sub-float/2addr p1, v0
@@ -246,7 +246,7 @@
 .method private rejected(Ljava/lang/String;)V
     .locals 3
 
-    .line 257
+    .line 272
     iget-object v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->this$0:Lcom/cq/popo/PopoService;
 
     iget-object v0, v0, Lcom/cq/popo/PopoService;->host:Lcom/cq/popo/MultiService;
@@ -333,7 +333,7 @@
 .method current()Z
     .locals 9
 
-    .line 259
+    .line 274
     iget-object v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->this$0:Lcom/cq/popo/PopoService;
 
     invoke-static {v0}, Lcom/cq/popo/PopoService;->access$600(Lcom/cq/popo/PopoService;)Lcom/cq/popo/PopoService$PendingFarm;
@@ -437,7 +437,7 @@
 .method finish(ZZ)V
     .locals 5
 
-    .line 285
+    .line 300
     iget-boolean v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->finished:Z
 
     if-eqz v0, :cond_0
@@ -537,7 +537,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
-    .line 286
+    .line 301
     invoke-virtual {p0}, Lcom/cq/popo/PopoService$PendingFarm;->current()Z
 
     move-result v1
@@ -556,7 +556,7 @@
 
     invoke-static {v2, v3}, Lcom/cq/popo/PopoService;->access$602(Lcom/cq/popo/PopoService;Lcom/cq/popo/PopoService$PendingFarm;)Lcom/cq/popo/PopoService$PendingFarm;
 
-    .line 287
+    .line 302
     :cond_1
     iget-object v2, p0, Lcom/cq/popo/PopoService$PendingFarm;->this$0:Lcom/cq/popo/PopoService;
 
@@ -578,20 +578,34 @@
     :goto_0
     invoke-virtual {v2, v3, v0}, Lcom/cq/popo/DelegateCountDrag;->onFinished(Lcom/cq/popo/core/Action;Z)V
 
-    .line 288
-    if-nez v1, :cond_3
-
-    return-void
-
-    .line 289
-    :cond_3
-    if-nez p1, :cond_4
-
-    if-eqz p2, :cond_4
+    .line 303
+    if-eqz v1, :cond_3
 
     iget-object v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->this$0:Lcom/cq/popo/PopoService;
 
-    invoke-static {v0}, Lcom/cq/popo/PopoService;->access$1000(Lcom/cq/popo/PopoService;)Lcom/cq/popo/core/Controller;
+    invoke-static {v0}, Lcom/cq/popo/PopoService;->access$1000(Lcom/cq/popo/PopoService;)Lcom/cq/popo/ShopScanGuard;
+
+    move-result-object v0
+
+    iget-object v2, p0, Lcom/cq/popo/PopoService$PendingFarm;->action:Lcom/cq/popo/core/Action;
+
+    invoke-virtual {v0, v2, p1}, Lcom/cq/popo/ShopScanGuard;->onFinished(Lcom/cq/popo/core/Action;Z)V
+
+    .line 304
+    :cond_3
+    if-nez v1, :cond_4
+
+    return-void
+
+    .line 305
+    :cond_4
+    if-nez p1, :cond_5
+
+    if-eqz p2, :cond_5
+
+    iget-object v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->this$0:Lcom/cq/popo/PopoService;
+
+    invoke-static {v0}, Lcom/cq/popo/PopoService;->access$1100(Lcom/cq/popo/PopoService;)Lcom/cq/popo/core/Controller;
 
     move-result-object v0
 
@@ -599,11 +613,11 @@
 
     invoke-virtual {v0, v1}, Lcom/cq/popo/core/Controller;->onActionCancelled(Lcom/cq/popo/core/Action;)V
 
-    .line 290
-    :cond_4
-    if-eqz p1, :cond_5
+    .line 306
+    :cond_5
+    if-eqz p1, :cond_6
 
-    if-eqz p2, :cond_5
+    if-eqz p2, :cond_6
 
     iget-object v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->this$0:Lcom/cq/popo/PopoService;
 
@@ -625,15 +639,15 @@
 
     add-long/2addr v1, v3
 
-    invoke-static {v0, v1, v2}, Lcom/cq/popo/PopoService;->access$1102(Lcom/cq/popo/PopoService;J)J
+    invoke-static {v0, v1, v2}, Lcom/cq/popo/PopoService;->access$1202(Lcom/cq/popo/PopoService;J)J
 
-    .line 291
-    :cond_5
-    if-eqz p2, :cond_7
+    .line 307
+    :cond_6
+    if-eqz p2, :cond_8
 
     iget-object p2, p0, Lcom/cq/popo/PopoService$PendingFarm;->this$0:Lcom/cq/popo/PopoService;
 
-    if-eqz p1, :cond_6
+    if-eqz p1, :cond_7
 
     iget-object p1, p0, Lcom/cq/popo/PopoService$PendingFarm;->action:Lcom/cq/popo/core/Action;
 
@@ -641,21 +655,21 @@
 
     goto :goto_1
 
-    :cond_6
+    :cond_7
     const/16 p1, 0x15e
 
     :goto_1
     invoke-virtual {p2, p1}, Lcom/cq/popo/PopoService;->schedule(I)V
 
-    .line 292
-    :cond_7
+    .line 308
+    :cond_8
     return-void
 .end method
 
 .method fresh()Z
     .locals 3
 
-    .line 258
+    .line 273
     iget-object v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->fence:Lcom/cq/popo/PaneActionFence;
 
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
@@ -672,7 +686,7 @@
 .method synthetic lambda$new$0$com-cq-popo-PopoService$PendingFarm()V
     .locals 2
 
-    .line 252
+    .line 267
     const/4 v0, 0x0
 
     const/4 v1, 0x1
@@ -685,7 +699,7 @@
 .method synthetic lambda$run$1$com-cq-popo-PopoService$PendingFarm()V
     .locals 1
 
-    .line 280
+    .line 295
     invoke-virtual {p0}, Lcom/cq/popo/PopoService$PendingFarm;->current()Z
 
     move-result v0
@@ -696,7 +710,7 @@
 
     iput-boolean v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->accepted:Z
 
-    .line 281
+    .line 296
     :cond_0
     return-void
 .end method
@@ -704,7 +718,7 @@
 .method synthetic lambda$run$2$com-cq-popo-PopoService$PendingFarm()Z
     .locals 1
 
-    .line 281
+    .line 296
     invoke-virtual {p0}, Lcom/cq/popo/PopoService$PendingFarm;->current()Z
 
     move-result v0
@@ -752,14 +766,14 @@
 .method public run()V
     .locals 11
 
-    .line 261
+    .line 276
     iget-boolean v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->finished:Z
 
     if-eqz v0, :cond_0
 
     return-void
 
-    .line 262
+    .line 277
     :cond_0
     invoke-virtual {p0}, Lcom/cq/popo/PopoService$PendingFarm;->current()Z
 
@@ -773,7 +787,7 @@
 
     return-void
 
-    .line 263
+    .line 278
     :cond_1
     iget-object v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->fence:Lcom/cq/popo/PaneActionFence;
 
@@ -789,7 +803,7 @@
 
     return-void
 
-    .line 264
+    .line 279
     :cond_2
     invoke-virtual {p0}, Lcom/cq/popo/PopoService$PendingFarm;->fresh()Z
 
@@ -803,7 +817,7 @@
 
     return-void
 
-    .line 265
+    .line 280
     :cond_3
     iget-object v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->this$0:Lcom/cq/popo/PopoService;
 
@@ -819,7 +833,7 @@
 
     return-void
 
-    .line 266
+    .line 281
     :cond_4
     iget v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->width:F
 
@@ -837,7 +851,7 @@
 
     goto/16 :goto_3
 
-    .line 267
+    .line 282
     :cond_5
     iget-object v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->action:Lcom/cq/popo/core/Action;
 
@@ -845,7 +859,7 @@
 
     move-result v0
 
-    .line 268
+    .line 283
     const/4 v2, 0x5
 
     if-eqz v0, :cond_6
@@ -889,7 +903,7 @@
 
     int-to-float v1, v0
 
-    .line 269
+    .line 284
     :goto_1
     iget-object v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->action:Lcom/cq/popo/core/Action;
 
@@ -915,14 +929,14 @@
 
     add-float/2addr v2, v1
 
-    .line 270
+    .line 285
     new-instance v6, Landroid/graphics/Path;
 
     invoke-direct {v6}, Landroid/graphics/Path;-><init>()V
 
     invoke-virtual {v6, v0, v2}, Landroid/graphics/Path;->moveTo(FF)V
 
-    .line 271
+    .line 286
     iget-object v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->action:Lcom/cq/popo/core/Action;
 
     iget-object v0, v0, Lcom/cq/popo/core/Action;->kind:Lcom/cq/popo/core/Action$Kind;
@@ -955,7 +969,7 @@
 
     invoke-virtual {v6, v0, v2}, Landroid/graphics/Path;->lineTo(FF)V
 
-    .line 272
+    .line 287
     :cond_8
     iget-object v0, p0, Lcom/cq/popo/PopoService$PendingFarm;->this$0:Lcom/cq/popo/PopoService;
 
@@ -971,7 +985,7 @@
 
     return-void
 
-    .line 274
+    .line 289
     :cond_9
     const/4 v0, 0x0
 
@@ -1008,7 +1022,7 @@
 
     move-result-object v4
 
-    .line 275
+    .line 290
     iget-object v2, p0, Lcom/cq/popo/PopoService$PendingFarm;->this$0:Lcom/cq/popo/PopoService;
 
     invoke-static {v2}, Lcom/cq/popo/PopoService;->access$800(Lcom/cq/popo/PopoService;)Landroid/os/Handler;
@@ -1033,7 +1047,7 @@
 
     invoke-virtual {v2, v3, v5, v6}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    .line 276
+    .line 291
     iget-object v3, p0, Lcom/cq/popo/PopoService$PendingFarm;->this$0:Lcom/cq/popo/PopoService;
 
     new-instance v5, Lcom/cq/popo/PopoService$PendingFarm$1;
@@ -1042,7 +1056,7 @@
 
     iget-object v2, p0, Lcom/cq/popo/PopoService$PendingFarm;->this$0:Lcom/cq/popo/PopoService;
 
-    .line 279
+    .line 294
     invoke-static {v2}, Lcom/cq/popo/PopoService;->access$800(Lcom/cq/popo/PopoService;)Landroid/os/Handler;
 
     move-result-object v6
@@ -1055,7 +1069,7 @@
 
     invoke-direct {v8, p0}, Lcom/cq/popo/PopoService$PendingFarm$$ExternalSyntheticLambda1;-><init>(Lcom/cq/popo/PopoService$PendingFarm;)V
 
-    .line 276
+    .line 291
     const/4 v9, 0x0
 
     invoke-virtual/range {v3 .. v9}, Lcom/cq/popo/PopoService;->submitGesture(Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;Ljava/lang/Runnable;Lcom/cq/duel/TouchController$Guard;Z)Z
@@ -1064,12 +1078,12 @@
 
     if-nez v2, :cond_a
 
-    .line 281
+    .line 296
     invoke-virtual {p0, v0, v1}, Lcom/cq/popo/PopoService$PendingFarm;->finish(ZZ)V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 282
+    .line 297
     :cond_a
     goto :goto_2
 
@@ -1078,11 +1092,11 @@
 
     invoke-virtual {p0, v0, v1}, Lcom/cq/popo/PopoService$PendingFarm;->finish(ZZ)V
 
-    .line 283
+    .line 298
     :goto_2
     return-void
 
-    .line 266
+    .line 281
     :cond_b
     :goto_3
     const-string v0, "dimensions"

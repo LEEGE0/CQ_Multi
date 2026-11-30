@@ -97,6 +97,19 @@
 
 .method private constructor <init>(Ljava/lang/String;ILjava/lang/String;)V
     .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x1000,
+            0x1000,
+            0x0
+        }
+        names = {
+            null,
+            null,
+            null
+        }
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -153,6 +166,14 @@
 
 .method public static valueOf(Ljava/lang/String;)Lcom/cq/duel/core/TicketState;
     .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8000
+        }
+        names = {
+            null
+        }
+    .end annotation
 
     .line 4
     const-class v0, Lcom/cq/duel/core/TicketState;

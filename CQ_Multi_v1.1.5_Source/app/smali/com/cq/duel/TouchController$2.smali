@@ -27,6 +27,20 @@
 # direct methods
 .method constructor <init>(Lcom/cq/duel/TouchController;JILjava/lang/Runnable;)V
     .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010,
+            0x1010,
+            0x1010
+        }
+        names = {
+            null,
+            null,
+            null,
+            null
+        }
+    .end annotation
 
     .line 145
     iput-object p1, p0, Lcom/cq/duel/TouchController$2;->this$0:Lcom/cq/duel/TouchController;

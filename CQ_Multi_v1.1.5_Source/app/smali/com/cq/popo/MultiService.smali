@@ -10239,7 +10239,7 @@
     :cond_3
     const-string v1, "service"
 
-    const-string v2, "connected v1.1.5"
+    const-string v2, "connected v1.2.0"
 
     invoke-static {v1, v2}, Lcom/cq/popo/MultiService;->trace(Ljava/lang/String;Ljava/lang/String;)V
 

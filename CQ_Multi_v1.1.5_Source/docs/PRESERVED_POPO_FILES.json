@@ -49,7 +49,7 @@
   "app/smali/com/cq/popo/core/Observation$Point.smali": "b9056aafe483a9c5b90c2155448df868ebed47c76d05a8bb7e1671cf6493e2af",
   "app/smali/com/cq/popo/core/Recognizer.smali": "16889c309b82cb2be3694eb0a8404040bf7454752ae6cfc3b777932f6e9709c0",
   "app/smali/com/cq/popo/core/Action$Kind.smali": "6f2d10ac9fc116f64e0a7f2659662c83bf880681fc1f9a1166e03cb659fb51e3",
-  "app/smali/com/cq/popo/core/Controller.smali": "95be94d965dfffd7f27b577d295b71db33ea88b8f409d6390fd40a3681fe0df8",
+  "app/smali/com/cq/popo/core/Controller.smali": "14868b89a49ec1e7d90eb4272757c5191621e2ab4d8a2bf792d7139afb8ba63b",
   "app/smali/com/cq/popo/core/Observation$Product.smali": "73b619a058894b03515f3324c333ebb8bb70c3341dbd7e4c2a32db2d439e0131",
   "app/smali/com/cq/popo/core/Recognizer$$ExternalSyntheticLambda0.smali": "e0602f98b9988f4ebfebd1cb699817eb28a799f55b8be43073bfcb2e94160c14",
   "app/smali/com/cq/popo/core/RgbImage.smali": "a6a1fcd3656dbf76a14b961d00651868b9d8088b6f351f08595d80e23c98af03",

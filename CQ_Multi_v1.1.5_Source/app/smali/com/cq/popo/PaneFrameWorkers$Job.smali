@@ -38,6 +38,18 @@
 # direct methods
 .method constructor <init>(Lcom/cq/popo/PaneFrameWorkers;ILcom/cq/popo/PaneFrameWorkers$Task;)V
     .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x1010,
+            0x0,
+            0x0
+        }
+        names = {
+            null,
+            null,
+            null
+        }
+    .end annotation
 
     .line 115
     iput-object p1, p0, Lcom/cq/popo/PaneFrameWorkers$Job;->this$0:Lcom/cq/popo/PaneFrameWorkers;

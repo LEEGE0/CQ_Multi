@@ -33,6 +33,14 @@
 # direct methods
 .method constructor <init>(Lcom/cq/popo/ShopItemMatcher$Variant;)V
     .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010
+        }
+        names = {
+            null
+        }
+    .end annotation
 
     .line 286
     iput-object p1, p0, Lcom/cq/popo/ShopItemMatcher$Variant$1;->this$0:Lcom/cq/popo/ShopItemMatcher$Variant;
@@ -77,6 +85,16 @@
 
 .method public bridge synthetic compare(Ljava/lang/Object;Ljava/lang/Object;)I
     .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x1000,
+            0x1000
+        }
+        names = {
+            null,
+            null
+        }
+    .end annotation
 
     .line 286
     check-cast p1, Ljava/lang/Integer;

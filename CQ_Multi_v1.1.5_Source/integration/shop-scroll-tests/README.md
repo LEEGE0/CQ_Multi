@@ -25,3 +25,27 @@ The retained guard class has no production reference. Its isolated synthetic
 core-state checks can still be run with
 `python integration/shop-scroll-tests/run.py --retired-guard`; passing them
 makes no claim about the released runtime.
+
+## Merchant visits must end (`ShopScanGuardHostTest`)
+
+`ShopScanGuard` sits between production `PopoService` and the unchanged
+original `Controller`:
+
+- The original core treats the list as "not moved" only when its narrow rail
+  band is almost pixel-identical. Animated card effects (glow, rays) defeat
+  that, so the left reset or the final right scan could repeat forever. The
+  guard compares a wider card sample by horizontal translation; when the cards
+  did not translate it hands the core the previous rail pixels, so the core's
+  own end-of-list logic proceeds.
+- The core's short retry swipe after one unchanged rail is replaced by a
+  full-length swipe on a second lane.
+- Every visit is bounded: reset swipes, scan swipes, consecutive cancelled
+  swipes and total time. Past a bound, rail swipes are not dispatched and the
+  core is fed a stable rail, so it closes through its normal path and enters
+  its timer wait.
+- Unreadable frames inside a visit for 20 s press the merchant X (last
+  recognized position). If the core reopens that merchant, the next visit is
+  bounded from the start.
+
+The test uses the actual merchant photograph with synthetic glow and
+translation of its cards. It does not prove live device scrolling.
