@@ -27,10 +27,11 @@ if retired:
     subprocess.run([str(java),'-Xverify:all','-cp',str(jar)+os.pathsep+str(out),'com.cq.popo.ShopScrollCoreStateTest'],cwd=root,check=True)
     print('Retired guard unit policy only; not the released production path')
     sys.exit(0)
-sources = sorted(work.rglob('*.java')) + [root/'integration/shop-scroll-tests/com/cq/popo/ShopScrollHostTest.java']
-sources += [root/'integration/java/com/cq/popo'/name for name in ('PopoService.java','DelegateCountDrag.java','ShopViewportAdapter.java','ShopAvailabilityAdapter.java','ShopItemMatcher.java','FarmBattleAdapter.java','ChallengeStages.java','ChallengeStageAdapter.java','TownMerchantAdapter.java','PaneActionFence.java','PaneGeometry.java','GameWindowPolicy.java','DuelMenuProtection.java')]
+sources = sorted(work.rglob('*.java')) + [root/'integration/shop-scroll-tests/com/cq/popo/ShopScrollHostTest.java',root/'integration/shop-scroll-tests/com/cq/popo/ShopScanGuardHostTest.java']
+sources += [root/'integration/java/com/cq/popo'/name for name in ('PopoService.java','ShopScanGuard.java','DelegateCountDrag.java','ShopViewportAdapter.java','ShopAvailabilityAdapter.java','ShopItemMatcher.java','FarmBattleAdapter.java','ChallengeStages.java','ChallengeStageAdapter.java','TownMerchantAdapter.java','PaneActionFence.java','PaneGeometry.java','GameWindowPolicy.java','DuelMenuProtection.java')]
 sources += [root/'integration/multi-runtime/stubs'/name for name in ('android/os/Handler.java','android/graphics/Path.java','android/graphics/RectF.java','android/graphics/Matrix.java','android/accessibilityservice/GestureDescription.java','android/accessibilityservice/AccessibilityService.java','com/cq/duel/TouchController.java')]
 sources += [root/'integration/duel-runtime'/name for name in ('android/content/Context.java','android/content/SharedPreferences.java','android/content/res/AssetManager.java','android/graphics/Bitmap.java','android/view/accessibility/AccessibilityEvent.java','android/widget/LinearLayout.java')]
 sources += sorted((root/'duel-module/app/src/main/java/com/cq/duel/core').glob('*.java'))
 subprocess.run([str(java), '-m', 'jdk.compiler/com.sun.tools.javac.Main', '--release','8','-encoding','UTF-8','-cp',str(signatures),'-d',str(out),*map(str,sources)],cwd=root,check=True)
 subprocess.run([str(java),'-Xverify:all','-Djava.awt.headless=true','-cp',str(jar)+os.pathsep+str(out),'com.cq.popo.ShopScrollHostTest',str(root)],cwd=root,check=True)
+subprocess.run([str(java),'-Xverify:all','-Djava.awt.headless=true','-cp',str(jar)+os.pathsep+str(out),'com.cq.popo.ShopScanGuardHostTest',str(root)],cwd=root,check=True)
