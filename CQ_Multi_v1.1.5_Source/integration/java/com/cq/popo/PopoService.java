@@ -258,6 +258,8 @@ public final class PopoService extends ContextWrapper {
         host.trace("unavailable"+slot,message+" visible="+windowVisible()+" generation="+generation);quizBridge.suspend();duelBridge.onUnavailable();controller.onUnavailable();status(message);schedule(delay);
     }
     void schedule(int delay){dueAt=SystemClock.uptimeMillis()+Math.max(100,delay);host.wakeCapture();}
+    /** Quiz only: also wake the shared capture loop exactly at dueAt instead of the next 350ms tick. */
+    void scheduleQuizCapture(int delay){schedule(delay);host.wakeCaptureAt(dueAt);}
     void status(String message){if(message!=null&&!message.isEmpty()){if(!message.equals(status))host.trace("action"+slot,"status="+message);status=message;}host.refreshPanel();}
     private void persist(){getSharedPreferences("state",0).edit().putInt("cycles",controller.cycles).putInt("tickets",controller.tickets).putInt("keys",controller.keys).apply();}
     private void cancelFarm(boolean rollback){PendingFarm old=pendingFarm;if(old!=null)old.finish(false,rollback);}

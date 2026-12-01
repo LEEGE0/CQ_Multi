@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 291
+    .line 293
     iput-object p1, p0, Lcom/cq/popo/PopoService$PendingFarm$1;->this$1:Lcom/cq/popo/PopoService$PendingFarm;
 
     invoke-direct {p0}, Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;-><init>()V
@@ -43,7 +43,7 @@
 .method public onCancelled(Landroid/accessibilityservice/GestureDescription;)V
     .locals 2
 
-    .line 293
+    .line 295
     iget-object p1, p0, Lcom/cq/popo/PopoService$PendingFarm$1;->this$1:Lcom/cq/popo/PopoService$PendingFarm;
 
     const/4 v0, 0x0
@@ -58,7 +58,7 @@
 .method public onCompleted(Landroid/accessibilityservice/GestureDescription;)V
     .locals 1
 
-    .line 292
+    .line 294
     iget-object p1, p0, Lcom/cq/popo/PopoService$PendingFarm$1;->this$1:Lcom/cq/popo/PopoService$PendingFarm;
 
     const/4 v0, 0x1

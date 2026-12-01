@@ -22,6 +22,7 @@ public final class PopoService extends AccessibilityService {
     public static SessionGate access$5(PopoService s){return s.gate;}public static String access$7(PopoService s){return "game";}
     public static Controller access$9(PopoService s){return s.controller;}public static void access$10(PopoService s,String message){}
     public static void access$11(PopoService s,int delay){s.schedules++;}
+    void scheduleQuizCapture(int delay){schedules++;}
     public void duelPauseForQuiz(){events.add("pause");pauses++;duelArmed=false;}
     public Rect quizCurrentBounds(){return new Rect(bounds);}
     @Override public Object getSystemService(String name){return "power".equals(name)?power:"keyguard".equals(name)?lock:null;}

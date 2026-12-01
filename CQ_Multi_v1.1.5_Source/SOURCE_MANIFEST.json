@@ -1,9 +1,9 @@
 {
   "app": "CQ Multi",
-  "version": "1.2.0",
-  "version_code": 10200,
+  "version": "1.2.1",
+  "version_code": 10201,
   "package": "com.cq.popo.multi",
-  "build_id": "20261130-R1",
+  "build_id": "20261201-R1",
   "files": {
     ".gitignore": {
       "size": 43,

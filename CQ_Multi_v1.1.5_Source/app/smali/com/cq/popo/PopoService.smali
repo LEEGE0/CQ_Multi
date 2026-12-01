@@ -259,7 +259,7 @@
 .method static access$10(Lcom/cq/popo/PopoService;Ljava/lang/String;)V
     .locals 0
 
-    .line 317
+    .line 319
     invoke-virtual {p0, p1}, Lcom/cq/popo/PopoService;->status(Ljava/lang/String;)V
 
     return-void
@@ -286,7 +286,7 @@
 .method static access$11(Lcom/cq/popo/PopoService;I)V
     .locals 0
 
-    .line 318
+    .line 320
     invoke-virtual {p0, p1}, Lcom/cq/popo/PopoService;->schedule(I)V
 
     return-void
@@ -313,7 +313,7 @@
 .method static access$2(Lcom/cq/popo/PopoService;)Landroid/widget/LinearLayout;
     .locals 0
 
-    .line 310
+    .line 312
     const/4 p0, 0x0
 
     return-object p0
@@ -340,7 +340,7 @@
 .method static access$4(Lcom/cq/popo/PopoService;)Landroid/os/Handler;
     .locals 0
 
-    .line 311
+    .line 313
     iget-object p0, p0, Lcom/cq/popo/PopoService;->main:Landroid/os/Handler;
 
     return-object p0
@@ -358,7 +358,7 @@
 .method static access$5(Lcom/cq/popo/PopoService;)Lcom/cq/popo/core/SessionGate;
     .locals 0
 
-    .line 312
+    .line 314
     iget-object p0, p0, Lcom/cq/popo/PopoService;->gate:Lcom/cq/popo/core/SessionGate;
 
     return-object p0
@@ -376,7 +376,7 @@
 .method static access$6(Lcom/cq/popo/PopoService;Z)V
     .locals 0
 
-    .line 313
+    .line 315
     return-void
 .end method
 
@@ -401,7 +401,7 @@
 .method static access$7(Lcom/cq/popo/PopoService;)Ljava/lang/String;
     .locals 1
 
-    .line 314
+    .line 316
     invoke-virtual {p0}, Lcom/cq/popo/PopoService;->windowVisible()Z
 
     move-result v0
@@ -431,7 +431,7 @@
 .method static access$8(Lcom/cq/popo/PopoService;Ljava/lang/String;I)V
     .locals 0
 
-    .line 315
+    .line 317
     invoke-virtual {p0, p1, p2}, Lcom/cq/popo/PopoService;->unavailable(Ljava/lang/String;I)V
 
     return-void
@@ -449,7 +449,7 @@
 .method static access$9(Lcom/cq/popo/PopoService;)Lcom/cq/popo/core/Controller;
     .locals 0
 
-    .line 316
+    .line 318
     iget-object p0, p0, Lcom/cq/popo/PopoService;->controller:Lcom/cq/popo/core/Controller;
 
     return-object p0
@@ -467,7 +467,7 @@
 .method private cancelFarm(Z)V
     .locals 2
 
-    .line 263
+    .line 265
     iget-object v0, p0, Lcom/cq/popo/PopoService;->pendingFarm:Lcom/cq/popo/PopoService$PendingFarm;
 
     if-eqz v0, :cond_0
@@ -568,7 +568,7 @@
 .method private persist()V
     .locals 3
 
-    .line 262
+    .line 264
     const-string v0, "state"
 
     const/4 v1, 0x0
@@ -3047,6 +3047,21 @@
     return-void
 .end method
 
+.method scheduleQuizCapture(I)V
+    .locals 2
+
+    .line 262
+    invoke-virtual {p0, p1}, Lcom/cq/popo/PopoService;->schedule(I)V
+
+    iget-object p1, p0, Lcom/cq/popo/PopoService;->host:Lcom/cq/popo/MultiService;
+
+    iget-wide v0, p0, Lcom/cq/popo/PopoService;->dueAt:J
+
+    invoke-virtual {p1, v0, v1}, Lcom/cq/popo/MultiService;->wakeCaptureAt(J)V
+
+    return-void
+.end method
+
 .method selectedPackage()Ljava/lang/String;
     .locals 1
 
@@ -3368,7 +3383,7 @@
 .method status(Ljava/lang/String;)V
     .locals 3
 
-    .line 261
+    .line 263
     if-eqz p1, :cond_1
 
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z

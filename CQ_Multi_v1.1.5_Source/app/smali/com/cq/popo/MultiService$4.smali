@@ -41,7 +41,7 @@
         }
     .end annotation
 
-    .line 657
+    .line 663
     iput-object p1, p0, Lcom/cq/popo/MultiService$4;->this$0:Lcom/cq/popo/MultiService;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -54,7 +54,7 @@
 .method public onTouch(Landroid/view/View;Landroid/view/MotionEvent;)Z
     .locals 7
 
-    .line 659
+    .line 665
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
 
     move-result p1
@@ -109,7 +109,7 @@
 
     return v2
 
-    .line 660
+    .line 666
     :cond_0
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
 
@@ -217,7 +217,7 @@
 
     return v2
 
-    .line 661
+    .line 667
     :cond_1
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
 

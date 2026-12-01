@@ -114,7 +114,7 @@ public final class MultiService extends AccessibilityService {
         if(bindingDialog!=null){bindingDialog.dismiss();bindingDialog=null;bindingDialogOpen=false;}
         main.removeCallbacks(pulse);if(captureTimeout!=null)main.removeCallbacks(captureTimeout);captureTimeout=null;captureSequence++;captureBusy=false;
         if(panes!=null)for(PopoService old:panes)old.close();if(gestureBroker!=null)gestureBroker.stopAll();
-        trace("service","connected v1.2.0");gameDiagnosticArchive.reset();lastWindowTrace="";
+        trace("service","connected v1.2.1");gameDiagnosticArchive.reset();lastWindowTrace="";
         instance=this;destroyed=false;wasAnyRunning=false;gestureBroker=new MultiGestureBroker(this,main);
         AccessibilityServiceInfo info=getServiceInfo();
         if(info!=null){info.flags|=AccessibilityServiceInfo.FLAG_RETRIEVE_INTERACTIVE_WINDOWS;setServiceInfo(info);}
@@ -489,6 +489,12 @@ public final class MultiService extends AccessibilityService {
         pane(slot).status("게임 창이 사라졌습니다 · 다시 선택하세요");
     }
     void wakeCapture(){if(!destroyed)main.post(this::captureIfDue);}
+    /** Wakes when the pane is due and the shared 350ms screenshot spacing has passed. */
+    void wakeCaptureAt(long due){
+        if(destroyed)return;
+        long delay=Math.max(due,lastCapture+350)-SystemClock.uptimeMillis();
+        main.postDelayed(this::captureIfDue,Math.max(0L,delay));
+    }
     private void captureIfDue(){
         if(destroyed||panes==null||captureBusy||!screenUnlocked())return;
         long now=SystemClock.uptimeMillis();if(now-lastCapture<350)return;
