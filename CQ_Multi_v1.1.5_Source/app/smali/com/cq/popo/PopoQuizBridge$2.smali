@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    .line 41
+    .line 47
     iput-object p1, p0, Lcom/cq/popo/PopoQuizBridge$2;->this$0:Lcom/cq/popo/PopoQuizBridge;
 
     iput-object p2, p0, Lcom/cq/popo/PopoQuizBridge$2;->val$service:Lcom/cq/popo/PopoService;
@@ -58,7 +58,7 @@
 .method public run()V
     .locals 1
 
-    .line 42
+    .line 48
     iget-object v0, p0, Lcom/cq/popo/PopoQuizBridge$2;->val$service:Lcom/cq/popo/PopoService;
 
     invoke-virtual {v0}, Lcom/cq/popo/PopoService;->quizRecognition()Lcom/cq/popo/QuizSnapshot$Recognition;

@@ -1,5 +1,5 @@
 version: 2.11.1
-apkFileName: CQ_Multi_v1.2.0.apk
+apkFileName: CQ_Multi_v1.2.1.apk
 isFrameworkApk: false
 usesFramework:
   ids:
@@ -12,8 +12,8 @@ packageInfo:
   forcedPackageId: 127
   renameManifestPackage: null
 versionInfo:
-  versionCode: 10200
-  versionName: '1.2.0'
+  versionCode: 10201
+  versionName: '1.2.1'
 sharedLibrary: false
 sparseResources: false
 compactEntries: false

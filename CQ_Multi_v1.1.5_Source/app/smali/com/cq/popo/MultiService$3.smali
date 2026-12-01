@@ -51,7 +51,7 @@
         }
     .end annotation
 
-    .line 529
+    .line 535
     iput-object p1, p0, Lcom/cq/popo/MultiService$3;->this$0:Lcom/cq/popo/MultiService;
 
     iput-object p2, p0, Lcom/cq/popo/MultiService$3;->val$request:Lcom/cq/popo/PopoService$FrameRequest;
@@ -70,12 +70,12 @@
 .method public discard()V
     .locals 3
 
-    .line 532
+    .line 538
     iget-object v0, p0, Lcom/cq/popo/MultiService$3;->val$owned:Landroid/graphics/Bitmap;
 
     invoke-virtual {v0}, Landroid/graphics/Bitmap;->recycle()V
 
-    .line 533
+    .line 539
     iget-object v0, p0, Lcom/cq/popo/MultiService$3;->this$0:Lcom/cq/popo/MultiService;
 
     invoke-static {v0}, Lcom/cq/popo/MultiService;->access$300(Lcom/cq/popo/MultiService;)Landroid/os/Handler;
@@ -90,14 +90,14 @@
 
     invoke-virtual {v0, v2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    .line 534
+    .line 540
     return-void
 .end method
 
 .method synthetic lambda$discard$0$com-cq-popo-MultiService$3(Lcom/cq/popo/PopoService$FrameRequest;)V
     .locals 2
 
-    .line 533
+    .line 539
     iget-object v0, p0, Lcom/cq/popo/MultiService$3;->this$0:Lcom/cq/popo/MultiService;
 
     invoke-static {v0}, Lcom/cq/popo/MultiService;->access$000(Lcom/cq/popo/MultiService;)Z
@@ -127,7 +127,7 @@
 .method public run()V
     .locals 5
 
-    .line 530
+    .line 536
     iget-object v0, p0, Lcom/cq/popo/MultiService$3;->this$0:Lcom/cq/popo/MultiService;
 
     iget-object v1, p0, Lcom/cq/popo/MultiService$3;->val$request:Lcom/cq/popo/PopoService$FrameRequest;

@@ -47,7 +47,7 @@
         }
     .end annotation
 
-    .line 501
+    .line 507
     iput-object p1, p0, Lcom/cq/popo/MultiService$2;->this$0:Lcom/cq/popo/MultiService;
 
     iput-wide p2, p0, Lcom/cq/popo/MultiService$2;->val$sequence:J
@@ -64,7 +64,7 @@
 .method synthetic lambda$onFailure$0$com-cq-popo-MultiService$2(JLjava/util/List;I)V
     .locals 3
 
-    .line 503
+    .line 509
     iget-object v0, p0, Lcom/cq/popo/MultiService$2;->this$0:Lcom/cq/popo/MultiService;
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -99,7 +99,7 @@
 .method public onFailure(I)V
     .locals 8
 
-    .line 503
+    .line 509
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -150,7 +150,7 @@
 .method public onSuccess(Landroid/accessibilityservice/AccessibilityService$ScreenshotResult;)V
     .locals 4
 
-    .line 502
+    .line 508
     iget-object v0, p0, Lcom/cq/popo/MultiService$2;->this$0:Lcom/cq/popo/MultiService;
 
     iget-wide v1, p0, Lcom/cq/popo/MultiService$2;->val$sequence:J

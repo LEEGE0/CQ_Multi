@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 178
+    .line 189
     iput-object p1, p0, Lcom/cq/popo/PopoQuizBridge$PendingTap$2;->this$1:Lcom/cq/popo/PopoQuizBridge$PendingTap;
 
     invoke-direct {p0}, Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;-><init>()V
@@ -43,7 +43,7 @@
 .method public onCancelled(Landroid/accessibilityservice/GestureDescription;)V
     .locals 1
 
-    .line 180
+    .line 191
     iget-object p1, p0, Lcom/cq/popo/PopoQuizBridge$PendingTap$2;->this$1:Lcom/cq/popo/PopoQuizBridge$PendingTap;
 
     const/4 v0, 0x0
@@ -56,7 +56,7 @@
 .method public onCompleted(Landroid/accessibilityservice/GestureDescription;)V
     .locals 1
 
-    .line 179
+    .line 190
     iget-object p1, p0, Lcom/cq/popo/PopoQuizBridge$PendingTap$2;->this$1:Lcom/cq/popo/PopoQuizBridge$PendingTap;
 
     const/4 v0, 0x1

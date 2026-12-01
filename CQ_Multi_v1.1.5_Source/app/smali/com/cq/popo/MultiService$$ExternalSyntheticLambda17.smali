@@ -9,11 +9,13 @@
 # instance fields
 .field public final synthetic f$0:Lcom/cq/popo/MultiService;
 
-.field public final synthetic f$1:Z
+.field public final synthetic f$1:Landroid/view/accessibility/AccessibilityWindowInfo;
+
+.field public final synthetic f$2:Lcom/cq/popo/WindowIdentityCache$Job;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/cq/popo/MultiService;Z)V
+.method public synthetic constructor <init>(Lcom/cq/popo/MultiService;Landroid/view/accessibility/AccessibilityWindowInfo;Lcom/cq/popo/WindowIdentityCache$Job;)V
     .locals 0
 
     .line 0
@@ -21,7 +23,9 @@
 
     iput-object p1, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda17;->f$0:Lcom/cq/popo/MultiService;
 
-    iput-boolean p2, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda17;->f$1:Z
+    iput-object p2, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda17;->f$1:Landroid/view/accessibility/AccessibilityWindowInfo;
+
+    iput-object p3, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda17;->f$2:Lcom/cq/popo/WindowIdentityCache$Job;
 
     return-void
 .end method
@@ -29,14 +33,16 @@
 
 # virtual methods
 .method public final run()V
-    .locals 2
+    .locals 3
 
     .line 0
     iget-object v0, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda17;->f$0:Lcom/cq/popo/MultiService;
 
-    iget-boolean v1, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda17;->f$1:Z
+    iget-object v1, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda17;->f$1:Landroid/view/accessibility/AccessibilityWindowInfo;
 
-    invoke-virtual {v0, v1}, Lcom/cq/popo/MultiService;->lambda$requestMetadataRefresh$6$com-cq-popo-MultiService(Z)V
+    iget-object v2, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda17;->f$2:Lcom/cq/popo/WindowIdentityCache$Job;
+
+    invoke-virtual {v0, v1, v2}, Lcom/cq/popo/MultiService;->lambda$requestIdentityDiscovery$4$com-cq-popo-MultiService(Landroid/view/accessibility/AccessibilityWindowInfo;Lcom/cq/popo/WindowIdentityCache$Job;)V
 
     return-void
 .end method

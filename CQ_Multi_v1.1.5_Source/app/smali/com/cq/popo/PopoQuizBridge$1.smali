@@ -25,10 +25,10 @@
 .method constructor <init>()V
     .locals 1
 
-    .line 32
+    .line 38
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 33
+    .line 39
     new-instance v0, Ljava/util/Random;
 
     invoke-direct {v0}, Ljava/util/Random;-><init>()V
@@ -43,7 +43,7 @@
 .method public nextInt(I)I
     .locals 1
 
-    .line 34
+    .line 40
     iget-object v0, p0, Lcom/cq/popo/PopoQuizBridge$1;->random:Ljava/util/Random;
 
     invoke-virtual {v0, p1}, Ljava/util/Random;->nextInt(I)I

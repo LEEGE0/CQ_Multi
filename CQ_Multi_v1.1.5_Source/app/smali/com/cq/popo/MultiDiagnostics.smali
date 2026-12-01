@@ -14,7 +14,7 @@
 
 
 # static fields
-.field public static final BUILD_ID:Ljava/lang/String; = "20261130-R1"
+.field public static final BUILD_ID:Ljava/lang/String; = "20261201-R1"
 
 .field private static final FRAME_INTERVAL_MS:J = 0x7d0L
 

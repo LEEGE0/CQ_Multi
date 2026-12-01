@@ -4,7 +4,7 @@ import android.content.*;import android.graphics.*;import android.os.*;import an
 final class MultiService extends Context {
  final Handler main=new Handler();final Broker broker=new Broker();final Map<String,MemoryPrefs> saved=new HashMap<>();final List<String> traces=new ArrayList<>(),ownerCalls=new ArrayList<>();
  boolean allowed=true,safePath=true,maskCurrent=true,quizOwns,quizWaits,duelOwns,duelEnabled;DuelSnapshot capture;int wakes;
- Handler mainHandler(){return main;}Broker broker(){return broker;}void refreshPanel(){}void wakeCapture(){wakes++;}
+ Handler mainHandler(){return main;}Broker broker(){return broker;}void refreshPanel(){}void wakeCapture(){wakes++;}void wakeCaptureAt(long due){wakes++;}
  void trace(String channel,String message){traces.add(channel+" "+message);}boolean slotAllowed(PopoService pane){return allowed;}
  Rect overlayBounds(){return new Rect();}boolean pathAvoidsOverlay(Path path){return true;}boolean pathAvoidsOcclusion(PopoService pane,Path path){return safePath;}
  boolean frameMaskCurrent(PopoService pane,PaneOcclusion coverage){return maskCurrent;}

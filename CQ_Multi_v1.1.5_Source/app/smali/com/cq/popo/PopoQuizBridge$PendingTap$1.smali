@@ -33,7 +33,7 @@
         }
     .end annotation
 
-    .line 164
+    .line 170
     iput-object p1, p0, Lcom/cq/popo/PopoQuizBridge$PendingTap$1;->this$1:Lcom/cq/popo/PopoQuizBridge$PendingTap;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -46,7 +46,7 @@
 .method public run()V
     .locals 2
 
-    .line 164
+    .line 170
     iget-object v0, p0, Lcom/cq/popo/PopoQuizBridge$PendingTap$1;->this$1:Lcom/cq/popo/PopoQuizBridge$PendingTap;
 
     const/4 v1, 0x0

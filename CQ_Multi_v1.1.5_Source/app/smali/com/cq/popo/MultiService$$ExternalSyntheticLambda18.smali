@@ -9,15 +9,11 @@
 # instance fields
 .field public final synthetic f$0:Lcom/cq/popo/MultiService;
 
-.field public final synthetic f$1:J
-
-.field public final synthetic f$2:J
-
-.field public final synthetic f$3:J
+.field public final synthetic f$1:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/cq/popo/MultiService;JJJ)V
+.method public synthetic constructor <init>(Lcom/cq/popo/MultiService;Z)V
     .locals 0
 
     .line 0
@@ -25,11 +21,7 @@
 
     iput-object p1, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda18;->f$0:Lcom/cq/popo/MultiService;
 
-    iput-wide p2, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda18;->f$1:J
-
-    iput-wide p4, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda18;->f$2:J
-
-    iput-wide p6, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda18;->f$3:J
+    iput-boolean p2, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda18;->f$1:Z
 
     return-void
 .end method
@@ -37,18 +29,14 @@
 
 # virtual methods
 .method public final run()V
-    .locals 7
+    .locals 2
 
     .line 0
     iget-object v0, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda18;->f$0:Lcom/cq/popo/MultiService;
 
-    iget-wide v1, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda18;->f$1:J
+    iget-boolean v1, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda18;->f$1:Z
 
-    iget-wide v3, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda18;->f$2:J
-
-    iget-wide v5, p0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda18;->f$3:J
-
-    invoke-virtual/range {v0 .. v6}, Lcom/cq/popo/MultiService;->lambda$requestMetadataRefresh$8$com-cq-popo-MultiService(JJJ)V
+    invoke-virtual {v0, v1}, Lcom/cq/popo/MultiService;->lambda$requestMetadataRefresh$6$com-cq-popo-MultiService(Z)V
 
     return-void
 .end method

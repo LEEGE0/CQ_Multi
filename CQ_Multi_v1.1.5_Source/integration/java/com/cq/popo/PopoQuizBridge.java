@@ -18,6 +18,12 @@ public final class PopoQuizBridge implements QuizIntegration.Host {
     private final PopoService service;
     private final QuizIntegration quiz;
     private final Entropy entropy;
+    /** Short human-like jitter; the old 200~800ms wait often outlived the 600ms frame freshness. */
+    static final int TAP_DELAY_MIN_MS=60,TAP_DELAY_SPAN_MS=121;
+    /** A ready answer waits this long for the next capture instead of failing on an aged frame. */
+    static final long FRESH_FRAME_WAIT_MS=900,FRESH_FRAME_POLL_MS=40;
+    /** Capture as soon as Android allows while a quiz is on screen. */
+    static final int QUIZ_CAPTURE_DELAY_MS=100;
     private int token=Integer.MIN_VALUE;
     private long epoch;
     private boolean gestureInFlight;
@@ -66,7 +72,7 @@ public final class PopoQuizBridge implements QuizIntegration.Host {
             PopoService.access$9(service).onUnavailable();
             String status=quiz.status();
             PopoService.access$10(service,status.isEmpty()?"퀴즈 처리 중":status);
-            PopoService.access$11(service,300);
+            service.scheduleQuizCapture(QUIZ_CAPTURE_DELAY_MS);
         }
         return blocked;
     }
@@ -129,7 +135,7 @@ public final class PopoQuizBridge implements QuizIntegration.Host {
         if(point==null||!safePoint(point[0],point[1])){completion.completed(false);return;}
         gestureInFlight=true;
         activeTap=new PendingTap(point[0],point[1],duration,guard,completion);
-        PopoService.access$4(service).postDelayed(activeTap,200+entropy.nextInt(601));
+        PopoService.access$4(service).postDelayed(activeTap,TAP_DELAY_MIN_MS+entropy.nextInt(TAP_DELAY_SPAN_MS));
     }
 
     private boolean freshFrame(){
@@ -158,7 +164,7 @@ public final class PopoQuizBridge implements QuizIntegration.Host {
 
     private final class PendingTap implements Runnable {
         final float x,y;
-        final long duration,requestEpoch=epoch;
+        final long duration,requestEpoch=epoch,waitUntil=nowMillis()+TAP_DELAY_MIN_MS+TAP_DELAY_SPAN_MS+FRESH_FRAME_WAIT_MS;
         final QuizIntegration.Guard guard;
         final QuizIntegration.Completion completion;
         final Runnable watchdog=new Runnable(){public void run(){finish(false);}};
@@ -169,7 +175,12 @@ public final class PopoQuizBridge implements QuizIntegration.Host {
         boolean eligible(){return requestEpoch==epoch&&quizOwnsInput&&guard.allowed()&&gameActive()&&freshFrame()&&safePoint(x,y);}
         public void run(){
             if(finished)return;
-            if(activeTap!=this||!eligible()){finish(false);return;}
+            if(activeTap!=this){finish(false);return;}
+            // Only an aged capture is worth waiting for: the next frame re-runs every check.
+            if(!freshFrame()&&requestEpoch==epoch&&quizOwnsInput&&nowMillis()<waitUntil){
+                PopoService.access$4(service).postDelayed(this,FRESH_FRAME_POLL_MS);return;
+            }
+            if(!eligible()){finish(false);return;}
             releaseNormalGesture();
             if(!eligible()){finish(false);return;}
             Path path=new Path();path.moveTo(x,y);
@@ -199,7 +210,7 @@ public final class PopoQuizBridge implements QuizIntegration.Host {
             }
             completion.completed(delivered&&requestEpoch==epoch);
             if(requestEpoch==epoch&&PopoService.access$5(service).accepts(token,PopoService.access$7(service)))
-                PopoService.access$11(service,300);
+                service.scheduleQuizCapture(QUIZ_CAPTURE_DELAY_MS);
         }
     }
 }

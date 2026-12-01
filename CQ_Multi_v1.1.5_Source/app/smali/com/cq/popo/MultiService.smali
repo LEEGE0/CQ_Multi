@@ -192,9 +192,9 @@
     .line 73
     new-instance v0, Lcom/cq/popo/PaneFrameWorkers;
 
-    new-instance v1, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda19;
+    new-instance v1, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda20;
 
-    invoke-direct {v1, p0}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda19;-><init>(Lcom/cq/popo/MultiService;)V
+    invoke-direct {v1, p0}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda20;-><init>(Lcom/cq/popo/MultiService;)V
 
     invoke-direct {v0, v1}, Lcom/cq/popo/PaneFrameWorkers;-><init>(Ljava/lang/Runnable;)V
 
@@ -412,7 +412,7 @@
 .method private addPanelButton(Landroid/widget/LinearLayout;Landroid/widget/Button;I)V
     .locals 3
 
-    .line 610
+    .line 616
     if-lez p3, :cond_0
 
     invoke-direct {p0, p3}, Lcom/cq/popo/MultiService;->dp(I)I
@@ -427,7 +427,7 @@
 
     invoke-virtual {p2, v0}, Landroid/widget/Button;->setMinimumWidth(I)V
 
-    .line 611
+    .line 617
     :cond_0
     new-instance v0, Landroid/widget/LinearLayout$LayoutParams;
 
@@ -457,7 +457,7 @@
 
     invoke-direct {v0, v1, v2, p3}, Landroid/widget/LinearLayout$LayoutParams;-><init>(IIF)V
 
-    .line 612
+    .line 618
     const/4 p3, 0x2
 
     invoke-direct {p0, p3}, Lcom/cq/popo/MultiService;->dp(I)I
@@ -468,17 +468,17 @@
 
     invoke-virtual {p1, p2, v0}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 613
+    .line 619
     return-void
 .end method
 
 .method private analyzeFrame(Lcom/cq/popo/PopoService$FrameRequest;Landroid/graphics/Bitmap;J)V
     .locals 11
 
-    .line 547
+    .line 553
     nop
 
-    .line 549
+    .line 555
     const/4 v0, 0x0
 
     :try_start_0
@@ -494,7 +494,7 @@
 
     goto :goto_2
 
-    .line 550
+    .line 556
     :cond_0
     const/16 v1, 0x3c0
 
@@ -509,7 +509,7 @@
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_2
     .catchall {:try_start_0 .. :try_end_0} :catchall_2
 
-    .line 551
+    .line 557
     :try_start_1
     sget-object v2, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
 
@@ -527,7 +527,7 @@
     :try_start_2
     invoke-virtual {v2, v3}, Landroid/graphics/Bitmap;->eraseColor(I)V
 
-    .line 552
+    .line 558
     new-instance v3, Landroid/graphics/Canvas;
 
     invoke-direct {v3, v2}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
@@ -538,7 +538,7 @@
 
     invoke-virtual {v3, v1, v4, v5, v0}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
 
-    .line 553
+    .line 559
     iget-object v5, p1, Lcom/cq/popo/PopoService$FrameRequest;->pane:Lcom/cq/popo/PopoService;
 
     move-object v6, p1
@@ -553,7 +553,7 @@
 
     move-result-object v8
 
-    .line 556
+    .line 562
     iget-object v0, p0, Lcom/cq/popo/MultiService;->main:Landroid/os/Handler;
 
     new-instance v3, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda14;
@@ -562,7 +562,7 @@
 
     invoke-virtual {v0, v3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    .line 557
+    .line 563
     move-object v5, p0
 
     move-object v6, p1
@@ -576,12 +576,12 @@
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 562
+    .line 568
     if-eqz v2, :cond_1
 
     invoke-virtual {v2}, Landroid/graphics/Bitmap;->recycle()V
 
-    .line 563
+    .line 569
     :cond_1
     if-eqz v1, :cond_2
 
@@ -589,33 +589,33 @@
 
     invoke-virtual {v1}, Landroid/graphics/Bitmap;->recycle()V
 
-    .line 564
+    .line 570
     :cond_2
     :goto_0
     invoke-virtual {p2}, Landroid/graphics/Bitmap;->recycle()V
 
-    .line 565
+    .line 571
     goto :goto_4
 
-    .line 562
+    .line 568
     :catchall_0
     move-exception p1
 
     goto :goto_5
 
-    .line 558
+    .line 564
     :catch_0
     move-exception p3
 
     goto :goto_1
 
-    .line 562
+    .line 568
     :catchall_1
     move-exception p1
 
     goto :goto_6
 
-    .line 558
+    .line 564
     :catch_1
     move-exception p3
 
@@ -626,21 +626,21 @@
 
     goto :goto_3
 
-    .line 562
+    .line 568
     :cond_3
     :goto_2
     nop
 
-    .line 563
+    .line 569
     nop
 
-    .line 564
+    .line 570
     invoke-virtual {p2}, Landroid/graphics/Bitmap;->recycle()V
 
-    .line 549
+    .line 555
     return-void
 
-    .line 562
+    .line 568
     :catchall_2
     move-exception p1
 
@@ -648,13 +648,13 @@
 
     goto :goto_6
 
-    .line 558
+    .line 564
     :catch_2
     move-exception p3
 
     move-object v2, v0
 
-    .line 559
+    .line 565
     :goto_3
     :try_start_3
     const-string p4, "recognition"
@@ -699,7 +699,7 @@
 
     invoke-static {p4, v1, p3}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    .line 560
+    .line 566
     iget-object p3, p0, Lcom/cq/popo/MultiService;->main:Landroid/os/Handler;
 
     new-instance p4, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda15;
@@ -710,12 +710,12 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_3
 
-    .line 562
+    .line 568
     if-eqz v2, :cond_4
 
     invoke-virtual {v2}, Landroid/graphics/Bitmap;->recycle()V
 
-    .line 563
+    .line 569
     :cond_4
     if-eqz v0, :cond_2
 
@@ -725,11 +725,11 @@
 
     goto :goto_0
 
-    .line 566
+    .line 572
     :goto_4
     return-void
 
-    .line 562
+    .line 568
     :catchall_3
     move-exception p1
 
@@ -743,7 +743,7 @@
 
     invoke-virtual {v0}, Landroid/graphics/Bitmap;->recycle()V
 
-    .line 563
+    .line 569
     :cond_5
     if-eqz v1, :cond_6
 
@@ -751,11 +751,11 @@
 
     invoke-virtual {v1}, Landroid/graphics/Bitmap;->recycle()V
 
-    .line 564
+    .line 570
     :cond_6
     invoke-virtual {p2}, Landroid/graphics/Bitmap;->recycle()V
 
-    .line 565
+    .line 571
     throw p1
 .end method
 
@@ -1345,7 +1345,7 @@
 .method private button(Ljava/lang/String;Ljava/lang/Runnable;)Landroid/widget/Button;
     .locals 4
 
-    .line 596
+    .line 602
     new-instance v0, Landroid/widget/Button;
 
     invoke-direct {v0, p0}, Landroid/widget/Button;-><init>(Landroid/content/Context;)V
@@ -1360,7 +1360,7 @@
 
     invoke-virtual {v0, p1}, Landroid/widget/Button;->setTextColor(I)V
 
-    .line 597
+    .line 603
     const/4 p1, 0x0
 
     invoke-virtual {v0, p1}, Landroid/widget/Button;->setAllCaps(Z)V
@@ -1373,12 +1373,12 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/Button;->setGravity(I)V
 
-    .line 599
+    .line 605
     new-instance v1, Landroid/graphics/drawable/StateListDrawable;
 
     invoke-direct {v1}, Landroid/graphics/drawable/StateListDrawable;-><init>()V
 
-    .line 600
+    .line 606
     const v2, 0x10100a7
 
     filled-new-array {v2}, [I
@@ -1393,7 +1393,7 @@
 
     invoke-virtual {v1, v2, v3}, Landroid/graphics/drawable/StateListDrawable;->addState([ILandroid/graphics/drawable/Drawable;)V
 
-    .line 601
+    .line 607
     new-array p1, p1, [I
 
     const v2, -0xcac1af
@@ -1406,7 +1406,7 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/Button;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    .line 602
+    .line 608
     const/16 p1, 0x1c
 
     invoke-direct {p0, p1}, Lcom/cq/popo/MultiService;->dp(I)I
@@ -1435,7 +1435,7 @@
 
     invoke-virtual {v0, p1}, Landroid/widget/Button;->setMinimumWidth(I)V
 
-    .line 603
+    .line 609
     const/4 p1, 0x5
 
     invoke-direct {p0, p1}, Lcom/cq/popo/MultiService;->dp(I)I
@@ -1464,7 +1464,7 @@
 
     invoke-virtual {v0, p1}, Landroid/widget/Button;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 604
+    .line 610
     new-instance p1, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda27;
 
     invoke-direct {p1, p2}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda27;-><init>(Ljava/lang/Runnable;)V
@@ -1477,7 +1477,7 @@
 .method private buttonShape(I)Landroid/graphics/drawable/GradientDrawable;
     .locals 1
 
-    .line 607
+    .line 613
     new-instance v0, Landroid/graphics/drawable/GradientDrawable;
 
     invoke-direct {v0}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
@@ -1500,7 +1500,7 @@
 .method private captureIfDue()V
     .locals 10
 
-    .line 493
+    .line 499
     iget-boolean v0, p0, Lcom/cq/popo/MultiService;->destroyed:Z
 
     if-nez v0, :cond_5
@@ -1521,7 +1521,7 @@
 
     goto :goto_2
 
-    .line 494
+    .line 500
     :cond_0
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
@@ -1539,13 +1539,13 @@
 
     return-void
 
-    .line 495
+    .line 501
     :cond_1
     new-instance v2, Ljava/util/ArrayList;
 
     invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    .line 496
+    .line 502
     iget-object v3, p0, Lcom/cq/popo/MultiService;->panes:[Lcom/cq/popo/PopoService;
 
     array-length v4, v3
@@ -1586,7 +1586,7 @@
 
     goto :goto_0
 
-    .line 497
+    .line 503
     :cond_3
     invoke-interface {v2}, Ljava/util/List;->isEmpty()Z
 
@@ -1596,7 +1596,7 @@
 
     return-void
 
-    .line 498
+    .line 504
     :cond_4
     const/4 v3, 0x1
 
@@ -1612,14 +1612,14 @@
 
     iput-wide v0, p0, Lcom/cq/popo/MultiService;->captureSequence:J
 
-    .line 499
-    new-instance v3, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda20;
+    .line 505
+    new-instance v3, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda21;
 
-    invoke-direct {v3, p0, v0, v1, v2}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda20;-><init>(Lcom/cq/popo/MultiService;JLjava/util/List;)V
+    invoke-direct {v3, p0, v0, v1, v2}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda21;-><init>(Lcom/cq/popo/MultiService;JLjava/util/List;)V
 
     iput-object v3, p0, Lcom/cq/popo/MultiService;->captureTimeout:Ljava/lang/Runnable;
 
-    .line 500
+    .line 506
     iget-object v3, p0, Lcom/cq/popo/MultiService;->main:Landroid/os/Handler;
 
     iget-object v4, p0, Lcom/cq/popo/MultiService;->captureTimeout:Ljava/lang/Runnable;
@@ -1628,7 +1628,7 @@
 
     invoke-virtual {v3, v4, v6, v7}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    .line 501
+    .line 507
     :try_start_0
     iget-object v3, p0, Lcom/cq/popo/MultiService;->worker:Ljava/util/concurrent/ExecutorService;
 
@@ -1640,7 +1640,7 @@
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 504
+    .line 510
     goto :goto_1
 
     :catch_0
@@ -1650,11 +1650,11 @@
 
     invoke-direct {p0, v0, v1, v2, v3}, Lcom/cq/popo/MultiService;->finishCaptureFailure(JLjava/util/List;Ljava/lang/String;)V
 
-    .line 505
+    .line 511
     :goto_1
     return-void
 
-    .line 493
+    .line 499
     :cond_5
     :goto_2
     return-void
@@ -1663,7 +1663,7 @@
 .method private clampPanel()V
     .locals 5
 
-    .line 676
+    .line 682
     iget-object v0, p0, Lcom/cq/popo/MultiService;->panel:Landroid/widget/LinearLayout;
 
     if-eqz v0, :cond_5
@@ -1678,7 +1678,7 @@
 
     goto :goto_1
 
-    .line 677
+    .line 683
     :cond_0
     new-instance v0, Landroid/graphics/Point;
 
@@ -1702,7 +1702,7 @@
 
     goto :goto_0
 
-    .line 678
+    .line 684
     :cond_1
     const/16 v1, 0xdc
 
@@ -1722,7 +1722,7 @@
 
     move-result v2
 
-    .line 679
+    .line 685
     iget-object v3, p0, Lcom/cq/popo/MultiService;->panelParams:Landroid/view/WindowManager$LayoutParams;
 
     iget v3, v3, Landroid/view/WindowManager$LayoutParams;->x:I
@@ -1743,7 +1743,7 @@
 
     move-result v0
 
-    .line 680
+    .line 686
     iget-object v2, p0, Lcom/cq/popo/MultiService;->panelParams:Landroid/view/WindowManager$LayoutParams;
 
     iget v2, v2, Landroid/view/WindowManager$LayoutParams;->width:I
@@ -1762,7 +1762,7 @@
 
     if-eq v0, v2, :cond_3
 
-    .line 681
+    .line 687
     :cond_2
     iget-object v2, p0, Lcom/cq/popo/MultiService;->panelParams:Landroid/view/WindowManager$LayoutParams;
 
@@ -1776,7 +1776,7 @@
 
     iput v0, v1, Landroid/view/WindowManager$LayoutParams;->y:I
 
-    .line 682
+    .line 688
     iget-object v0, p0, Lcom/cq/popo/MultiService;->panel:Landroid/widget/LinearLayout;
 
     invoke-virtual {v0}, Landroid/widget/LinearLayout;->isAttachedToWindow()Z
@@ -1793,16 +1793,16 @@
 
     invoke-interface {v0, v1, v2}, Landroid/view/WindowManager;->updateViewLayout(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 684
+    .line 690
     :cond_3
     return-void
 
-    .line 677
+    .line 683
     :cond_4
     :goto_0
     return-void
 
-    .line 676
+    .line 682
     :cond_5
     :goto_1
     return-void
@@ -1811,7 +1811,7 @@
 .method private diagnosticFrame(Lcom/cq/popo/PopoService$FrameRequest;Landroid/graphics/Bitmap;Lcom/cq/popo/core/Observation;J)V
     .locals 17
 
-    .line 734
+    .line 740
     move-object/from16 v0, p1
 
     move-object/from16 v1, p3
@@ -1823,7 +1823,7 @@
 
     move-result-wide v4
 
-    .line 735
+    .line 741
     sget-object v6, Lcom/cq/popo/MultiDiagnostics;->INSTANCE:Lcom/cq/popo/MultiDiagnostics;
 
     iget-object v7, v0, Lcom/cq/popo/PopoService$FrameRequest;->pane:Lcom/cq/popo/PopoService;
@@ -1838,7 +1838,7 @@
 
     return-void
 
-    .line 736
+    .line 742
     :cond_0
     invoke-virtual/range {p2 .. p2}, Landroid/graphics/Bitmap;->getWidth()I
 
@@ -1872,7 +1872,7 @@
 
     invoke-virtual/range {v7 .. v14}, Landroid/graphics/Bitmap;->getPixels([IIIIIII)V
 
-    .line 737
+    .line 743
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
@@ -2042,7 +2042,7 @@
 
     move-result-object v4
 
-    .line 738
+    .line 744
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
@@ -2153,7 +2153,7 @@
 
     move-result-object v4
 
-    .line 739
+    .line 745
     if-eqz v1, :cond_4
 
     iget-object v5, v1, Lcom/cq/popo/core/Observation;->duel:Lcom/cq/popo/DuelSnapshot;
@@ -2220,7 +2220,7 @@
 
     move-result-object v4
 
-    .line 740
+    .line 746
     :cond_4
     if-nez v1, :cond_5
 
@@ -2231,7 +2231,7 @@
     :cond_5
     iget-object v1, v1, Lcom/cq/popo/core/Observation;->quiz:Lcom/cq/popo/QuizSnapshot;
 
-    .line 741
+    .line 747
     :goto_3
     instance-of v5, v1, Lcom/cq/popo/QuizSnapshot;
 
@@ -2285,7 +2285,7 @@
 
     move-result-object v4
 
-    .line 742
+    .line 748
     :cond_6
     sget-object v7, Lcom/cq/popo/MultiDiagnostics;->INSTANCE:Lcom/cq/popo/MultiDiagnostics;
 
@@ -2327,7 +2327,7 @@
 
     invoke-static {v1, v4}, Lcom/cq/popo/MultiService;->trace(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 743
+    .line 749
     invoke-virtual/range {p1 .. p1}, Lcom/cq/popo/PopoService$FrameRequest;->current()Z
 
     move-result v1
@@ -2370,7 +2370,7 @@
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
 
-    .line 744
+    .line 750
     :cond_7
     goto :goto_4
 
@@ -2399,7 +2399,7 @@
 
     invoke-static {v1, v0}, Lcom/cq/popo/MultiService;->trace(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 745
+    .line 751
     :goto_4
     return-void
 .end method
@@ -2772,7 +2772,7 @@
 .method private dp(I)I
     .locals 1
 
-    .line 746
+    .line 752
     int-to-float p1, p1
 
     invoke-virtual {p0}, Lcom/cq/popo/MultiService;->getResources()Landroid/content/res/Resources;
@@ -2797,7 +2797,7 @@
 .method private finishCapture(J)V
     .locals 2
 
-    .line 568
+    .line 574
     iget-wide v0, p0, Lcom/cq/popo/MultiService;->captureSequence:J
 
     cmp-long p1, p1, v0
@@ -2826,7 +2826,7 @@
 
     iput-object p1, p0, Lcom/cq/popo/MultiService;->captureTimeout:Ljava/lang/Runnable;
 
-    .line 569
+    .line 575
     return-void
 .end method
 
@@ -2843,7 +2843,7 @@
         }
     .end annotation
 
-    .line 571
+    .line 577
     iget-wide v0, p0, Lcom/cq/popo/MultiService;->captureSequence:J
 
     cmp-long v0, p1, v0
@@ -2863,7 +2863,7 @@
 
     iput-wide p1, p0, Lcom/cq/popo/MultiService;->captureSequence:J
 
-    .line 572
+    .line 578
     invoke-interface {p3}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p1
@@ -2900,7 +2900,7 @@
 
     goto :goto_0
 
-    .line 573
+    .line 579
     :cond_2
     return-void
 .end method
@@ -3075,7 +3075,7 @@
 .method static synthetic lambda$button$15(Ljava/lang/Runnable;Landroid/view/View;)V
     .locals 0
 
-    .line 603
+    .line 609
     invoke-interface {p0}, Ljava/lang/Runnable;->run()V
 
     return-void
@@ -3084,7 +3084,7 @@
 .method static synthetic lambda$button$16(Ljava/lang/Runnable;Landroid/view/View;Landroid/view/MotionEvent;)Z
     .locals 0
 
-    .line 604
+    .line 610
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
 
     move-result p1
@@ -3235,12 +3235,12 @@
         }
     .end annotation
 
-    .line 575
+    .line 581
     new-instance v0, Ljava/util/HashMap;
 
     invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
 
-    .line 576
+    .line 582
     new-instance v1, Ljava/io/BufferedReader;
 
     new-instance v2, Ljava/io/InputStreamReader;
@@ -3261,7 +3261,7 @@
 
     invoke-direct {v1, v2}, Ljava/io/BufferedReader;-><init>(Ljava/io/Reader;)V
 
-    .line 577
+    .line 583
     :goto_0
     :try_start_0
     invoke-virtual {v1}, Ljava/io/BufferedReader;->readLine()Ljava/lang/String;
@@ -3274,7 +3274,7 @@
 
     if-eqz v2, :cond_4
 
-    .line 578
+    .line 584
     :try_start_1
     invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
 
@@ -3288,7 +3288,7 @@
 
     goto :goto_0
 
-    .line 579
+    .line 585
     :cond_0
     invoke-virtual/range {p0 .. p0}, Lcom/cq/popo/MultiService;->getAssets()Landroid/content/res/AssetManager;
 
@@ -3322,7 +3322,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_6
 
-    .line 580
+    .line 586
     :try_start_2
     invoke-static {v3}, Landroid/graphics/BitmapFactory;->decodeStream(Ljava/io/InputStream;)Landroid/graphics/Bitmap;
 
@@ -3332,7 +3332,7 @@
 
     if-eqz v12, :cond_2
 
-    .line 581
+    .line 587
     :try_start_3
     invoke-virtual {v12}, Landroid/graphics/Bitmap;->getWidth()I
 
@@ -3372,13 +3372,13 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 582
+    .line 588
     :try_start_4
     invoke-virtual {v12}, Landroid/graphics/Bitmap;->recycle()V
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
-    .line 583
+    .line 589
     if-eqz v3, :cond_1
 
     :try_start_5
@@ -3386,11 +3386,11 @@
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_6
 
-    .line 579
+    .line 585
     :cond_1
     goto :goto_0
 
-    .line 582
+    .line 588
     :catchall_0
     move-exception v0
 
@@ -3399,7 +3399,7 @@
 
     throw v0
 
-    .line 580
+    .line 586
     :cond_2
     new-instance v0, Ljava/lang/IllegalStateException;
 
@@ -3409,7 +3409,7 @@
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_1
 
-    .line 579
+    .line 585
     :catchall_1
     move-exception v0
 
@@ -3438,11 +3438,11 @@
     :try_end_8
     .catchall {:try_start_8 .. :try_end_8} :catchall_6
 
-    .line 585
+    .line 591
     :cond_4
     invoke-virtual {v1}, Ljava/io/BufferedReader;->close()V
 
-    .line 586
+    .line 592
     const-string v1, "east_stage2_name"
 
     const-string v2, "east_stage3_name"
@@ -3466,7 +3466,7 @@
 
     aget-object v4, v1, v2
 
-    .line 587
+    .line 593
     invoke-virtual/range {p0 .. p0}, Lcom/cq/popo/MultiService;->getAssets()Landroid/content/res/AssetManager;
 
     move-result-object v5
@@ -3497,7 +3497,7 @@
 
     move-result-object v5
 
-    .line 588
+    .line 594
     :try_start_9
     invoke-static {v5}, Landroid/graphics/BitmapFactory;->decodeStream(Ljava/io/InputStream;)Landroid/graphics/Bitmap;
 
@@ -3507,7 +3507,7 @@
 
     if-eqz v14, :cond_6
 
-    .line 589
+    .line 595
     :try_start_a
     invoke-virtual {v14}, Landroid/graphics/Bitmap;->getWidth()I
 
@@ -3553,24 +3553,24 @@
     :try_end_a
     .catchall {:try_start_a .. :try_end_a} :catchall_3
 
-    .line 590
+    .line 596
     :try_start_b
     invoke-virtual {v14}, Landroid/graphics/Bitmap;->recycle()V
     :try_end_b
     .catchall {:try_start_b .. :try_end_b} :catchall_4
 
-    .line 591
+    .line 597
     if-eqz v5, :cond_5
 
     invoke-virtual {v5}, Ljava/io/InputStream;->close()V
 
-    .line 586
+    .line 592
     :cond_5
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_2
 
-    .line 590
+    .line 596
     :catchall_3
     move-exception v0
 
@@ -3579,7 +3579,7 @@
 
     throw v0
 
-    .line 588
+    .line 594
     :cond_6
     new-instance v0, Ljava/lang/IllegalStateException;
 
@@ -3589,7 +3589,7 @@
     :try_end_c
     .catchall {:try_start_c .. :try_end_c} :catchall_4
 
-    .line 587
+    .line 593
     :catchall_4
     move-exception v0
 
@@ -3615,7 +3615,7 @@
     :goto_3
     throw v1
 
-    .line 593
+    .line 599
     :cond_8
     invoke-static {v0}, Ljava/util/Collections;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
 
@@ -3623,7 +3623,7 @@
 
     return-object v0
 
-    .line 576
+    .line 582
     :catchall_6
     move-exception v0
 
@@ -4026,7 +4026,7 @@
         }
     .end annotation
 
-    .line 507
+    .line 513
     move-object/from16 v7, p0
 
     move-wide/from16 v8, p1
@@ -4039,7 +4039,7 @@
 
     move-result-object v12
 
-    .line 509
+    .line 515
     :try_start_0
     iget-wide v0, v7, Lcom/cq/popo/MultiService;->captureSequence:J
 
@@ -4055,7 +4055,7 @@
 
     goto/16 :goto_d
 
-    .line 510
+    .line 516
     :cond_0
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
@@ -4067,7 +4067,7 @@
 
     sub-long/2addr v0, v2
 
-    .line 511
+    .line 517
     const-wide/16 v2, 0x0
 
     cmp-long v2, v0, v2
@@ -4080,7 +4080,7 @@
 
     if-gez v2, :cond_c
 
-    .line 512
+    .line 518
     invoke-virtual/range {p4 .. p4}, Landroid/accessibilityservice/AccessibilityService$ScreenshotResult;->getColorSpace()Landroid/graphics/ColorSpace;
 
     move-result-object v2
@@ -4092,10 +4092,10 @@
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_9
     .catchall {:try_start_0 .. :try_end_0} :catchall_a
 
-    .line 513
+    .line 519
     if-eqz v14, :cond_b
 
-    .line 514
+    .line 520
     :try_start_1
     sget-object v2, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
 
@@ -4108,7 +4108,7 @@
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_6
     .catchall {:try_start_1 .. :try_end_1} :catchall_7
 
-    .line 515
+    .line 521
     :try_start_2
     invoke-virtual/range {p4 .. p4}, Landroid/accessibilityservice/AccessibilityService$ScreenshotResult;->getTimestamp()J
 
@@ -4186,7 +4186,7 @@
 
     invoke-static {v11, v0}, Lcom/cq/popo/MultiService;->trace(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 516
+    .line 522
     invoke-interface/range {p3 .. p3}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v16
@@ -4206,7 +4206,7 @@
 
     check-cast v6, Lcom/cq/popo/PopoService$FrameRequest;
 
-    .line 517
+    .line 523
     invoke-virtual {v6}, Lcom/cq/popo/PopoService$FrameRequest;->current()Z
 
     move-result v0
@@ -4222,11 +4222,11 @@
 
     goto :goto_0
 
-    .line 518
+    .line 524
     :cond_1
     nop
 
-    .line 520
+    .line 526
     :try_start_3
     iget-object v0, v6, Lcom/cq/popo/PopoService$FrameRequest;->geometry:Lcom/cq/popo/PaneGeometry;
 
@@ -4234,7 +4234,7 @@
 
     move-result-object v0
 
-    .line 521
+    .line 527
     iget v1, v0, Landroid/graphics/Rect;->left:I
 
     if-ltz v1, :cond_5
@@ -4259,7 +4259,7 @@
 
     if-gt v1, v2, :cond_5
 
-    .line 522
+    .line 528
     iget v1, v0, Landroid/graphics/Rect;->left:I
 
     iget v2, v0, Landroid/graphics/Rect;->top:I
@@ -4279,7 +4279,7 @@
     .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_3
 
-    .line 525
+    .line 531
     if-ne v1, v5, :cond_2
 
     :try_start_4
@@ -4294,7 +4294,7 @@
 
     goto :goto_1
 
-    .line 538
+    .line 544
     :catchall_0
     move-exception v0
 
@@ -4308,7 +4308,7 @@
 
     goto/16 :goto_8
 
-    .line 536
+    .line 542
     :catch_0
     move-exception v0
 
@@ -4324,12 +4324,12 @@
 
     goto/16 :goto_5
 
-    .line 526
+    .line 532
     :cond_2
     :goto_1
     if-eqz v1, :cond_4
 
-    .line 527
+    .line 533
     :try_start_5
     invoke-direct {v7, v6, v1}, Lcom/cq/popo/MultiService;->maskForeignPixels(Lcom/cq/popo/PopoService$FrameRequest;Landroid/graphics/Bitmap;)Landroid/graphics/Bitmap;
 
@@ -4351,14 +4351,14 @@
     :cond_3
     move-object v0, v1
 
-    .line 528
+    .line 534
     :goto_2
     const/4 v1, 0x1
 
     :try_start_7
     iput-boolean v1, v6, Lcom/cq/popo/PopoService$FrameRequest;->analysisQueued:Z
 
-    .line 529
+    .line 535
     iget-object v13, v7, Lcom/cq/popo/MultiService;->frameWorkers:Lcom/cq/popo/PaneFrameWorkers;
 
     iget-object v1, v6, Lcom/cq/popo/PopoService$FrameRequest;->pane:Lcom/cq/popo/PopoService;
@@ -4402,7 +4402,7 @@
     .catch Ljava/lang/RuntimeException; {:try_start_8 .. :try_end_8} :catch_2
     .catchall {:try_start_8 .. :try_end_8} :catchall_2
 
-    .line 538
+    .line 544
     goto/16 :goto_6
 
     :catchall_1
@@ -4416,7 +4416,7 @@
 
     goto/16 :goto_7
 
-    .line 526
+    .line 532
     :cond_4
     move-wide/from16 v17, v3
 
@@ -4440,13 +4440,13 @@
     .catch Ljava/lang/RuntimeException; {:try_start_9 .. :try_end_9} :catch_1
     .catchall {:try_start_9 .. :try_end_9} :catchall_4
 
-    .line 536
+    .line 542
     :catch_1
     move-exception v0
 
     goto :goto_5
 
-    .line 521
+    .line 527
     :cond_5
     move-wide/from16 v17, v3
 
@@ -4470,19 +4470,19 @@
     .catch Ljava/lang/RuntimeException; {:try_start_a .. :try_end_a} :catch_2
     .catchall {:try_start_a .. :try_end_a} :catchall_2
 
-    .line 538
+    .line 544
     :catchall_2
     move-exception v0
 
     goto :goto_3
 
-    .line 536
+    .line 542
     :catch_2
     move-exception v0
 
     goto :goto_4
 
-    .line 538
+    .line 544
     :catchall_3
     move-exception v0
 
@@ -4497,7 +4497,7 @@
 
     goto :goto_8
 
-    .line 536
+    .line 542
     :catch_3
     move-exception v0
 
@@ -4564,7 +4564,7 @@
     :try_end_b
     .catchall {:try_start_b .. :try_end_b} :catchall_4
 
-    .line 538
+    .line 544
     if-eqz v1, :cond_6
 
     if-eq v1, v12, :cond_6
@@ -4572,7 +4572,7 @@
     :try_start_c
     invoke-virtual {v1}, Landroid/graphics/Bitmap;->recycle()V
 
-    .line 540
+    .line 546
     :cond_6
     :goto_6
     move-object v5, v12
@@ -4587,7 +4587,7 @@
 
     goto/16 :goto_0
 
-    .line 538
+    .line 544
     :catchall_4
     move-exception v0
 
@@ -4601,11 +4601,11 @@
 
     invoke-virtual {v13}, Landroid/graphics/Bitmap;->recycle()V
 
-    .line 539
+    .line 545
     :cond_7
     throw v0
 
-    .line 517
+    .line 523
     :cond_8
     move-wide/from16 v17, v3
 
@@ -4621,7 +4621,7 @@
 
     goto/16 :goto_0
 
-    .line 541
+    .line 547
     :cond_9
     move-object/from16 v19, v12
 
@@ -4640,7 +4640,7 @@
     .catch Ljava/lang/RuntimeException; {:try_start_c .. :try_end_c} :catch_4
     .catchall {:try_start_c .. :try_end_c} :catchall_5
 
-    .line 543
+    .line 549
     if-eqz v12, :cond_a
 
     invoke-virtual {v12}, Landroid/graphics/Bitmap;->recycle()V
@@ -4655,13 +4655,13 @@
 
     goto :goto_9
 
-    .line 542
+    .line 548
     :catch_4
     move-exception v0
 
     goto :goto_a
 
-    .line 543
+    .line 549
     :catchall_6
     move-exception v0
 
@@ -4676,7 +4676,7 @@
 
     goto/16 :goto_12
 
-    .line 542
+    .line 548
     :catch_5
     move-exception v0
 
@@ -4691,7 +4691,7 @@
 
     goto :goto_10
 
-    .line 543
+    .line 549
     :catchall_7
     move-exception v0
 
@@ -4704,7 +4704,7 @@
 
     goto/16 :goto_12
 
-    .line 542
+    .line 548
     :catch_6
     move-exception v0
 
@@ -4717,7 +4717,7 @@
 
     goto :goto_10
 
-    .line 513
+    .line 519
     :cond_b
     move-object/from16 v19, v12
 
@@ -4735,19 +4735,19 @@
     .catch Ljava/lang/RuntimeException; {:try_start_d .. :try_end_d} :catch_7
     .catchall {:try_start_d .. :try_end_d} :catchall_8
 
-    .line 543
+    .line 549
     :catchall_8
     move-exception v0
 
     goto :goto_b
 
-    .line 542
+    .line 548
     :catch_7
     move-exception v0
 
     goto :goto_c
 
-    .line 511
+    .line 517
     :cond_c
     move-object/from16 v19, v12
 
@@ -4763,30 +4763,30 @@
     .catch Ljava/lang/RuntimeException; {:try_start_e .. :try_end_e} :catch_8
     .catchall {:try_start_e .. :try_end_e} :catchall_9
 
-    .line 543
+    .line 549
     :catchall_9
     move-exception v0
 
     goto :goto_e
 
-    .line 542
+    .line 548
     :catch_8
     move-exception v0
 
     goto :goto_f
 
-    .line 509
+    .line 515
     :cond_d
     move-object/from16 v19, v12
 
-    .line 543
+    .line 549
     :goto_d
     invoke-virtual/range {v19 .. v19}, Landroid/hardware/HardwareBuffer;->close()V
 
-    .line 509
+    .line 515
     return-void
 
-    .line 543
+    .line 549
     :catchall_a
     move-exception v0
 
@@ -4799,7 +4799,7 @@
 
     goto :goto_12
 
-    .line 542
+    .line 548
     :catch_9
     move-exception v0
 
@@ -4848,7 +4848,7 @@
     :try_end_f
     .catchall {:try_start_f .. :try_end_f} :catchall_b
 
-    .line 543
+    .line 549
     if-eqz v13, :cond_e
 
     invoke-virtual {v13}, Landroid/graphics/Bitmap;->recycle()V
@@ -4862,10 +4862,10 @@
     :cond_f
     invoke-virtual/range {v19 .. v19}, Landroid/hardware/HardwareBuffer;->close()V
 
-    .line 544
+    .line 550
     return-void
 
-    .line 543
+    .line 549
     :catchall_b
     move-exception v0
 
@@ -5392,9 +5392,9 @@
     :try_start_1
     iget-object v1, p0, Lcom/cq/popo/MultiService;->identityWorkers:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v3, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda16;
+    new-instance v3, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda17;
 
-    invoke-direct {v3, p0, p1, v0}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda16;-><init>(Lcom/cq/popo/MultiService;Landroid/view/accessibility/AccessibilityWindowInfo;Lcom/cq/popo/WindowIdentityCache$Job;)V
+    invoke-direct {v3, p0, p1, v0}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda17;-><init>(Lcom/cq/popo/MultiService;Landroid/view/accessibility/AccessibilityWindowInfo;Lcom/cq/popo/WindowIdentityCache$Job;)V
 
     invoke-interface {v1, v3}, Ljava/util/concurrent/ExecutorService;->execute(Ljava/lang/Runnable;)V
     :try_end_1
@@ -5508,9 +5508,9 @@
 
     iget-object v0, p0, Lcom/cq/popo/MultiService;->main:Landroid/os/Handler;
 
-    new-instance v1, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda17;
+    new-instance v1, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda18;
 
-    invoke-direct {v1, p0, p1}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda17;-><init>(Lcom/cq/popo/MultiService;Z)V
+    invoke-direct {v1, p0, p1}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda18;-><init>(Lcom/cq/popo/MultiService;Z)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -5586,13 +5586,13 @@
     .line 353
     iget-object p1, p0, Lcom/cq/popo/MultiService;->metadataWorker:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda18;
+    new-instance v0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda19;
 
     move-object v2, v0
 
     move-object v3, p0
 
-    invoke-direct/range {v2 .. v9}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda18;-><init>(Lcom/cq/popo/MultiService;JJJ)V
+    invoke-direct/range {v2 .. v9}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda19;-><init>(Lcom/cq/popo/MultiService;JJJ)V
 
     invoke-interface {p1, v0}, Ljava/util/concurrent/ExecutorService;->execute(Ljava/lang/Runnable;)V
 
@@ -6691,7 +6691,7 @@
 .method private setCollapsed(Z)V
     .locals 7
 
-    .line 666
+    .line 672
     iput-boolean p1, p0, Lcom/cq/popo/MultiService;->collapsed:Z
 
     iget-object v0, p0, Lcom/cq/popo/MultiService;->expandedContent:Landroid/widget/LinearLayout;
@@ -6704,7 +6704,7 @@
 
     goto/16 :goto_6
 
-    .line 667
+    .line 673
     :cond_0
     iget-object v0, p0, Lcom/cq/popo/MultiService;->expandedContent:Landroid/widget/LinearLayout;
 
@@ -6734,7 +6734,7 @@
 
     iput v3, v0, Landroid/view/WindowManager$LayoutParams;->width:I
 
-    .line 668
+    .line 674
     iget-object v0, p0, Lcom/cq/popo/MultiService;->panelHandle:Landroid/widget/TextView;
 
     new-instance v3, Landroid/widget/LinearLayout$LayoutParams;
@@ -6769,7 +6769,7 @@
 
     invoke-virtual {v0, v3}, Landroid/widget/TextView;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 669
+    .line 675
     iget-object v0, p0, Lcom/cq/popo/MultiService;->compactRunButtons:[Landroid/widget/Button;
 
     array-length v3, v0
@@ -6797,7 +6797,7 @@
 
     goto :goto_3
 
-    .line 670
+    .line 676
     :cond_5
     iget-object v0, p0, Lcom/cq/popo/MultiService;->collapseButton:Landroid/widget/Button;
 
@@ -6813,10 +6813,10 @@
     :goto_5
     invoke-virtual {v0, p1}, Landroid/widget/Button;->setText(Ljava/lang/CharSequence;)V
 
-    .line 671
+    .line 677
     invoke-direct {p0}, Lcom/cq/popo/MultiService;->clampPanel()V
 
-    .line 672
+    .line 678
     iget-object p1, p0, Lcom/cq/popo/MultiService;->wm:Landroid/view/WindowManager;
 
     if-eqz p1, :cond_7
@@ -6841,7 +6841,7 @@
 
     invoke-interface {p1, v0, v1}, Landroid/view/WindowManager;->updateViewLayout(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 673
+    .line 679
     :cond_7
     iget-object p1, p0, Lcom/cq/popo/MultiService;->panel:Landroid/widget/LinearLayout;
 
@@ -6858,10 +6858,10 @@
     :cond_8
     invoke-virtual {p0}, Lcom/cq/popo/MultiService;->refreshPanel()V
 
-    .line 674
+    .line 680
     return-void
 
-    .line 666
+    .line 672
     :cond_9
     :goto_6
     return-void
@@ -6870,7 +6870,7 @@
 .method private showPanel()V
     .locals 15
 
-    .line 633
+    .line 639
     iget-object v0, p0, Lcom/cq/popo/MultiService;->panel:Landroid/widget/LinearLayout;
 
     if-nez v0, :cond_3
@@ -6881,13 +6881,13 @@
 
     goto/16 :goto_2
 
-    .line 634
+    .line 640
     :cond_0
     const/4 v0, 0x1
 
     iput-boolean v0, p0, Lcom/cq/popo/MultiService;->collapsed:Z
 
-    .line 635
+    .line 641
     new-instance v1, Landroid/widget/LinearLayout;
 
     invoke-direct {v1, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
@@ -6928,7 +6928,7 @@
 
     invoke-virtual {v1, v3}, Landroid/widget/LinearLayout;->setBackgroundColor(I)V
 
-    .line 636
+    .line 642
     new-instance v1, Landroid/widget/LinearLayout;
 
     invoke-direct {v1, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
@@ -6937,7 +6937,7 @@
 
     invoke-virtual {v1, v3}, Landroid/widget/LinearLayout;->setGravity(I)V
 
-    .line 637
+    .line 643
     new-instance v4, Landroid/widget/TextView;
 
     invoke-direct {v4, p0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
@@ -7000,12 +7000,12 @@
 
     invoke-virtual {v1, v4, v8}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 638
+    .line 644
     new-array v3, v7, [Landroid/widget/Button;
 
     iput-object v3, p0, Lcom/cq/popo/MultiService;->compactRunButtons:[Landroid/widget/Button;
 
-    .line 639
+    .line 645
     const/4 v3, 0x0
 
     move v8, v3
@@ -7013,7 +7013,7 @@
     :goto_0
     if-ge v8, v7, :cond_1
 
-    .line 640
+    .line 646
     add-int/lit8 v9, v8, 0x1
 
     iget-object v10, p0, Lcom/cq/popo/MultiService;->compactRunButtons:[Landroid/widget/Button;
@@ -7052,12 +7052,12 @@
 
     invoke-direct {p0, v1, v8, v3}, Lcom/cq/popo/MultiService;->addPanelButton(Landroid/widget/LinearLayout;Landroid/widget/Button;I)V
 
-    .line 639
+    .line 645
     move v8, v9
 
     goto :goto_0
 
-    .line 642
+    .line 648
     :cond_1
     new-instance v8, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda3;
 
@@ -7083,7 +7083,7 @@
 
     invoke-direct {p0, v1, v8, v9}, Lcom/cq/popo/MultiService;->addPanelButton(Landroid/widget/LinearLayout;Landroid/widget/Button;I)V
 
-    .line 643
+    .line 649
     new-instance v8, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda4;
 
     invoke-direct {v8, p0}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda4;-><init>(Lcom/cq/popo/MultiService;)V
@@ -7106,7 +7106,7 @@
 
     invoke-virtual {v8, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 644
+    .line 650
     new-instance v1, Landroid/widget/LinearLayout;
 
     invoke-direct {v1, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
@@ -7129,7 +7129,7 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 645
+    .line 651
     new-array v0, v7, [Landroid/widget/TextView;
 
     iput-object v0, p0, Lcom/cq/popo/MultiService;->labels:[Landroid/widget/TextView;
@@ -7142,13 +7142,13 @@
 
     iput-object v0, p0, Lcom/cq/popo/MultiService;->duelButtons:[Landroid/widget/Button;
 
-    .line 646
+    .line 652
     move v0, v3
 
     :goto_1
     if-ge v0, v7, :cond_2
 
-    .line 647
+    .line 653
     add-int/lit8 v1, v0, 0x1
 
     iget-object v8, p0, Lcom/cq/popo/MultiService;->labels:[Landroid/widget/TextView;
@@ -7207,7 +7207,7 @@
 
     invoke-virtual {v8, v9}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 648
+    .line 654
     new-instance v8, Landroid/widget/LinearLayout;
 
     invoke-direct {v8, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
@@ -7226,7 +7226,7 @@
 
     aput-object v10, v9, v0
 
-    .line 649
+    .line 655
     iget-object v9, p0, Lcom/cq/popo/MultiService;->duelButtons:[Landroid/widget/Button;
 
     new-instance v10, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda6;
@@ -7241,7 +7241,7 @@
 
     aput-object v10, v9, v0
 
-    .line 650
+    .line 656
     iget-object v9, p0, Lcom/cq/popo/MultiService;->runButtons:[Landroid/widget/Button;
 
     aget-object v9, v9, v0
@@ -7270,12 +7270,12 @@
 
     invoke-virtual {v0, v8}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 646
+    .line 652
     move v0, v1
 
     goto/16 :goto_1
 
-    .line 652
+    .line 658
     :cond_2
     new-instance v0, Landroid/view/WindowManager$LayoutParams;
 
@@ -7299,21 +7299,21 @@
 
     iput-object v0, p0, Lcom/cq/popo/MultiService;->panelParams:Landroid/view/WindowManager$LayoutParams;
 
-    .line 654
+    .line 660
     iget-object v0, p0, Lcom/cq/popo/MultiService;->panelParams:Landroid/view/WindowManager$LayoutParams;
 
     const/16 v1, 0x33
 
     iput v1, v0, Landroid/view/WindowManager$LayoutParams;->gravity:I
 
-    .line 655
+    .line 661
     const-string v0, "multi-panel"
 
     invoke-virtual {p0, v0, v3}, Lcom/cq/popo/MultiService;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
 
     move-result-object v0
 
-    .line 656
+    .line 662
     iget-object v1, p0, Lcom/cq/popo/MultiService;->panelParams:Landroid/view/WindowManager$LayoutParams;
 
     const-string v2, "x"
@@ -7338,14 +7338,14 @@
 
     iput v0, v1, Landroid/view/WindowManager$LayoutParams;->y:I
 
-    .line 657
+    .line 663
     new-instance v0, Lcom/cq/popo/MultiService$4;
 
     invoke-direct {v0, p0}, Lcom/cq/popo/MultiService$4;-><init>(Lcom/cq/popo/MultiService;)V
 
     invoke-virtual {v4, v0}, Landroid/widget/TextView;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
-    .line 663
+    .line 669
     iget-object v0, p0, Lcom/cq/popo/MultiService;->wm:Landroid/view/WindowManager;
 
     iget-object v1, p0, Lcom/cq/popo/MultiService;->panel:Landroid/widget/LinearLayout;
@@ -7356,10 +7356,10 @@
 
     invoke-virtual {p0}, Lcom/cq/popo/MultiService;->refreshPanel()V
 
-    .line 664
+    .line 670
     return-void
 
-    .line 633
+    .line 639
     :cond_3
     :goto_2
     return-void
@@ -7368,14 +7368,14 @@
 .method private togglePane(I)V
     .locals 1
 
-    .line 615
+    .line 621
     iget-boolean v0, p0, Lcom/cq/popo/MultiService;->destroyed:Z
 
     if-eqz v0, :cond_0
 
     return-void
 
-    .line 616
+    .line 622
     :cond_0
     invoke-virtual {p0, p1}, Lcom/cq/popo/MultiService;->pane(I)Lcom/cq/popo/PopoService;
 
@@ -7385,7 +7385,7 @@
 
     return-void
 
-    .line 617
+    .line 623
     :cond_1
     invoke-virtual {p1}, Lcom/cq/popo/PopoService;->running()Z
 
@@ -7400,18 +7400,18 @@
     :cond_2
     invoke-virtual {p1}, Lcom/cq/popo/PopoService;->startRun()V
 
-    .line 618
+    .line 624
     :goto_0
     invoke-virtual {p0}, Lcom/cq/popo/MultiService;->refreshPanel()V
 
-    .line 619
+    .line 625
     return-void
 .end method
 
 .method static trace(Ljava/lang/String;Ljava/lang/String;)V
     .locals 3
 
-    .line 711
+    .line 717
     sget-object v0, Lcom/cq/popo/MultiDiagnostics;->INSTANCE:Lcom/cq/popo/MultiDiagnostics;
 
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
@@ -7426,7 +7426,7 @@
 .method static traceState(Ljava/lang/String;Ljava/lang/String;)V
     .locals 3
 
-    .line 712
+    .line 718
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
     move-result-wide v0
@@ -7462,7 +7462,7 @@
         }
     .end annotation
 
-    .line 714
+    .line 720
     move-object/from16 v0, p0
 
     move-object/from16 v1, p1
@@ -7475,7 +7475,7 @@
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 715
+    .line 721
     invoke-interface/range {p1 .. p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v5
@@ -7567,7 +7567,7 @@
 
     goto :goto_0
 
-    .line 716
+    .line 722
     :cond_0
     const-string v5, "panel="
 
@@ -7609,7 +7609,7 @@
 
     invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    .line 717
+    .line 723
     invoke-interface/range {p2 .. p2}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v5
@@ -7691,7 +7691,7 @@
 
     goto :goto_1
 
-    .line 718
+    .line 724
     :cond_1
     invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -7710,7 +7710,7 @@
     :cond_2
     iput-object v4, v0, Lcom/cq/popo/MultiService;->lastWindowTrace:Ljava/lang/String;
 
-    .line 719
+    .line 725
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
@@ -7765,7 +7765,7 @@
 
     invoke-static {v5, v4}, Lcom/cq/popo/MultiService;->traceState(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 720
+    .line 726
     invoke-interface/range {p1 .. p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v4
@@ -7899,7 +7899,7 @@
 
     goto/16 :goto_2
 
-    .line 721
+    .line 727
     :cond_3
     invoke-interface/range {p2 .. p2}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -7918,7 +7918,7 @@
 
     check-cast v5, Lcom/cq/popo/GameWindowPolicy$Candidate;
 
-    .line 722
+    .line 728
     new-instance v14, Lcom/cq/popo/PaneGeometry;
 
     new-instance v15, Landroid/graphics/Rect;
@@ -7945,7 +7945,7 @@
 
     move-result-object v4
 
-    .line 723
+    .line 729
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
@@ -8104,12 +8104,12 @@
 
     invoke-static {v7, v8}, Lcom/cq/popo/MultiService;->traceState(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 724
+    .line 730
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 725
+    .line 731
     iget v8, v5, Lcom/cq/popo/GameWindowPolicy$Candidate;->id:I
 
     invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -8139,7 +8139,7 @@
 
     check-cast v9, Lcom/cq/popo/MultiService$WindowRecord;
 
-    .line 726
+    .line 732
     iget v14, v9, Lcom/cq/popo/MultiService$WindowRecord;->type:I
 
     const/4 v15, 0x4
@@ -8189,7 +8189,7 @@
     :cond_6
     const/4 v14, 0x0
 
-    .line 727
+    .line 733
     :goto_5
     iget v15, v9, Lcom/cq/popo/MultiService$WindowRecord;->id:I
 
@@ -8292,7 +8292,7 @@
 
     const/16 v9, 0x3b
 
-    .line 728
+    .line 734
     :goto_6
     move-object/from16 v0, p0
 
@@ -8302,7 +8302,7 @@
 
     goto/16 :goto_4
 
-    .line 725
+    .line 731
     :cond_8
     move-object/from16 v15, v16
 
@@ -8310,7 +8310,7 @@
 
     const/16 v9, 0x3b
 
-    .line 729
+    .line 735
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -8381,7 +8381,7 @@
 
     invoke-static {v0, v4}, Lcom/cq/popo/MultiService;->traceState(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 730
+    .line 736
     move-object/from16 v0, p0
 
     move-object/from16 v4, p2
@@ -8394,7 +8394,7 @@
 
     goto/16 :goto_3
 
-    .line 731
+    .line 737
     :cond_9
     return-void
 .end method
@@ -8842,10 +8842,10 @@
 .method public closePanel()V
     .locals 6
 
-    .line 625
+    .line 631
     invoke-virtual {p0}, Lcom/cq/popo/MultiService;->stopAll()V
 
-    .line 626
+    .line 632
     iget-object v0, p0, Lcom/cq/popo/MultiService;->bindingDialog:Landroid/app/AlertDialog;
 
     const/4 v1, 0x0
@@ -8863,7 +8863,7 @@
 
     iput-boolean v0, p0, Lcom/cq/popo/MultiService;->bindingDialogOpen:Z
 
-    .line 627
+    .line 633
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
     move-result-wide v2
@@ -8874,7 +8874,7 @@
 
     iput-wide v2, p0, Lcom/cq/popo/MultiService;->inputBlockedUntil:J
 
-    .line 628
+    .line 634
     iget-object v0, p0, Lcom/cq/popo/MultiService;->panel:Landroid/widget/LinearLayout;
 
     if-eqz v0, :cond_1
@@ -8897,7 +8897,7 @@
     :catch_0
     move-exception v0
 
-    .line 629
+    .line 635
     :cond_1
     :goto_0
     iput-object v1, p0, Lcom/cq/popo/MultiService;->panel:Landroid/widget/LinearLayout;
@@ -8910,7 +8910,7 @@
 
     iput-object v1, p0, Lcom/cq/popo/MultiService;->panelParams:Landroid/view/WindowManager$LayoutParams;
 
-    .line 630
+    .line 636
     iput-object v1, p0, Lcom/cq/popo/MultiService;->labels:[Landroid/widget/TextView;
 
     iput-object v1, p0, Lcom/cq/popo/MultiService;->runButtons:[Landroid/widget/Button;
@@ -8929,7 +8929,7 @@
 
     iput v0, p0, Lcom/cq/popo/MultiService;->panelWindowId:I
 
-    .line 631
+    .line 637
     return-void
 .end method
 
@@ -9113,7 +9113,7 @@
 .method synthetic lambda$analyzeFrame$13$com-cq-popo-MultiService(Lcom/cq/popo/PopoService$FrameRequest;Lcom/cq/popo/core/Observation;)V
     .locals 1
 
-    .line 556
+    .line 562
     iget-boolean v0, p0, Lcom/cq/popo/MultiService;->destroyed:Z
 
     if-nez v0, :cond_0
@@ -9135,7 +9135,7 @@
 .method synthetic lambda$analyzeFrame$14$com-cq-popo-MultiService(Lcom/cq/popo/PopoService$FrameRequest;)V
     .locals 2
 
-    .line 560
+    .line 566
     iget-boolean v0, p0, Lcom/cq/popo/MultiService;->destroyed:Z
 
     if-nez v0, :cond_0
@@ -9161,7 +9161,7 @@
 .method synthetic lambda$captureIfDue$9$com-cq-popo-MultiService(JLjava/util/List;)V
     .locals 1
 
-    .line 499
+    .line 505
     const-string v0, "\ud654\uba74 \ucea1\ucc98 \uc751\ub2f5 \ub300\uae30 \u00b7 \uc790\ub3d9 \uc7ac\uc2dc\ub3c4"
 
     invoke-direct {p0, p1, p2, p3, v0}, Lcom/cq/popo/MultiService;->finishCaptureFailure(JLjava/util/List;Ljava/lang/String;)V
@@ -9191,9 +9191,9 @@
     .line 73
     iget-object v0, p0, Lcom/cq/popo/MultiService;->main:Landroid/os/Handler;
 
-    new-instance v1, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda21;
+    new-instance v1, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda16;
 
-    invoke-direct {v1, p0}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda21;-><init>(Lcom/cq/popo/MultiService;)V
+    invoke-direct {v1, p0}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda16;-><init>(Lcom/cq/popo/MultiService;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -9392,7 +9392,7 @@
 .method synthetic lambda$processScreenshot$10$com-cq-popo-MultiService(JLcom/cq/popo/PopoService$FrameRequest;)V
     .locals 2
 
-    .line 536
+    .line 542
     iget-wide v0, p0, Lcom/cq/popo/MultiService;->captureSequence:J
 
     cmp-long p1, p1, v0
@@ -9420,7 +9420,7 @@
 .method synthetic lambda$processScreenshot$11$com-cq-popo-MultiService(J)V
     .locals 0
 
-    .line 541
+    .line 547
     invoke-direct {p0, p1, p2}, Lcom/cq/popo/MultiService;->finishCapture(J)V
 
     return-void
@@ -9429,7 +9429,7 @@
 .method synthetic lambda$processScreenshot$12$com-cq-popo-MultiService(JLjava/util/List;)V
     .locals 1
 
-    .line 542
+    .line 548
     const-string v0, "\ud654\uba74 \ucea1\ucc98 \uc7ac\uc2dc\ub3c4 \uc911"
 
     invoke-direct {p0, p1, p2, p3, v0}, Lcom/cq/popo/MultiService;->finishCaptureFailure(JLjava/util/List;Ljava/lang/String;)V
@@ -9627,7 +9627,7 @@
 .method synthetic lambda$showBinding$22$com-cq-popo-MultiService(ILjava/util/List;Landroid/content/DialogInterface;I)V
     .locals 0
 
-    .line 690
+    .line 696
     invoke-interface {p2, p4}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object p2
@@ -9644,7 +9644,7 @@
 .method synthetic lambda$showBinding$23$com-cq-popo-MultiService(Landroid/app/AlertDialog;Landroid/content/DialogInterface;)V
     .locals 2
 
-    .line 692
+    .line 698
     iget-object p2, p0, Lcom/cq/popo/MultiService;->bindingDialog:Landroid/app/AlertDialog;
 
     if-ne p2, p1, :cond_0
@@ -9674,7 +9674,7 @@
 .method synthetic lambda$showPanel$17$com-cq-popo-MultiService(I)V
     .locals 0
 
-    .line 640
+    .line 646
     invoke-direct {p0, p1}, Lcom/cq/popo/MultiService;->togglePane(I)V
 
     return-void
@@ -9683,7 +9683,7 @@
 .method synthetic lambda$showPanel$18$com-cq-popo-MultiService()V
     .locals 1
 
-    .line 642
+    .line 648
     iget-boolean v0, p0, Lcom/cq/popo/MultiService;->collapsed:Z
 
     xor-int/lit8 v0, v0, 0x1
@@ -9696,7 +9696,7 @@
 .method synthetic lambda$showPanel$19$com-cq-popo-MultiService(I)V
     .locals 0
 
-    .line 648
+    .line 654
     invoke-direct {p0, p1}, Lcom/cq/popo/MultiService;->togglePane(I)V
 
     return-void
@@ -9705,7 +9705,7 @@
 .method synthetic lambda$showPanel$20$com-cq-popo-MultiService(I)V
     .locals 3
 
-    .line 649
+    .line 655
     invoke-virtual {p0, p1}, Lcom/cq/popo/MultiService;->pane(I)Lcom/cq/popo/PopoService;
 
     move-result-object p1
@@ -9744,7 +9744,7 @@
 .method synthetic lambda$showPanel$21$com-cq-popo-MultiService(I)V
     .locals 0
 
-    .line 650
+    .line 656
     invoke-virtual {p0, p1}, Lcom/cq/popo/MultiService;->showBinding(I)V
 
     return-void
@@ -10239,7 +10239,7 @@
     :cond_3
     const-string v1, "service"
 
-    const-string v2, "connected v1.2.0"
+    const-string v2, "connected v1.2.1"
 
     invoke-static {v1, v2}, Lcom/cq/popo/MultiService;->trace(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -10351,7 +10351,7 @@
 .method public openPanel()V
     .locals 1
 
-    .line 621
+    .line 627
     iget-boolean v0, p0, Lcom/cq/popo/MultiService;->destroyed:Z
 
     if-nez v0, :cond_1
@@ -10369,10 +10369,10 @@
 
     invoke-direct {p0, v0}, Lcom/cq/popo/MultiService;->setCollapsed(Z)V
 
-    .line 622
+    .line 628
     return-void
 
-    .line 621
+    .line 627
     :cond_1
     :goto_0
     return-void
@@ -10766,7 +10766,7 @@
 .method refreshPanel()V
     .locals 9
 
-    .line 696
+    .line 702
     invoke-static {}, Landroid/os/Looper;->myLooper()Landroid/os/Looper;
 
     move-result-object v0
@@ -10787,7 +10787,7 @@
 
     return-void
 
-    .line 697
+    .line 703
     :cond_0
     iget-object v0, p0, Lcom/cq/popo/MultiService;->labels:[Landroid/widget/TextView;
 
@@ -10799,7 +10799,7 @@
 
     goto/16 :goto_a
 
-    .line 698
+    .line 704
     :cond_1
     iget-object v0, p0, Lcom/cq/popo/MultiService;->panes:[Lcom/cq/popo/PopoService;
 
@@ -10836,7 +10836,7 @@
     :goto_0
     move v0, v2
 
-    .line 699
+    .line 705
     :goto_1
     if-eqz v0, :cond_4
 
@@ -10854,7 +10854,7 @@
     :goto_2
     iput-boolean v0, p0, Lcom/cq/popo/MultiService;->wasAnyRunning:Z
 
-    .line 700
+    .line 706
     if-eqz v3, :cond_5
 
     iget-boolean v0, p0, Lcom/cq/popo/MultiService;->collapsed:Z
@@ -10865,7 +10865,7 @@
 
     return-void
 
-    .line 701
+    .line 707
     :cond_5
     iget-object v0, p0, Lcom/cq/popo/MultiService;->panelHandle:Landroid/widget/TextView;
 
@@ -10883,7 +10883,7 @@
     :goto_3
     invoke-virtual {v0, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 702
+    .line 708
     invoke-direct {p0}, Lcom/cq/popo/MultiService;->clampPanel()V
 
     invoke-virtual {p0}, Lcom/cq/popo/MultiService;->overlayBounds()Landroid/graphics/Rect;
@@ -10892,7 +10892,7 @@
 
     move-result-object v0
 
-    .line 703
+    .line 709
     nop
 
     :goto_4
@@ -10900,7 +10900,7 @@
 
     if-ge v1, v2, :cond_c
 
-    .line 704
+    .line 710
     iget-object v2, p0, Lcom/cq/popo/MultiService;->panes:[Lcom/cq/popo/PopoService;
 
     aget-object v2, v2, v1
@@ -10917,7 +10917,7 @@
 
     move-result-object v3
 
-    .line 705
+    .line 711
     iget-object v4, p0, Lcom/cq/popo/MultiService;->compactRunButtons:[Landroid/widget/Button;
 
     aget-object v4, v4, v1
@@ -10956,7 +10956,7 @@
 
     invoke-virtual {v4, v5}, Landroid/widget/Button;->setText(Ljava/lang/CharSequence;)V
 
-    .line 706
+    .line 712
     iget-object v4, p0, Lcom/cq/popo/MultiService;->compactRunButtons:[Landroid/widget/Button;
 
     aget-object v4, v4, v1
@@ -10999,7 +10999,7 @@
 
     invoke-virtual {v4, v5}, Landroid/widget/Button;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    .line 707
+    .line 713
     iget-object v4, p0, Lcom/cq/popo/MultiService;->labels:[Landroid/widget/TextView;
 
     aget-object v4, v4, v1
@@ -11112,7 +11112,7 @@
 
     invoke-virtual {v4, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 708
+    .line 714
     iget-object v3, p0, Lcom/cq/popo/MultiService;->runButtons:[Landroid/widget/Button;
 
     aget-object v3, v3, v1
@@ -11151,16 +11151,16 @@
     :goto_9
     invoke-virtual {v1, v2}, Landroid/widget/Button;->setText(Ljava/lang/CharSequence;)V
 
-    .line 703
+    .line 709
     move v1, v6
 
     goto/16 :goto_4
 
-    .line 710
+    .line 716
     :cond_c
     return-void
 
-    .line 697
+    .line 703
     :cond_d
     :goto_a
     return-void
@@ -11169,12 +11169,12 @@
 .method public showBinding(I)V
     .locals 7
 
-    .line 686
+    .line 692
     invoke-virtual {p0}, Lcom/cq/popo/MultiService;->bindingCandidates()Ljava/util/List;
 
     move-result-object v0
 
-    .line 687
+    .line 693
     invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -11191,7 +11191,7 @@
 
     return-void
 
-    .line 688
+    .line 694
     :cond_0
     invoke-interface {v0}, Ljava/util/List;->size()I
 
@@ -11256,7 +11256,7 @@
 
     goto :goto_0
 
-    .line 689
+    .line 695
     :cond_1
     iget-object v1, p0, Lcom/cq/popo/MultiService;->bindingDialog:Landroid/app/AlertDialog;
 
@@ -11266,7 +11266,7 @@
 
     invoke-virtual {v1}, Landroid/app/AlertDialog;->dismiss()V
 
-    .line 690
+    .line 696
     :cond_2
     new-instance v1, Landroid/app/AlertDialog$Builder;
 
@@ -11320,7 +11320,7 @@
 
     move-result-object p1
 
-    .line 691
+    .line 697
     iput-object p1, p0, Lcom/cq/popo/MultiService;->bindingDialog:Landroid/app/AlertDialog;
 
     const/4 v0, 0x1
@@ -11331,14 +11331,14 @@
 
     iput-wide v0, p0, Lcom/cq/popo/MultiService;->inputBlockedUntil:J
 
-    .line 692
+    .line 698
     new-instance v0, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda25;
 
     invoke-direct {v0, p0, p1}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda25;-><init>(Lcom/cq/popo/MultiService;Landroid/app/AlertDialog;)V
 
     invoke-virtual {p1, v0}, Landroid/app/AlertDialog;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
 
-    .line 693
+    .line 699
     invoke-virtual {p1}, Landroid/app/AlertDialog;->getWindow()Landroid/view/Window;
 
     move-result-object v0
@@ -11356,7 +11356,7 @@
     :cond_3
     invoke-virtual {p1}, Landroid/app/AlertDialog;->show()V
 
-    .line 694
+    .line 700
     return-void
 .end method
 
@@ -11666,12 +11666,59 @@
 
     iget-object v0, p0, Lcom/cq/popo/MultiService;->main:Landroid/os/Handler;
 
-    new-instance v1, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda21;
+    new-instance v1, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda16;
 
-    invoke-direct {v1, p0}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda21;-><init>(Lcom/cq/popo/MultiService;)V
+    invoke-direct {v1, p0}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda16;-><init>(Lcom/cq/popo/MultiService;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     :cond_0
+    return-void
+.end method
+
+.method wakeCaptureAt(J)V
+    .locals 4
+
+    .line 494
+    iget-boolean v0, p0, Lcom/cq/popo/MultiService;->destroyed:Z
+
+    if-eqz v0, :cond_0
+
+    return-void
+
+    .line 495
+    :cond_0
+    iget-wide v0, p0, Lcom/cq/popo/MultiService;->lastCapture:J
+
+    const-wide/16 v2, 0x15e
+
+    add-long/2addr v0, v2
+
+    invoke-static {p1, p2, v0, v1}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide p1
+
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    move-result-wide v0
+
+    sub-long/2addr p1, v0
+
+    .line 496
+    iget-object v0, p0, Lcom/cq/popo/MultiService;->main:Landroid/os/Handler;
+
+    new-instance v1, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda16;
+
+    invoke-direct {v1, p0}, Lcom/cq/popo/MultiService$$ExternalSyntheticLambda16;-><init>(Lcom/cq/popo/MultiService;)V
+
+    const-wide/16 v2, 0x0
+
+    invoke-static {v2, v3, p1, p2}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide p1
+
+    invoke-virtual {v0, v1, p1, p2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    .line 497
     return-void
 .end method
