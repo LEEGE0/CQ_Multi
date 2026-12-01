@@ -1,17 +1,17 @@
 {
   "app": "CQ Multi",
-  "version": "1.2.1",
-  "version_code": 10201,
+  "version": "1.2.2",
+  "version_code": 10202,
   "package": "com.cq.popo.multi",
-  "build_id": "20261201-R1",
+  "build_id": "20261201-R2",
   "files": {
     ".gitignore": {
       "size": 43,
       "sha256": "5be23405b8db61713cc65ca7a8d92828961e29732f39c083936e25b560b99704"
     },
     "README_KO.md": {
-      "size": 22453,
-      "sha256": "7001801010842844f881ad722e131757e2ba3e4d37a6546e5168e9f4d08ef1c2"
+      "size": 25879,
+      "sha256": "35916355a3f86e0677bd097cc146cca477a20874a0d6f1e6e7e1935cdeacbe41"
     },
     "SignApk.java": {
       "size": 3474,
@@ -27,7 +27,7 @@
     },
     "app/apktool.yml": {
       "size": 380,
-      "sha256": "a227cc89723aca83f4edc97b8d67abcdc38c6a0381b49189d2634dcebb23c52d"
+      "sha256": "8d9c86e5a519109f5b9b99d06982a4d4eb8a01ed57a345aabde03693fc3a52f9"
     },
     "app/assets/challenge-stages/east_region_card.png": {
       "size": 4124,
@@ -623,7 +623,7 @@
     },
     "app/smali/com/cq/popo/MultiActivity.smali": {
       "size": 52746,
-      "sha256": "0dfde37637d29c0cb5d25d2fbe528a9574e88e1acbc5a31424c6915a5e9c9b74"
+      "sha256": "cf618374bdcf8930d368720515acf343b26ad53ad62467e643e8255c0db7f26e"
     },
     "app/smali/com/cq/popo/MultiDiagnostics$1.smali": {
       "size": 345,
@@ -647,7 +647,7 @@
     },
     "app/smali/com/cq/popo/MultiDiagnostics.smali": {
       "size": 28426,
-      "sha256": "0ae7d8a33eac2500dade3159b23e72d78d2f84f2ad9aa59abd0535fe0cdb31f8"
+      "sha256": "02a1c5c6f18fc7775a2ea24dbbaa56b5585f3dfb318dae2280408c619b4c6dcf"
     },
     "app/smali/com/cq/popo/MultiGestureBroker$$ExternalSyntheticLambda0.smali": {
       "size": 1214,
@@ -738,32 +738,32 @@
       "sha256": "9330c2d7bba447bbad6a3c373bdc892f28ea37e452aeee6bf692afff234d7c79"
     },
     "app/smali/com/cq/popo/MultiService$$ExternalSyntheticLambda16.smali": {
-      "size": 1775,
-      "sha256": "6d848c4be1ee4e08b47698458aa16553920591ddc7d7113f42adb9c7ecf8d6cb"
+      "size": 915,
+      "sha256": "cbce86d0f78ee472592ff07481c061d0853256058155ae48dbee65f7fcad6eec"
     },
     "app/smali/com/cq/popo/MultiService$$ExternalSyntheticLambda17.smali": {
-      "size": 1125,
-      "sha256": "d13e2d7e4f40ef3006ca296208676cd550ece8a67bcaa7bf367cad21ceb1eda4"
+      "size": 1775,
+      "sha256": "7d36d1166a5d05f6026952bb082d87b8ccda4cc67c781e49b72a80c4b2a0b3f2"
     },
     "app/smali/com/cq/popo/MultiService$$ExternalSyntheticLambda18.smali": {
-      "size": 1541,
-      "sha256": "3a58329942216660f471719283c746414a8feb4fc1aef50f82b73baddc207bc0"
+      "size": 1125,
+      "sha256": "b67f42d6b57f73e4838243bcc7895c7824a3d448cb41cebdc76495ffde7e983f"
     },
     "app/smali/com/cq/popo/MultiService$$ExternalSyntheticLambda19.smali": {
-      "size": 889,
-      "sha256": "0431cffc47fb2f10d18ff1929262a36d5e78bcbfd824f72dab6d90cd8b10ad4f"
+      "size": 1541,
+      "sha256": "d7a5dc8eff174f70d9a35de8667590142cbe1d2c35202abf0099d43efd5e8b6d"
     },
     "app/smali/com/cq/popo/MultiService$$ExternalSyntheticLambda2.smali": {
       "size": 1092,
       "sha256": "ca1fbfd57ed2d6ff076fc4811a13eacc26b08e58d39d77bf2f6344a409332887"
     },
     "app/smali/com/cq/popo/MultiService$$ExternalSyntheticLambda20.smali": {
-      "size": 1403,
-      "sha256": "54242d4cac20f13432034f0ecde4ecf4a7d97a05fca12bd788b3b143ecac5807"
+      "size": 889,
+      "sha256": "fe9931e564db1724bdd3e7ba0e5e38c39d74e74ced8d89451734c624219d1355"
     },
     "app/smali/com/cq/popo/MultiService$$ExternalSyntheticLambda21.smali": {
-      "size": 915,
-      "sha256": "af690cf3985341e749786480a5945fd0e3ce348ba959d03f0d35484860a5e9c4"
+      "size": 1403,
+      "sha256": "b311ffb2315061fbfc17875e3c485779bbb818f22d0d09bc57002bbadec317cc"
     },
     "app/smali/com/cq/popo/MultiService$$ExternalSyntheticLambda22.smali": {
       "size": 902,
@@ -827,7 +827,7 @@
     },
     "app/smali/com/cq/popo/MultiService$2.smali": {
       "size": 4600,
-      "sha256": "d8f2165d2623c286ab54e27a87ca6e0e6944e12612817c25aafc7bd40b00c59d"
+      "sha256": "5baec8ba7dd1e56286076410677c52b4ccf1fa3ce0a8fe4ce207149708455708"
     },
     "app/smali/com/cq/popo/MultiService$3$$ExternalSyntheticLambda0.smali": {
       "size": 1310,
@@ -835,11 +835,11 @@
     },
     "app/smali/com/cq/popo/MultiService$3.smali": {
       "size": 4147,
-      "sha256": "f0684f74db614bcd5b3e61e9e1291ac43efdc019824a174fb87a0d160b3844ca"
+      "sha256": "734f80998c22938308f05355688bcc1fd4fe4ca3dbb7bee4ce6ce847e8e1ecfe"
     },
     "app/smali/com/cq/popo/MultiService$4.smali": {
       "size": 8178,
-      "sha256": "96f8d95cf041181d664627d5d80126d53493ac10ff52f1ebdc395771d14b9fd3"
+      "sha256": "118195da642a6c28368e2b19c4e6e814d3a966a2a700c5ccb6d90056ca292675"
     },
     "app/smali/com/cq/popo/MultiService$DisplayGeometry.smali": {
       "size": 1298,
@@ -862,8 +862,8 @@
       "sha256": "33c5cfccf72394d6d25abff6237cd8b6a866c0e30507339f94db126d4db041e8"
     },
     "app/smali/com/cq/popo/MultiService.smali": {
-      "size": 300620,
-      "sha256": "fe9446e12ef79d5532384adca2c38e1d1a323bc88b797d3790c96af44ad7f9b1"
+      "size": 301679,
+      "sha256": "c0fbf5a04c6fa13601d38a1269a3ada0ddbf1513aebfe3288bdd3508385bd811"
     },
     "app/smali/com/cq/popo/PaneActionFence.smali": {
       "size": 3186,
@@ -979,11 +979,11 @@
     },
     "app/smali/com/cq/popo/PopoQuizBridge$1.smali": {
       "size": 1111,
-      "sha256": "0f7094395479e90df9ed8080700c3506021cc21750aa56a2a6de982dac708b40"
+      "sha256": "bc5076584b2624ad8101a6dfc4d966905719f350f62ea3ee4159e3caa312d1f5"
     },
     "app/smali/com/cq/popo/PopoQuizBridge$2.smali": {
       "size": 1739,
-      "sha256": "2d45280f0a8aa648a2ccaee82d5edfe2d88df9d1ddd388e2e15db9eb99e2c42b"
+      "sha256": "693681c0db1320b7e21dd4fa247543a25de81a6c49e24131e11b465d667b47b3"
     },
     "app/smali/com/cq/popo/PopoQuizBridge$Entropy.smali": {
       "size": 426,
@@ -999,19 +999,19 @@
     },
     "app/smali/com/cq/popo/PopoQuizBridge$PendingTap$1.smali": {
       "size": 1295,
-      "sha256": "373785fba814947d77fc67b3f600bc4037174595a2160b407804db643ffe3e24"
+      "sha256": "46d5e09cecba11362f264a4434439dfabc119ed6dd42d8f5c59a4fcaaf131c5c"
     },
     "app/smali/com/cq/popo/PopoQuizBridge$PendingTap$2.smali": {
       "size": 1779,
-      "sha256": "204da4e4937cb60084fd874839bcea48cc915051be9c9803abcc7a749013f3d2"
+      "sha256": "b4e4b050cd5afc9242b4d3d2edd0af063f27813f47c0fa6892d216fd7beea77b"
     },
     "app/smali/com/cq/popo/PopoQuizBridge$PendingTap.smali": {
-      "size": 15605,
-      "sha256": "269db63e4bd106f4d6c22391207dbda7b1ae4f236aac2c8969173b4ce547a5e7"
+      "size": 17848,
+      "sha256": "1b033c6cec50efe28236b5d07ddcf981b1a1ecba2c51d82897f26ecefb53ed7a"
     },
     "app/smali/com/cq/popo/PopoQuizBridge.smali": {
-      "size": 24636,
-      "sha256": "ff443c604b40b44d956660c307c34562fcd699c2da757ffd6c6a2e1cd2e8132b"
+      "size": 24891,
+      "sha256": "0f5a3bbcbb1c9b38b1ca5c909969c5c58cd0d9e02e75f08e1f424516724f390f"
     },
     "app/smali/com/cq/popo/PopoService$$ExternalSyntheticLambda0.smali": {
       "size": 926,
@@ -1035,15 +1035,15 @@
     },
     "app/smali/com/cq/popo/PopoService$PendingFarm$1.smali": {
       "size": 1783,
-      "sha256": "af6715683cfe1dfa8f6934488fc339c5fde4dae6ca832ad2c981a864432a33ef"
+      "sha256": "6f0258a48e4b3ac4da192af56d47b00b5a470a1145a1d7bca29c08f4ea2826a1"
     },
     "app/smali/com/cq/popo/PopoService$PendingFarm.smali": {
       "size": 28318,
-      "sha256": "8bb7fc9da3e9f7a9dd9801426f6c616ee2fbf0f5edfa7a718f5e563910017ea1"
+      "sha256": "77f43548c89089f8fb21df66f53aa180f8744e3a3004d9b12ef11a6fa7c431d4"
     },
     "app/smali/com/cq/popo/PopoService.smali": {
-      "size": 109530,
-      "sha256": "530ea979192ea9ccdcd6868360b73058674f91ebf88fa263a48ee3f9fe71fa13"
+      "size": 109912,
+      "sha256": "e2fbe82f2ac98f2512744edbb9f07da1e6b8ec988ad6d99bef6df4a48cf8a4f1"
     },
     "app/smali/com/cq/popo/PopoTownGesture$Pending$$ExternalSyntheticLambda0.smali": {
       "size": 990,
@@ -1170,8 +1170,8 @@
       "sha256": "2deebc017b7eb403287858f6f2bc3a71b7fbaa7f8836ea081954a233b63eb490"
     },
     "app/smali/com/cq/popo/TownMerchantAdapter.smali": {
-      "size": 35769,
-      "sha256": "4ae167b93e7b9298957bf7c5faa9cd4804c929e915c99d23048d065bd0cea6d6"
+      "size": 49350,
+      "sha256": "6eb387f2ba1f9229ccb5aa7eac3fbaf1c2236d244a7a5f480d061fbc2960927e"
     },
     "app/smali/com/cq/popo/VisibleApplicationPolicy.smali": {
       "size": 1184,
@@ -1214,8 +1214,8 @@
       "sha256": "95794deb7a7ee01480dd190ec86f8e68c740f0e004f81dcfc7a1ac6e2f5775af"
     },
     "app/smali/com/cq/popo/core/Controller.smali": {
-      "size": 51754,
-      "sha256": "14868b89a49ec1e7d90eb4272757c5191621e2ab4d8a2bf792d7139afb8ba63b"
+      "size": 53942,
+      "sha256": "83c59158e2c09848ea6b88011318c552ec994faf83d1a9d39fff81040e4f6eef"
     },
     "app/smali/com/cq/popo/core/Matcher$Match.smali": {
       "size": 1727,
@@ -1375,7 +1375,7 @@
     },
     "build.py": {
       "size": 3182,
-      "sha256": "92d75123d959315aa4501b6c5b72f0c50074a5a20370b9eb6f9332440895c530"
+      "sha256": "601c008d9c7478253860a0e24c60201819051dbfe7b2eff774b16a2be29f8709"
     },
     "build_legacy_v217.py": {
       "size": 5377,
@@ -1399,7 +1399,7 @@
     },
     "docs/PRESERVED_POPO_FILES.json": {
       "size": 6619,
-      "sha256": "857cc2f8e36d5f4ff0059bdacb49b2b54db9f4adaf8e67c641a6c99b40465b33"
+      "sha256": "89984804176b3e3ee81170cf96105815fc901ebc8164c3afc3ed23a3f4f6d827"
     },
     "docs/QUIZ_202_MERGE_PLAN.md": {
       "size": 1931,
@@ -1835,7 +1835,7 @@
     },
     "docs/multi/generated-sources.json": {
       "size": 8019,
-      "sha256": "aecbb4c7abe4139616762cd484a9cc362ab509560e7d2e2477b8081dbb9dd675"
+      "sha256": "fd1014f560e6465104cf3a2baa4ca90194d9c57f5f7294bcb037df7b0926673c"
     },
     "docs/multi/geometry-broker-report.md": {
       "size": 6390,
@@ -4163,19 +4163,19 @@
     },
     "integration/java/com/cq/popo/MultiActivity.java": {
       "size": 13338,
-      "sha256": "dc4f85c5c99ffac875a6e6b7ee7b90574f0f90b7e914598857ddf043d443eeb9"
+      "sha256": "5227dc8ba33924e1c18aeae30bd0e96a81d2fdfcd685640b335fd30d4f88aab7"
     },
     "integration/java/com/cq/popo/MultiDiagnostics.java": {
       "size": 12215,
-      "sha256": "d2166079a04bb08e17af560b9ff6998ee731b35b0cb01bbeefb094c1bc6379ca"
+      "sha256": "6e4b28b9961fd3d5a38f853a62330f25815dc8fb3a971a9a3e84cc16ca7353f3"
     },
     "integration/java/com/cq/popo/MultiGestureBroker.java": {
       "size": 25343,
       "sha256": "0b110a2657cc1c535590cac1dd18ecc06f3602ba03660fbb56b25ff838f4e424"
     },
     "integration/java/com/cq/popo/MultiService.java": {
-      "size": 59372,
-      "sha256": "9665bdd706e8a26f51877cbb9bf8c0c64656eb0b36b07433427e31b216050fed"
+      "size": 59673,
+      "sha256": "632ae0b51d318336e5706205771cf90cd9895467a4f5b14bdd3455c7190b1f60"
     },
     "integration/java/com/cq/popo/PaneActionFence.java": {
       "size": 1152,
@@ -4202,12 +4202,12 @@
       "sha256": "4cab56d7ede7bd1e80289261328969af3a0608b9c7a6aaecf8a40289c6c5b9fb"
     },
     "integration/java/com/cq/popo/PopoQuizBridge.java": {
-      "size": 9133,
-      "sha256": "0ce375d9c3ffb035425ce67fc1abb8e86c48a2b6adac931d5444c0e79a912c1e"
+      "size": 10052,
+      "sha256": "f40878e6a6ca1a22d53164732d2d34f2dad108e6e02f06093ea4cb280aa0510a"
     },
     "integration/java/com/cq/popo/PopoService.java": {
-      "size": 25135,
-      "sha256": "04352684a0a0335475f9ad43d67dba95442a14ecbcf1c8fedb1711bd6c21703a"
+      "size": 25324,
+      "sha256": "8f8b8f207eef05de0d6c8f557d58b5bed245dd36ad312d08c17bd95a3bcfb6f2"
     },
     "integration/java/com/cq/popo/PopoTownGesture.java": {
       "size": 6276,
@@ -4238,8 +4238,8 @@
       "sha256": "8f8a003ae56988b99b4782a89c602ee29ac7815260d2e46c7e029610cb659685"
     },
     "integration/java/com/cq/popo/TownMerchantAdapter.java": {
-      "size": 8827,
-      "sha256": "6ec5c28d82f8de5fea9259ac4527e79278874259af22a907469f34fad6c2808c"
+      "size": 13078,
+      "sha256": "57d4db40cb8faeb00a95ebf5ac1acdf3790fa9985c0060382f066eb3b5c8546c"
     },
     "integration/java/com/cq/popo/VisibleApplicationPolicy.java": {
       "size": 819,
@@ -4302,8 +4302,8 @@
       "sha256": "ca8913b64c67d466b2631bf5214ac92874ef0c1424f0a9a4fc6d2e3d866e3701"
     },
     "integration/multi-adapter-tests/quiz-stubs/com/cq/popo/PopoService.java": {
-      "size": 2830,
-      "sha256": "0615ed1df70e4823809e3fbbc325f9216c472eefc0ee44483d47cf51f42e8245"
+      "size": 2884,
+      "sha256": "bfc321c1a89501c8d326a3a790761d928ae7a4ddf2f90fc1620da16488ac9412"
     },
     "integration/multi-adapter-tests/run.py": {
       "size": 12956,
@@ -4343,7 +4343,7 @@
     },
     "integration/multi-export-tests/com/cq/popo/MultiExportTest.java.template": {
       "size": 21640,
-      "sha256": "e27629e86c001bef5d50a772eb79fc02447caa1d8bcc051127173e883adcd0e5"
+      "sha256": "a86505b5d6715415d018e11da2c4d76f219584d6ba1ed654a0e9cc6a00fdeff6"
     },
     "integration/multi-farm-host-tests/README.md": {
       "size": 1644,
@@ -4374,8 +4374,8 @@
       "sha256": "f5514f9a5159870c5c1e3bbcd05311af2a30bca5fa1a8ed580deab00d588a24c"
     },
     "integration/multi-farm-host-tests/com/cq/popo/MultiService.java": {
-      "size": 3222,
-      "sha256": "610544897be8dca0bdd7b7a2addca909945804811d8b121f3a694f538c9731d8"
+      "size": 3260,
+      "sha256": "092eadcaaaa661510a4c84b077643dba43e8c8669a1b2111d1478c33a32811a1"
     },
     "integration/multi-farm-host-tests/com/cq/popo/PaneOcclusion.java": {
       "size": 195,
@@ -4794,8 +4794,8 @@
       "sha256": "8d5258e5933b86c125b2fe94649e93a2842e56449206911a962df0888e58f223"
     },
     "integration/quiz-host-tests/tests/com/cq/popo/QuizHostDeliveryTest.java": {
-      "size": 17615,
-      "sha256": "6e5b07f0e93eafd62d89f28936264688f33da7778e8f6d667259f45ef392b413"
+      "size": 18840,
+      "sha256": "7648ede4ae4b84671beabba0e4bd9f6cb4f33b3fa541670a0a9dd97fc901548e"
     },
     "integration/shop-availability-tests/README.md": {
       "size": 3193,
@@ -4947,7 +4947,7 @@
     },
     "integration/shop-viewport-tests/provenance/core-provenance.json": {
       "size": 4057,
-      "sha256": "2acfa22750016607da79110a03eb1b15e899aacd151b5236ec669b2ee536a848"
+      "sha256": "cadcb7f649a1fea5ccdd5a802515d087e3bdbb102abac3064ba0d91ea83d5a8e"
     },
     "integration/shop-viewport-tests/provenance/fixture-provenance.json": {
       "size": 1765,
@@ -5106,8 +5106,8 @@
       "sha256": "955b4bc80b8a2e3a73b508a631911d90bd986c82512108ed14893271b120e0e6"
     },
     "integration/town-merchant-tests/tests/com/cq/popo/TownMerchantTest.java": {
-      "size": 10813,
-      "sha256": "c29b85b2e1d2fbc6571b85c67063c46cc7779b95d59e37b333ed4790e785c94d"
+      "size": 13750,
+      "sha256": "f2ab112782bef5caf733cf603ed57f12c1301e24e9fada590b2b6db31e2e5a80"
     },
     "integration/town-runtime/android/accessibilityservice/AccessibilityService.java": {
       "size": 437,
@@ -5930,8 +5930,8 @@
       "sha256": "63807534388c09a51bf14a76b9822500df5308844107759e9df79ea47a92fa40"
     },
     "tools/reproduce_town_stall.py": {
-      "size": 12862,
-      "sha256": "daa70812c0a5f59262f3137c6204a7fa15c1edcc3a32063a2733310675cdf467"
+      "size": 13195,
+      "sha256": "7f457881b283c5c5459ec13facdc730e72e701e9d74f66d2c77aef2ae3387f17"
     },
     "tools/test_actualfarm_handoff.py": {
       "size": 5475,
@@ -6096,6 +6096,10 @@
     "tools/test_town_gesture.py": {
       "size": 751,
       "sha256": "5c35890f3a83d529f1f19db7fe72e22df2f1014e608d761e32606e3be0269c5d"
+    },
+    "app/smali/com/cq/popo/TownMerchantAdapter$Pill.smali": {
+      "size": 3061,
+      "sha256": "4956d6af5b41912cc9cb2402f93d4edd096205c1b98f7a522cdf7e364c029221"
     }
   }
 }

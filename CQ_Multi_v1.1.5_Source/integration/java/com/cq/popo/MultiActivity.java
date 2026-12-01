@@ -76,7 +76,7 @@ public final class MultiActivity extends Activity {
     private void render(){
         ScrollView scroll=new ScrollView(this);scroll.setBackgroundColor(0xff131725);
         LinearLayout content=new LinearLayout(this);content.setOrientation(LinearLayout.VERTICAL);int padding=Math.round(22*getResources().getDisplayMetrics().density);content.setPadding(padding,padding,padding,padding);scroll.addView(content);
-        content.addView(text("크퀘 멀티",30));content.addView(text("1.2.1 · "+MultiDiagnostics.BUILD_ID+" · 두 게임 창을 함께 진행",16));
+        content.addView(text("크퀘 멀티",30));content.addView(text("1.2.2 · "+MultiDiagnostics.BUILD_ID+" · 두 게임 창을 함께 진행",16));
         content.addView(text("1. 접근성에서 ‘크퀘 멀티’를 켜세요.\n2. 크퀘 두 개를 분할 화면으로 여세요.\n3. 작은 패널의 ＋를 눌러 각 창을 연결하고 시작하세요. 손잡이로 패널을 이동할 수 있습니다.\n×를 누르면 두 게임을 정지하고 패널을 닫습니다.",15));
         content.addView(button("접근성 설정 열기",view->startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))));
         MultiService service=MultiService.instance;
@@ -124,13 +124,13 @@ public final class MultiActivity extends Activity {
             }
         }
     }
-    static String diagnosticHeader(){return "CQ Multi 1.2.1 diagnostic\nBuild: "+MultiDiagnostics.BUILD_ID+"\nRecorded: "+new java.util.Date()+"\nDevice: "+Build.MANUFACTURER+" "+Build.MODEL+" SDK "+Build.VERSION.SDK_INT+"\nEach frame is the latest sampled recognition input for its slot; frame and event times are uptime milliseconds.\n";}
+    static String diagnosticHeader(){return "CQ Multi 1.2.2 diagnostic\nBuild: "+MultiDiagnostics.BUILD_ID+"\nRecorded: "+new java.util.Date()+"\nDevice: "+Build.MANUFACTURER+" "+Build.MODEL+" SDK "+Build.VERSION.SDK_INT+"\nEach frame is the latest sampled recognition input for its slot; frame and event times are uptime milliseconds.\n";}
     private void saveDiagnostics(){
         if(exportingDiagnostics||pendingDiagnostics!=null){Toast.makeText(this,"진단 파일 저장이 진행 중입니다",Toast.LENGTH_SHORT).show();return;}
         // Use game evidence frozen before opening this Activity changed the windows.
         pendingDiagnostics=new DiagnosticExport(MultiDiagnostics.INSTANCE.snapshot(diagnosticHeader()),openedGameDiagnostics);
         Intent intent=new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("application/zip");
-        intent.putExtra(Intent.EXTRA_TITLE,"CQ_Multi_v1.2.1_Diagnostics.zip");
+        intent.putExtra(Intent.EXTRA_TITLE,"CQ_Multi_v1.2.2_Diagnostics.zip");
         try{startActivityForResult(intent,SAVE_DIAGNOSTICS);}
         catch(RuntimeException error){pendingDiagnostics=null;Toast.makeText(this,"파일 저장 화면을 열 수 없습니다",Toast.LENGTH_LONG).show();}
     }

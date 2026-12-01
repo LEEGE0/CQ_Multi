@@ -64,6 +64,12 @@
 
 .field private townHopY:F
 
+.field private townMisses:I
+
+.field private townMissSince:J
+
+.field private frameTime:J
+
 .field public tickets:I
 
 .field private waitTimer:Z
@@ -769,6 +775,69 @@
     return-object v0
 .end method
 
+.method private townAbsent(Lcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Action;
+    .locals 5
+
+    # Popo is judged absent only after its timer stays missing for at least
+    # 3 town frames spanning 2 seconds. The countdown changes every second, so
+    # this also gives a running timer time to be confirmed by its changing digits.
+    # After a purchase (search done) the original immediate Start tap is kept.
+    iget v0, p0, Lcom/cq/popo/core/Controller;->rightSearchDrags:I
+
+    const/16 v1, 0xc
+
+    if-ge v0, v1, :cond_town_absent
+
+    iget v0, p0, Lcom/cq/popo/core/Controller;->townMisses:I
+
+    if-nez v0, :cond_town_miss_counted
+
+    iget-wide v1, p0, Lcom/cq/popo/core/Controller;->frameTime:J
+
+    iput-wide v1, p0, Lcom/cq/popo/core/Controller;->townMissSince:J
+
+    :cond_town_miss_counted
+    add-int/lit8 v0, v0, 0x1
+
+    iput v0, p0, Lcom/cq/popo/core/Controller;->townMisses:I
+
+    const/4 v1, 0x3
+
+    if-lt v0, v1, :cond_town_miss_wait
+
+    iget-wide v1, p0, Lcom/cq/popo/core/Controller;->frameTime:J
+
+    iget-wide v3, p0, Lcom/cq/popo/core/Controller;->townMissSince:J
+
+    sub-long/2addr v1, v3
+
+    const-wide/16 v3, 0x7d0
+
+    cmp-long v0, v1, v3
+
+    if-gez v0, :cond_town_absent
+
+    :cond_town_miss_wait
+    const-string p1, "\ud3ec\ud3ec \ud0c0\uc774\uba38 \ud655\uc778 \uc911"
+
+    invoke-static {p1}, Lcom/cq/popo/core/Action;->waitFor(Ljava/lang/String;)Lcom/cq/popo/core/Action;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_town_absent
+    const/4 v1, 0x0
+
+    iput v1, p0, Lcom/cq/popo/core/Controller;->townMisses:I
+
+    invoke-direct {p0, p1}, Lcom/cq/popo/core/Controller;->townSearch(Lcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Action;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
 .method private townHopReturn(Lcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Action;
     .locals 4
 
@@ -840,6 +909,9 @@
 
 .method public next(JLcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Action;
     .locals 12
+
+    # Keep the frame time; p1/p2 are reused as scratch registers further down.
+    iput-wide p1, p0, Lcom/cq/popo/core/Controller;->frameTime:J
 
     .line 49
     iget-boolean v0, p0, Lcom/cq/popo/core/Controller;->running:Z
@@ -1765,6 +1837,9 @@
 
     if-eqz p1, :cond_26
 
+    # A visible Popo timer ends any pending "no Popo" confirmation.
+    iput v5, p0, Lcom/cq/popo/core/Controller;->townMisses:I
+
     .line 65
     invoke-virtual {p3, v10}, Lcom/cq/popo/core/Observation;->p(Ljava/lang/String;)Lcom/cq/popo/core/Observation$Point;
 
@@ -1884,7 +1959,7 @@
 
     .line 73
     :cond_27
-    invoke-direct {p0, p3}, Lcom/cq/popo/core/Controller;->townSearch(Lcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Action;
+    invoke-direct {p0, p3}, Lcom/cq/popo/core/Controller;->townAbsent(Lcom/cq/popo/core/Observation;)Lcom/cq/popo/core/Action;
 
     move-result-object p1
 
@@ -2103,6 +2178,8 @@
     iput-boolean v0, p0, Lcom/cq/popo/core/Controller;->maximumAttempted:Z
 
     iput-boolean v0, p0, Lcom/cq/popo/core/Controller;->townHop:Z
+
+    iput v0, p0, Lcom/cq/popo/core/Controller;->townMisses:I
 
     return-void
 .end method

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build CQ Multi1.2.1 using Python3/JDK17 and bundled generated Smali.
+"""Build CQ Multi1.2.2 using Python3/JDK17 and bundled generated Smali.
 Use --compile --android-jar PATH after editing Java. No Gradle download.
 """
 from pathlib import Path
@@ -38,12 +38,12 @@ def main():
     from compile_multi import fingerprint
     record=ROOT/'docs/multi/generated-sources.json'
     if not record.exists() or json.loads(record.read_text())!=fingerprint():raise SystemExit('Java changed: regenerate with --compile --android-jar PATH before packaging.')
-    temp=build/'tmp';temp.mkdir(exist_ok=True);unsigned=build/'CQ_Multi_v1.2.1-unsigned.apk'
+    temp=build/'tmp';temp.mkdir(exist_ok=True);unsigned=build/'CQ_Multi_v1.2.2-unsigned.apk'
     aapt=['--aapt',a.aapt.resolve(strict=True)] if a.aapt else []
     run([java,'-Djava.io.tmpdir='+str(temp),'-jar',ROOT/'tools/apktool.jar','b','-f','-p',build/'framework','-o',unsigned]+aapt+[ROOT/'app'],env)
     signer=build/'signer';signer.mkdir(exist_ok=True)
     run([java,'-m','jdk.compiler/com.sun.tools.javac.Main','-encoding','UTF-8','-cp',ROOT/'tools/apksig.jar','-d',signer,ROOT/'SignApk.java'],env)
-    output=(a.output or ROOT/'dist/CQ_Multi_v1.2.1.apk').resolve();output.parent.mkdir(parents=True,exist_ok=True)
+    output=(a.output or ROOT/'dist/CQ_Multi_v1.2.2.apk').resolve();output.parent.mkdir(parents=True,exist_ok=True)
     run([java,'-cp',os.pathsep.join(map(str,(signer,ROOT/'tools/apksig.jar'))),'SignApk','sign',ROOT/'signing/cq-popo-v2.p12',ROOT/'signing/password.txt',unsigned,output],env)
     digest=hashlib.sha256(output.read_bytes()).hexdigest();output.with_suffix('.apk.sha256').write_text(digest+'  '+output.name+'\n')
     print('Built: '+str(output));print('SHA-256: '+digest)
