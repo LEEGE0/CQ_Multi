@@ -34,6 +34,8 @@ class HopSmali(Smali):
             if args[1] is None:
                 return Obj('action', kind='NONE', target='', message=args[2])
             return Obj('action', kind='TAP', target=args[0], x=args[1]['x'], y=args[1]['y'], message=args[2])
+        if cls == 'Lcom/cq/popo/core/Action;' and name == 'waitFor':
+            return Obj('action', kind='NONE', target='', message=args[0])
         return super().boundary(cls, name, args)
 
 
@@ -96,6 +98,31 @@ def main():
     back = vm.call(CONTROLLER, 'townHopReturn', [c3, portals(923., 520.)])
     check(abs(back['x'] - 43.) < 1e-3 and abs(back['y'] - 440.) < 1e-3, 'per-pane Village %r,%r' % (back['x'], back['y']))
     assertions += 1
+    # A missing Popo timer must stay missing for 3 town frames over 2 seconds
+    # before the next Start/Village hop; one early or transitional frame is not enough.
+    c4 = Obj('controller', leftSearchDrags=0, rightSearchDrags=0, searchingRight=False,
+             townHop=False, townHopX=0., townHopY=0., townMisses=0, townMissSince=0, frameTime=0)
+    for now in (100000, 100400, 100800, 101200, 101600):
+        c4['frameTime'] = now
+        wait = vm.call(CONTROLLER, 'townAbsent', [c4, town()])
+        check(wait['kind'] == 'NONE' and not c4['townHop'] and c4['leftSearchDrags'] == 0, 'wait before hop at %d' % now)
+        assertions += 1
+    c4['frameTime'] = 102000
+    hop = vm.call(CONTROLLER, 'townAbsent', [c4, town()])
+    check(hop['kind'] == 'TAP' and hop['target'] == 'townStart' and c4['townHop'] and c4['townMisses'] == 0, 'hop after 2s of missing timer')
+    # Three frames alone are not enough when they arrive faster than 2 seconds.
+    c5 = Obj('controller', leftSearchDrags=0, rightSearchDrags=0, searchingRight=False,
+             townHop=False, townHopX=0., townHopY=0., townMisses=0, townMissSince=0, frameTime=0)
+    for now in (5000, 5100, 5200):
+        c5['frameTime'] = now
+        check(vm.call(CONTROLLER, 'townAbsent', [c5, town()])['kind'] == 'NONE', 'fast frames still wait')
+    # After a purchase the search is done and Start is tapped at once, as before.
+    c6 = Obj('controller', leftSearchDrags=0, rightSearchDrags=12, searchingRight=True,
+             townHop=False, townHopX=0., townHopY=0., townMisses=0, townMissSince=0, frameTime=7000)
+    check(vm.call(CONTROLLER, 'townAbsent', [c6, town()])['target'] == 'townStart', 'post-purchase Start is immediate')
+    check(raw.count('->townAbsent(') == 1 and 'iput-wide p1, p0, Lcom/cq/popo/core/Controller;->frameTime:J' in raw, 'settle wired into next()')
+    check(raw.count('->townMisses:I') >= 5, 'timer sighting and start() reset the miss count')
+    assertions += 7
     print('TownHopTest: %d assertions passed' % assertions)
 
 

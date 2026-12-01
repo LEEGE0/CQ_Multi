@@ -141,6 +141,11 @@ class Smali:
             elif op in ('cmpl-float', 'cmpg-float'):
                 left, right = val(fields[1]), val(fields[2])
                 registers[fields[0]] = (left > right) - (left < right)
+            elif op == 'cmp-long':
+                left, right = val(fields[1]), val(fields[2])
+                registers[fields[0]] = (left > right) - (left < right)
+            elif op == 'sub-long/2addr':
+                registers[fields[0]] = val(fields[0]) - val(fields[1])
             elif op == 'add-int/lit8':
                 registers[fields[0]] = val(fields[1]) + int(fields[2], 0)
             elif op in ('int-to-float', 'int-to-long'):
@@ -169,7 +174,7 @@ class Smali:
                 result = self.call(tcls, tname, callargs)
             elif op.startswith('if-'):
                 if op.endswith('z'):
-                    take = {'if-nez': lambda x: bool(x), 'if-eqz': lambda x: not x, 'if-lez': lambda x: x <= 0, 'if-gez': lambda x: x >= 0}[op](val(fields[0]))
+                    take = {'if-nez': lambda x: bool(x), 'if-eqz': lambda x: not x, 'if-lez': lambda x: x <= 0, 'if-gez': lambda x: x >= 0, 'if-ltz': lambda x: x < 0, 'if-gtz': lambda x: x > 0}[op](val(fields[0]))
                 else:
                     take = {'if-eq': lambda a,b: a == b, 'if-ne': lambda a,b: a != b,
                             'if-gt': lambda a,b: a > b, 'if-ge': lambda a,b: a >= b,

@@ -114,7 +114,7 @@ public final class MultiService extends AccessibilityService {
         if(bindingDialog!=null){bindingDialog.dismiss();bindingDialog=null;bindingDialogOpen=false;}
         main.removeCallbacks(pulse);if(captureTimeout!=null)main.removeCallbacks(captureTimeout);captureTimeout=null;captureSequence++;captureBusy=false;
         if(panes!=null)for(PopoService old:panes)old.close();if(gestureBroker!=null)gestureBroker.stopAll();
-        trace("service","connected v1.2.1");gameDiagnosticArchive.reset();lastWindowTrace="";
+        trace("service","connected v1.2.2");gameDiagnosticArchive.reset();lastWindowTrace="";
         instance=this;destroyed=false;wasAnyRunning=false;gestureBroker=new MultiGestureBroker(this,main);
         AccessibilityServiceInfo info=getServiceInfo();
         if(info!=null){info.flags|=AccessibilityServiceInfo.FLAG_RETRIEVE_INTERACTIVE_WINDOWS;setServiceInfo(info);}

@@ -15,7 +15,20 @@ public final class TownMerchantAdapter {
         townProbe=new Recognizer(new HashMap<String,RgbImage>(templates));
     }
 
-    public Observation refine(RgbImage image,Observation raw){
+    /** Colon pills seen on the previous frame, used to see the countdown digits change. */
+    private Pill[] lastPills=new Pill[0];
+    /** Unchanged frames after which a once-changing pill is treated as stopped. */
+    static final int STALE_FRAMES=24;
+
+    static final class Pill{
+        final int left,top,w,h;final boolean[] ink;
+        boolean changed;int unchanged;
+        Pill(int left,int top,int w,int h,boolean[] ink){this.left=left;this.top=top;this.w=w;this.h=h;this.ink=ink;}
+        boolean same(Pill o){return Math.abs(left-o.left)<=2&&Math.abs(top-o.top)<=2&&Math.abs(w-o.w)<=2&&Math.abs(h-o.h)<=2;}
+        Observation.Point center(){return new Observation.Point(left+(w-1)/2f,top+(h-1)/2f);}
+    }
+
+    public synchronized Observation refine(RgbImage image,Observation raw){
         if(image==null||raw==null||raw.screen!=Observation.Screen.TOWN&&raw.screen!=Observation.Screen.UNKNOWN)return raw;
         Observation town=raw;
         if(raw.screen==Observation.Screen.UNKNOWN){
@@ -69,12 +82,18 @@ public final class TownMerchantAdapter {
         return 0xff000000|r<<16|g<<8|bl;
     }
 
-    /** Red pill plus time-text layout, never the first arbitrary red banner. */
-    private static Observation.Point countdown(RgbImage image){
+    /**
+     * Red pill plus time-text layout, never the first arbitrary red banner.
+     * The digits are not read: a pill passes on its MM:SS / M:SS layout, or, when
+     * that layout check is too strict for the current digits or scale, on a colon
+     * with text on both sides whose text changes between frames like a running clock.
+     */
+    private Observation.Point countdown(RgbImage image){
         int width=image.width,height=image.height;
-        int top=(int)(height*.29f),bottom=(int)(height*.53f),left=(int)(width*.07f),right=(int)(width*.98f);
+        int top=(int)(height*.24f),bottom=(int)(height*.58f),left=(int)(width*.07f),right=(int)(width*.98f);
         boolean[] seen=new boolean[image.pixels.length];int[] queue=new int[image.pixels.length];
-        Observation.Point found=null;
+        Observation.Point found=null;boolean ambiguous=false;
+        java.util.List<Pill> pills=new java.util.ArrayList<Pill>();
         for(int y=top;y<bottom;y++)for(int x=left;x<right;x++){
             int first=y*width+x;if(seen[first]||!red(image.pixels[first]))continue;
             int head=0,tail=1,minX=x,maxX=x,minY=y,maxY=y;queue[0]=first;seen[first]=true;
@@ -90,12 +109,70 @@ public final class TownMerchantAdapter {
             }
             int w=maxX-minX+1,h=maxY-minY+1;float sx=width/768f,sy=height/355f;
             if(w<26*sx||w>80*sx||h<7*sy||h>16*sy||w<2.6f*h||w>6*h||tail<.28f*w*h)continue;
-            if(!clockText(image,minX,minY,w,h))continue;
-            // Two genuine-looking countdowns do not establish which body should receive input.
-            if(found!=null)return null;
-            found=new Observation.Point((minX+maxX)/2f,(minY+maxY)/2f);
+            if(clockText(image,minX,minY,w,h)){
+                // Two genuine-looking countdowns do not establish which body should receive input.
+                if(found!=null)ambiguous=true;
+                found=new Observation.Point((minX+maxX)/2f,(minY+maxY)/2f);
+                continue;
+            }
+            if(looseClock(image,minX,minY,w,h))pills.add(new Pill(minX,minY,w,h,inkMask(image,minX,minY,w,h)));
         }
-        return found;
+        // Follow colon pills across frames: a running clock changes its text, static artwork does not.
+        Pill changing=null;int changingCount=0;
+        for(Pill pill:pills){
+            for(Pill before:lastPills){
+                if(!pill.same(before))continue;
+                boolean differs=pill.w==before.w&&pill.h==before.h?inkDiffers(pill.ink,before.ink):true;
+                pill.changed=before.changed||differs;
+                pill.unchanged=differs?0:before.unchanged+1;
+                if(pill.unchanged>STALE_FRAMES)pill.changed=false;
+                break;
+            }
+            if(pill.changed){changing=pill;changingCount++;}
+        }
+        lastPills=pills.toArray(new Pill[0]);
+        if(ambiguous)return null;
+        if(found!=null){
+            // A second, changing clock elsewhere is just as ambiguous as two layout matches.
+            if(changing!=null&&Math.abs(changing.center().x-found.x)>4)return null;
+            return found;
+        }
+        return changingCount==1?changing.center():null;
+    }
+    /** A colon with text-like ink on both sides; weaker than clockText, so it needs a changing frame too. */
+    private static boolean looseClock(RgbImage image,int left,int top,int w,int h){
+        for(int x=(int)(w*.25f);x<=(int)(w*.62f);x++){
+            if(!colonAt(image,left,top,w,h,x)||!twoDots(image,left,top,w,h,x))continue;
+            float c=x/(float)w;
+            float[] before={.08f,Math.max(.09f,c-.04f)},after={Math.min(.91f,c+.04f),.92f};
+            if(text(image,left,top,w,h,before)&&text(image,left,top,w,h,after))return true;
+        }
+        return false;
+    }
+    /** The colon column holds exactly two short pale runs, unlike letter strokes. */
+    private static boolean twoDots(RgbImage image,int left,int top,int w,int h,int x){
+        int runs=0,length=0,longest=0;
+        for(int y=(int)(h*.15f);y<=(int)Math.ceil(h*.88f)&&y<h;y++){
+            if(pale(image.pixels[(top+y)*image.width+left+x])){if(length==0)runs++;length++;longest=Math.max(longest,length);}
+            else length=0;
+        }
+        return runs==2&&longest<=Math.max(2,Math.round(h*.30f));
+    }
+    private static boolean text(RgbImage image,int left,int top,int w,int h,float[] slot){
+        int count=0,area=0,minY=h,maxY=-1;
+        for(int y=(int)(h*.20f);y<=(int)(h*.85f);y++)for(int x=(int)(w*slot[0]);x<=(int)(w*slot[1]);x++){
+            area++;if(pale(image.pixels[(top+y)*image.width+left+x])){count++;minY=Math.min(minY,y);maxY=Math.max(maxY,y);}
+        }
+        return area>0&&count>=3&&count<area*.8f&&maxY-minY+1>=Math.ceil(h*.40f);
+    }
+    private static boolean[] inkMask(RgbImage image,int left,int top,int w,int h){
+        boolean[] mask=new boolean[w*h];
+        for(int y=0;y<h;y++)for(int x=0;x<w;x++)mask[y*w+x]=pale(image.pixels[(top+y)*image.width+left+x]);
+        return mask;
+    }
+    private static boolean inkDiffers(boolean[] a,boolean[] b){
+        int diff=0;for(int i=0;i<a.length;i++)if(a[i]!=b[i])diff++;
+        return diff>=3;
     }
     private static boolean red(int c){int r=(c>>16)&255,g=(c>>8)&255,b=c&255;return r>170&&g<125&&b<125&&r>1.55f*g;}
     private static boolean pale(int c){int r=(c>>16)&255,g=(c>>8)&255,b=c&255;return r>=185&&g>=130&&b>=115&&r-g<=110;}

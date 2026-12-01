@@ -67,6 +67,28 @@ public final class TownMerchantTest {
   // Explicit legacy-skin observation: no new countdown evidence must preserve existing behavior exactly.
   Observation old=new Observation(Observation.Screen.TOWN).flag("timer").flag("leftEnd").at("popo",120,200).at("townStart",636,303);check(refine(a,new RgbImage(768,355,black),old)==old,"legacy TOWN flags and point retained when supplement has no countdown");
  }
+
+ /** Explicit synthetic H:MM:SS pill (not photographed): its colons sit off the strict MM:SS slots, so only the changing-clock path can accept it. */
+ static RgbImage wideClock(RgbImage image,int l,int t,String digits){int w=60,h=12;RgbImage i=fill(image,l,t,w,h,0xffeb4130);int[]p=i.pixels.clone();int[]x0s={l+5,l+18,l+26,l+39,l+47};
+  for(int n=0;n<5;n++){String s=DIGITS[digits.charAt(n)-'0'];for(int y=3;y<=9;y++)for(int x=x0s[n];x<x0s[n]+6;x++){int gy=(y-3)*5/7,gx=(x-x0s[n])/2;if(s.charAt(gy*3+gx)=='1')p[(t+y)*i.width+x]=0xfff6eada;}}
+  for(int cx:new int[]{l+14,l+35}){p[(t+4)*i.width+cx]=0xfff6eada;p[(t+5)*i.width+cx]=0xfff6eada;p[(t+7)*i.width+cx]=0xfff6eada;p[(t+8)*i.width+cx]=0xfff6eada;}return new RgbImage(i.width,i.height,p);
+ }
+ static boolean layout(String method,RgbImage i,int l,int t)throws Exception{java.lang.reflect.Method m=TownMerchantAdapter.class.getDeclaredMethod(method,RgbImage.class,int.class,int.class,int.class,int.class);m.setAccessible(true);return (Boolean)m.invoke(null,i,l,t,60,12);}
+ static void changingClock()throws Exception{
+  RgbImage base=noTimer(read(fixtures.resolve("direct-bilinear.png")),"direct");int l=300,t=140;
+  RgbImage a=wideClock(base,l,t,"10227"),b=wideClock(base,l,t,"10226"),c=wideClock(base,l,t,"10225");
+  check(!layout("clockText",a,l,t)&&layout("looseClock",a,l,t),"strict="+layout("clockText",a,l,t)+" loose="+layout("looseClock",a,l,t)+" "+"synthetic wide clock must miss strict layout but keep colon+text");
+  Object ad=adapter();Observation town=new Observation(Observation.Screen.TOWN).at("townStart",591,303);
+  Observation first=refine(ad,a,town),still=refine(ad,a,town);
+  check(first.p("popo")==null&&still.p("popo")==null&&!still.has("timer"),"an unchanged colon pill is not yet a timer");
+  Observation moved=refine(ad,b,town);check(moved.has("timer")&&moved.has("merchantTimer")&&moved.p("popo")!=null,"changed digits at the same pill confirm a running timer");
+  check(Math.abs(moved.p("popo").x-(l+29.5f))<1.5f&&moved.p("popo").y>t+50,"popo point below the changing timer, got "+moved.p("popo").x+","+moved.p("popo").y);
+  check(refine(ad,b,town).p("popo")!=null,"confirmed timer stays confirmed between second ticks");
+  Controller ctl=new Controller();ctl.start();ctl.next(100000,refine(ad,c,town));Action tap=ctl.next(100500,refine(ad,c,town));check(tap.kind==Action.Kind.TAP&&"popo".equals(tap.target),"changing timer leads to Popo tap, got "+tap.kind+"/"+tap.target);
+  Object fresh=adapter();for(int n=0;n<6;n++)check(refine(fresh,a,town).p("popo")==null,"static colon pill never becomes Popo");
+  Object two=adapter();RgbImage a2=wideClock(a,150,140,"00101"),b2=wideClock(b,150,140,"00100");refine(two,a2,town);check(refine(two,b2,town).p("popo")==null,"two changing clocks are ambiguous");
+  Object gone=adapter();refine(gone,a,town);refine(gone,b,town);check(refine(gone,base,town).p("popo")==null,"timer gone means no Popo");
+ }
  static void waitDisappearance()throws Exception{
   for(String kind:new String[]{"direct","fitted"}){RgbImage image=read(fixtures.resolve(kind+"-bilinear.png")),removed=noTimer(image,kind);Object a=adapter();Controller c=new Controller();c.start();Field wait=Controller.class.getDeclaredField("waitTimer");wait.setAccessible(true);wait.setBoolean(c,true); // Synthetic completed-purchase latch, actual next()/timing behavior.
    Observation visible=refine(a,image,new Recognizer(templates).inspect(image));c.next(100000,visible);check(c.waitingForTimer(),"timer visible retains wait latch");
@@ -74,5 +96,5 @@ public final class TownMerchantTest {
    c.next(101000,absent);c.next(105999,absent);check(c.waitingForTimer()&&c.cycles==0,"original five second disappearance confirmation remains");c.next(106000,absent);check(!c.waitingForTimer()&&c.cycles==1,"confirmed timer absence releases wait latch once");
   }
  }
- public static void main(String[]args)throws Exception{root=Paths.get(args[0]);fixtures=root.resolve("integration/town-merchant-tests/fixtures");Path dir=root.resolve("app/assets/templates");for(String n:Files.readAllLines(dir.resolve("catalog.txt"))){n=n.trim();if(!n.isEmpty()&&!n.startsWith("#"))templates.put(n,read(dir.resolve(n+".png")));}String jar=Recognizer.class.getProtectionDomain().getCodeSource().getLocation().toString();check(jar.endsWith("v105-core-original.jar"),"real original APK Recognizer executes");check(Controller.class.getProtectionDomain().getCodeSource().getLocation().toString().equals(jar),"real original Controller executes");actualPhoto();actualHostFarm();syntheticClockChanges();centeredMss();negativesAndIdentity();waitDisappearance();System.out.println("PASS TownMerchantTest "+assertions+" assertions; exact photo + original APK Recognizer/Controller");}
+ public static void main(String[]args)throws Exception{root=Paths.get(args[0]);fixtures=root.resolve("integration/town-merchant-tests/fixtures");Path dir=root.resolve("app/assets/templates");for(String n:Files.readAllLines(dir.resolve("catalog.txt"))){n=n.trim();if(!n.isEmpty()&&!n.startsWith("#"))templates.put(n,read(dir.resolve(n+".png")));}String jar=Recognizer.class.getProtectionDomain().getCodeSource().getLocation().toString();check(jar.endsWith("v105-core-original.jar"),"real original APK Recognizer executes");check(Controller.class.getProtectionDomain().getCodeSource().getLocation().toString().equals(jar),"real original Controller executes");actualPhoto();actualHostFarm();syntheticClockChanges();centeredMss();negativesAndIdentity();changingClock();waitDisappearance();System.out.println("PASS TownMerchantTest "+assertions+" assertions; exact photo + original APK Recognizer/Controller");}
 }
